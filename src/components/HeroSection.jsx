@@ -24,24 +24,9 @@ export default function HeroSection({
   };
 
   return (
-    <section className="bg-gradient-to-b from-[#090D16] via-[#0F172A] to-[#111827] pt-6 pb-16 px-4">
+    <section className="bg-gradient-to-b from-[#090D16] via-[#0F172A] to-[#111827] pt-8 pb-16 px-4">
       <div className="max-w-5xl mx-auto">
         
-        {/* Brand Header Bar */}
-        <div className="flex justify-between items-center mb-6 pb-4 border-b border-slate-800/80">
-          <div className="flex items-center gap-3">
-            <img
-              src="/images/autopilot-logo.svg"
-              alt="Auto Pilot Business AI"
-              className="h-10 sm:h-12 w-auto"
-            />
-          </div>
-          <div className="hidden sm:flex items-center gap-2 bg-[#131D30] border border-cyan-500/30 px-3.5 py-1 rounded-full text-xs font-semibold text-cyan-400">
-            <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping" />
-            <span className="text-gray-300">Live 2026 Batch Enrollment</span>
-          </div>
-        </div>
-
         {/* Top limited time offer banner on desktop */}
         <div className="hidden md:block bg-gradient-to-r from-[#FF5E36] via-[#FF4D2D] to-[#E02600] text-white text-center py-2 px-4 rounded-lg mb-4 text-sm font-semibold tracking-wide shadow-[0_0_20px_rgba(255,94,54,0.35)] animate-pulse">
           ⚡ EXCLUSIVE LIVE PASS: SECURE YOUR ACCESS NOW!
