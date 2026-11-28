@@ -35,7 +35,7 @@ export default function MentorSection({ priceOverride, onOpenRegister }) {
           {/* Mentor Photo */}
           <div className="flex-shrink-0 flex flex-col items-center md:items-start">
             <img
-              src="/images/rohit-singh-mentor.webp"
+              src={DEFAULT_SETTINGS.aibb_mentor_photo}
               alt="Rohit Singh"
               width="256"
               height="320"

@@ -63,7 +63,7 @@ export default function HeroSection({
               <div className="absolute -inset-1 bg-gradient-to-r from-[#f39c12] to-[#c0392b] rounded-3xl blur-2xl opacity-25 group-hover:opacity-40 transition duration-500" />
               <div className="relative rounded-2xl overflow-hidden border border-gray-700/80 shadow-2xl bg-[#1e1e1e]">
                 <img
-                  src={MENTOR_HERO_IMAGE}
+                  src={settings.aibb_hero_photo || MENTOR_HERO_IMAGE}
                   alt="Rohit Singh"
                   width="320"
                   height="400"

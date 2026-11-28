@@ -1,3 +1,28 @@
+// =========================================================================================
+// 📸 MENTOR PHOTO SWITCHER (ROHIT SINGH) - 3 OPTIONS
+// =========================================================================================
+// File Path: src/data/settings.js
+//
+// KAISE SWITCH KAREIN:
+// 1. Jis image ko website par dikhana ho, uska comment '//' hata dein (Uncomment karein).
+// 2. Baaki dono options ke aage '//' laga dein (Comment karein).
+// Note: Ek waqt par sirf 1 Option uncomment rakhein!
+// =========================================================================================
+
+// 👉 OPTION 1: Grey Suit / Blazer (Corporate Look)
+// const HERO_PHOTO = "/images/mentor-opt1-suit-hero.webp";
+// const MENTOR_PHOTO = "/images/mentor-opt1-suit-mentor.webp";
+
+// 👉 OPTION 2: Black Polo T-Shirt with Glasses (Smart Tech Look)
+// const HERO_PHOTO = "/images/mentor-opt2-polo-hero.webp";
+// const MENTOR_PHOTO = "/images/mentor-opt2-polo-mentor.webp";
+
+// 👉 OPTION 3: Black Designer Kurta with Print & Glasses (Traditional Executive Look)
+const HERO_PHOTO = "/images/mentor-opt3-kurta-hero.webp";
+const MENTOR_PHOTO = "/images/mentor-opt3-kurta-mentor.webp";
+
+// =========================================================================================
+
 export const DEFAULT_SETTINGS = {
   aibb_event_date: "30 August 2026 (Sun)",
   aibb_event_date_short: "Sunday, 30 August",
@@ -5,8 +30,8 @@ export const DEFAULT_SETTINGS = {
   aibb_whatsapp_link: "https://chat.whatsapp.com/BLI4siTKaga8NoaiZnZEl0",
   aibb_email_graphic_url: "",
   aibb_event_live: "true",
-  aibb_hero_photo: "/images/rohit-singh-hero.webp",
-  aibb_mentor_photo: "/images/rohit-singh-mentor.webp",
+  aibb_hero_photo: HERO_PHOTO,
+  aibb_mentor_photo: MENTOR_PHOTO,
   aibb_award_1: "https://wsrv.nl/?url=ceoitbox.com/wp-content/uploads/2025/10/Frame-56.jpg&w=800&output=webp&q=75",
   aibb_award_2: "https://wsrv.nl/?url=ceoitbox.com/wp-content/uploads/2025/10/Frame-50.jpg&w=800&output=webp&q=75",
   aibb_award_3: "https://wsrv.nl/?url=ceoitbox.com/wp-content/uploads/2025/07/IMG_20221218_183030-scaled-e1752130505417-1024x652.jpg&w=800&output=webp&q=75",

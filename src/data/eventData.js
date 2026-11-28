@@ -1,3 +1,5 @@
+import { DEFAULT_SETTINGS } from "./settings";
+
 export const EVENT_DATA = {
   title: "India's Biggest AI Business Masterclass",
   subtitle: "Revenue Above 5Cr? More Than 5 Team Members? But Still Doing Everything Yourself?",
@@ -21,7 +23,7 @@ export const EVENT_DATA = {
     name: "Rohit Singh",
     title: "Serial Entrepreneur & Business Automation Pioneer",
     experience: "30+ Years Scaling Businesses",
-    photo: "/images/rohit-singh-mentor.webp",
+    photo: DEFAULT_SETTINGS.aibb_mentor_photo,
     stats: [
       { number: "8", label: "Companies Built & Running Autonomously" },
       { number: "₹1,050+ Cr", label: "Combined Business Empire" },
