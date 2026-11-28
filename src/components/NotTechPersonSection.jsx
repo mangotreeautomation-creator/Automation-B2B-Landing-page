@@ -51,15 +51,15 @@ const TIMELINE = [
 
 export default function NotTechPersonSection() {
   return (
-    <section className="bg-[#181818] py-16 px-4">
-      <div className="max-w-4xl mx-auto text-center">
+    <section className="bg-gradient-to-b from-[#0a0f1d] via-[#0d1424] to-[#070b14] py-16 px-4 relative overflow-hidden">
+      <div className="max-w-4xl mx-auto text-center relative z-10">
         
         <h2 className="text-3xl md:text-4xl font-extrabold text-white mb-4">
-          "But I'm Not a <span className="text-[#f39c12]">Tech Person</span>..."
+          "But I'm Not a <span className="text-[#f5d07a]">Tech Person</span>..."
         </h2>
 
-        <p className="text-gray-400 text-lg mb-10">
-          That's exactly what every business owner said about:
+        <p className="text-gray-300 text-lg mb-10">
+          That's exactly what every business owner said before every major transformation:
         </p>
 
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-10">
@@ -68,38 +68,38 @@ export default function NotTechPersonSection() {
             return (
               <div
                 key={idx}
-                className="rounded-xl p-5 border bg-[#252525] border-gray-700 flex flex-col items-center text-center"
+                className="rounded-2xl p-5 border bg-[#0f172a]/90 border-white/10 flex flex-col items-center text-center hover:border-amber-400/40 transition-all duration-300 backdrop-blur-md shadow-lg"
               >
                 {Icon === "whatsapp" ? (
                   <WhatsAppIcon className="w-8 h-8 mb-3" />
                 ) : (
                   <Icon className={`w-8 h-8 mb-3 ${item.color}`} />
                 )}
-                <p className="text-2xl font-extrabold mb-1 text-gray-400">
+                <p className="text-2xl font-black mb-1 text-gray-400">
                   {item.year}
                 </p>
-                <p className="font-bold text-sm mb-2 text-gray-300">
+                <p className="font-bold text-sm mb-2 text-white">
                   {item.tech}
                 </p>
-                <p className="text-gray-500 text-xs italic">{item.quote}</p>
+                <p className="text-gray-400 text-xs italic">{item.quote}</p>
               </div>
             );
           })}
         </div>
 
-        <p className="text-white text-xl md:text-2xl font-bold mb-8">
+        <p className="text-white text-xl md:text-2xl font-extrabold mb-8">
           Today? Try running a business without{" "}
-          <span className="text-[#f39c12]">computers, phones,</span> or{" "}
-          <span className="text-[#f39c12]">WhatsApp.</span> Impossible, right?
+          <span className="text-amber-400">computers, phones,</span> or{" "}
+          <span className="text-emerald-400">WhatsApp.</span> Impossible, right?
         </p>
 
-        <div className="bg-gradient-to-r from-[#f39c12] to-[#f5c518] rounded-2xl p-5 md:p-7 flex flex-col items-center gap-3 shadow-2xl shadow-[#f39c12]/30 max-w-xl mx-auto mb-6">
+        <div className="bg-gradient-to-r from-[#F59E0B] via-[#FFE27A] to-[#F59E0B] rounded-2xl p-6 md:p-8 flex flex-col items-center gap-3 shadow-[0_0_35px_rgba(245,158,11,0.25)] max-w-xl mx-auto mb-6">
           <Bot className="w-10 h-10 text-black" />
-          <p className="text-black text-xl md:text-2xl font-extrabold leading-tight">
+          <p className="text-black text-xl md:text-2xl font-black leading-tight">
             AI in 2026 is exactly like WhatsApp in 2015.
           </p>
-          <p className="text-black/70 text-sm font-semibold">
-            The only question is: Will you adopt it early and lead — or adopt it late and struggle?
+          <p className="text-black/80 text-sm font-semibold max-w-md">
+            Will you put your business on Auto Pilot now — or struggle while your competitors automate?
           </p>
         </div>
 

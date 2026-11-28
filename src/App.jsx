@@ -13,6 +13,7 @@ import ClientShowcase from './components/ClientShowcase';
 import AchievementsSection from './components/AchievementsSection';
 import FAQSection from './components/FAQSection';
 import FinalCTASection from './components/FinalCTASection';
+import Footer from './components/Footer';
 import RegistrationModal from './components/RegistrationModal';
 
 export default function App() {
@@ -63,8 +64,11 @@ export default function App() {
         {/* 10. Frequently Asked Questions */}
         <FAQSection />
 
-        {/* 11. Final CTA & Footer */}
+        {/* 11. Final CTA */}
         <FinalCTASection soldOut={soldOut} onOpenRegister={handleOpen} />
+
+        {/* 12. Official Brand Footer */}
+        <Footer />
       </div>
 
       {/* Central Registration Modal */}

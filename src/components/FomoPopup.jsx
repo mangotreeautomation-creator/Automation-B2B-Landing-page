@@ -15,11 +15,11 @@ const CITIES = [
 ];
 
 const TEMPLATES = [
-  (name, city) => `🎉 ${name} from ${city} just secured a seat!`,
-  (name, city) => `✅ ${name} from ${city} enrolled in AIBB`,
-  (name, city) => `🔥 ${name} (${city}) just registered!`,
-  (name, city) => `💺 ${name} from ${city} grabbed their seat`,
-  (name, city, price) => `⚡ ${name} from ${city} just paid ₹${price}`
+  (name, city) => `🎉 ${name} from ${city} registered for Auto Pilot Masterclass!`,
+  (name, city) => `✅ ${name} from ${city} joined Auto Pilot Business AI`,
+  (name, city) => `🔥 ${name} (${city}) just reserved a live seat!`,
+  (name, city) => `💺 ${name} from ${city} claimed the limited ₹299 offer`,
+  (name, city, price) => `⚡ ${name} from ${city} confirmed registration @ ₹${price}`
 ];
 
 function getRandom(arr) {
@@ -57,16 +57,17 @@ export default function FomoPopup({ price = 299, onOpenRegister }) {
         visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4 pointer-events-none"
       }`}
     >
-      <div className="bg-white rounded-lg shadow-xl border border-gray-200 px-2.5 py-2 md:px-4 md:py-3 flex items-center gap-2 md:gap-3 max-w-[230px] md:max-w-xs">
-        <div className="w-7 h-7 md:w-9 md:h-9 rounded-full bg-gradient-to-br from-[#c0392b] to-[#e74c3c] flex items-center justify-center text-white text-[10px] md:text-sm font-bold shrink-0">
+      <div className="bg-[#0f172a]/95 text-white rounded-xl shadow-2xl border border-amber-500/40 px-3 py-2.5 md:px-4 md:py-3 flex items-center gap-2.5 md:gap-3 max-w-[240px] md:max-w-xs backdrop-blur-xl">
+        <div className="w-7 h-7 md:w-9 md:h-9 rounded-full bg-gradient-to-br from-amber-500 to-red-600 flex items-center justify-center text-white text-[10px] md:text-sm font-black shrink-0 shadow-sm">
           AI
         </div>
         <div className="min-w-0">
-          <p className="text-gray-800 text-[11px] md:text-sm font-semibold leading-tight">
+          <p className="text-gray-100 text-[11px] md:text-sm font-semibold leading-tight">
             {text}
           </p>
-          <p className="text-gray-400 text-[9px] md:text-xs mt-0.5">
-            Just now · aibb.in
+          <p className="text-amber-400 text-[9px] md:text-xs mt-0.5 font-medium flex items-center gap-1">
+            <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+            Just now · autopilotbusinessai.com
           </p>
         </div>
       </div>

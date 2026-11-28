@@ -26,15 +26,15 @@ export default function AchievementsSection() {
   const settings = DEFAULT_SETTINGS;
 
   return (
-    <section className="bg-[#111111] py-16 px-4">
-      <div className="max-w-5xl mx-auto">
+    <section className="bg-gradient-to-b from-[#0a0f1d] to-[#070b14] py-16 px-4 relative overflow-hidden">
+      <div className="max-w-5xl mx-auto relative z-10">
         
         <div className="text-center mb-10">
           <h2 className="text-3xl md:text-4xl font-extrabold text-white">
-            Awards &amp; <span className="text-[#f39c12]">Recognition</span>
+            Awards &amp; <span className="text-[#f5d07a]">Recognition</span>
           </h2>
-          <p className="text-gray-400 mt-2">
-            Nationally recognized for business excellence &amp; leadership
+          <p className="text-gray-400 mt-2 text-sm">
+            Recognized nationally for excellence in enterprise automation &amp; business scaling
           </p>
         </div>
 
@@ -42,7 +42,7 @@ export default function AchievementsSection() {
           {AWARDS.map((item, idx) => (
             <div
               key={idx}
-              className="bg-[#1e1e1e] border border-gray-700 rounded-xl overflow-hidden hover:border-[#f39c12] transition-all duration-300 group"
+              className="bg-[#0f172a]/90 border border-white/10 rounded-2xl overflow-hidden hover:border-amber-400/50 hover:shadow-lg hover:shadow-amber-500/10 transition-all duration-300 group backdrop-blur-md"
             >
               <img
                 src={imgOpt(settings[item.key], 600, 0, 75)}
@@ -64,9 +64,9 @@ export default function AchievementsSection() {
                   }
                 }}
               />
-              <div className="p-3">
+              <div className="p-3.5">
                 <p className="text-white font-bold text-sm">{item.title}</p>
-                <p className="text-[#f39c12] text-xs">{item.org}</p>
+                <p className="text-amber-400 text-xs font-semibold mt-0.5">{item.org}</p>
               </div>
             </div>
           ))}

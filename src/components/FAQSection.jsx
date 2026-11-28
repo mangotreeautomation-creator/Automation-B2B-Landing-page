@@ -28,19 +28,25 @@ export default function FAQSection() {
   const [openIndex, setOpenIndex] = useState(null);
 
   return (
-    <section className="bg-[#181818] py-16 px-4">
-      <div className="max-w-3xl mx-auto">
+    <section className="bg-gradient-to-b from-[#070b14] to-[#0a0f1d] py-16 px-4 relative overflow-hidden">
+      <div className="max-w-3xl mx-auto relative z-10">
         <div className="text-center mb-10">
-          <h2 className="text-3xl md:text-4xl font-extrabold text-white">
-            Questions? <span className="text-[#f39c12]">We Have Answers.</span>
+          <span className="text-amber-400 text-xs font-bold uppercase tracking-widest bg-amber-500/10 border border-amber-500/30 px-3.5 py-1 rounded-full">
+            Got Doubts?
+          </span>
+          <h2 className="text-3xl md:text-4xl font-extrabold text-white mt-3">
+            Questions? <span className="text-[#f5d07a]">We Have Answers.</span>
           </h2>
+          <p className="text-gray-400 text-xs sm:text-sm mt-1.5">
+            Everything you need to know about the Auto Pilot Business AI Masterclass
+          </p>
         </div>
 
         <div className="space-y-3">
           {FAQS.map((item, idx) => (
             <div
               key={idx}
-              className="bg-[#1e1e1e] border border-gray-700 rounded-xl overflow-hidden cursor-pointer hover:border-gray-500 transition-colors"
+              className="bg-[#0f172a]/90 border border-white/10 rounded-2xl overflow-hidden cursor-pointer hover:border-amber-400/40 transition-all duration-300 backdrop-blur-md"
               onClick={() => setOpenIndex(openIndex === idx ? null : idx)}
             >
               <div className="flex items-center justify-between p-5">
@@ -48,7 +54,7 @@ export default function FAQSection() {
                   {item.q}
                 </p>
                 <ChevronDown
-                  className={`text-[#f39c12] w-5 h-5 shrink-0 transition-transform duration-300 ${
+                  className={`text-amber-400 w-5 h-5 shrink-0 transition-transform duration-300 ${
                     openIndex === idx ? "rotate-180" : ""
                   }`}
                 />
@@ -56,7 +62,7 @@ export default function FAQSection() {
 
               {openIndex === idx && (
                 <div className="px-5 pb-5">
-                  <p className="text-gray-400 text-sm leading-relaxed">
+                  <p className="text-gray-300 text-sm leading-relaxed border-t border-white/5 pt-3">
                     {item.a}
                   </p>
                 </div>

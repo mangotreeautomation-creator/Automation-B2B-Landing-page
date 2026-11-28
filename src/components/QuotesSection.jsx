@@ -29,20 +29,20 @@ const LEADERS = [
 
 export default function QuotesSection() {
   return (
-    <section className="bg-[#0d0d0d] py-10 px-4">
-      <div className="max-w-5xl mx-auto">
-        <div className="text-center mb-8">
-          <p className="text-[#c0392b] font-bold uppercase tracking-widest text-sm mb-2">
-            The World Is Talking
+    <section className="bg-gradient-to-b from-[#070b14] to-[#0a0f1d] py-14 px-4 relative overflow-hidden">
+      <div className="max-w-5xl mx-auto relative z-10">
+        <div className="text-center mb-10">
+          <p className="text-amber-400 font-extrabold uppercase tracking-widest text-xs mb-2">
+            Global Industry Consensus
           </p>
-          <h2 className="text-2xl md:text-3xl font-extrabold text-white leading-tight">
+          <h2 className="text-2xl md:text-4xl font-black text-white leading-tight">
             The World's Most Powerful Leaders{" "}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#c8a84b] via-[#f5d07a] to-[#c8a84b]">
-              Agree on One Thing
+            <span className="text-[#f5d07a]">
+              Agree On One Thing
             </span>
           </h2>
-          <p className="text-gray-400 mt-2 text-sm">
-            AI is not the future. It's right now. And you can't afford to ignore it.
+          <p className="text-gray-300 mt-2 text-sm max-w-xl mx-auto">
+            AI is not the future — it is happening right now. Companies on Auto Pilot will thrive; those doing manual work will fall behind.
           </p>
         </div>
 
@@ -50,11 +50,11 @@ export default function QuotesSection() {
           {LEADERS.map((item, idx) => (
             <div
               key={idx}
-              className="group relative bg-[#1a1a1a] border border-gray-700 rounded-2xl flex flex-col items-center text-center shadow-xl overflow-visible transition-all duration-300 hover:border-opacity-100 hover:shadow-2xl"
+              className="group relative bg-[#0f172a]/90 border border-white/10 rounded-2xl flex flex-col items-center text-center shadow-xl overflow-visible transition-all duration-300 hover:border-amber-400/60 hover:shadow-2xl backdrop-blur-md"
               style={{ "--accent": item.accent }}
             >
               <div
-                className="w-full h-1 rounded-t-2xl transition-all duration-300 group-hover:h-2"
+                className="w-full h-1.5 rounded-t-2xl transition-all duration-300 group-hover:h-2"
                 style={{ background: item.accent }}
               />
 

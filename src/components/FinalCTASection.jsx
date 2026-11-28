@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowRight, Users, Zap, Shield } from 'lucide-react';
+import { ArrowRight, Users, Zap, Shield, Sparkles } from 'lucide-react';
 import { DEFAULT_SETTINGS } from '../data/settings';
 
 export default function FinalCTASection({ priceOverride, soldOut = false, onOpenRegister }) {
@@ -7,24 +7,32 @@ export default function FinalCTASection({ priceOverride, soldOut = false, onOpen
   const price = priceOverride ?? 299;
 
   return (
-    <section className="bg-gradient-to-b from-[#111111] to-[#0a0a0a] py-20 px-4">
-      <div className="max-w-2xl mx-auto text-center">
+    <section className="bg-gradient-to-b from-[#0a0f1d] via-[#060913] to-[#04060c] py-20 px-4 relative overflow-hidden">
+      {/* Ambient glow */}
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[550px] h-[300px] bg-gradient-to-r from-amber-500/10 via-red-500/10 to-sky-500/10 blur-[130px] pointer-events-none rounded-full" />
+
+      <div className="max-w-2xl mx-auto text-center relative z-10">
         
+        <div className="inline-flex items-center gap-2 bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs font-bold px-4 py-1.5 rounded-full mb-4 uppercase tracking-widest">
+          <Sparkles className="w-3.5 h-3.5" />
+          The Final Decision For Your Business
+        </div>
+
         <h2 className="text-3xl md:text-4xl font-extrabold text-white mb-4">
           One Last Moment Before You Leave...
         </h2>
 
-        <p className="text-gray-400 text-lg mb-8">
-          Every minute you delay costs you more in lost efficiency, missed opportunities, and exhausting 80-hour work weeks. Your competition is already using AI.
+        <p className="text-gray-300 text-base md:text-lg mb-8 leading-relaxed">
+          Every day you run without autonomous systems costs you valuable profit, missed opportunities, and exhausting 70-hour workweeks. Your smartest competitors are already adopting AI automation.
         </p>
 
-        <div className="bg-[#1e1e1e] border-2 border-[#f39c12] rounded-2xl p-8 mb-8 shadow-2xl shadow-yellow-900/20">
-          <p className="text-gray-400 text-sm mb-2">
-            {soldOut ? "All Seats Sold Out" : "Limited Seats Available"}
+        <div className="bg-[#0f172a]/90 border-2 border-amber-500/60 rounded-2xl p-8 mb-8 shadow-2xl shadow-amber-500/10 backdrop-blur-xl">
+          <p className="text-amber-400 font-semibold text-sm mb-2">
+            {soldOut ? "All Seats Sold Out" : "⚡ Limited High-Value Seats Remaining"}
           </p>
 
-          <div className="flex items-center justify-center gap-4 mb-6">
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#c8a84b] via-[#f5d07a] to-[#c8a84b] text-6xl font-extrabold">
+          <div className="flex items-center justify-center gap-3 mb-6">
+            <span className="text-[#f5d07a] text-6xl font-black">
               ₹{price}
             </span>
             <span className="text-gray-400 text-lg font-semibold self-end mb-3">
@@ -42,57 +50,57 @@ export default function FinalCTASection({ priceOverride, soldOut = false, onOpen
           ) : (
             <button
               onClick={onOpenRegister}
-              className="btn-shimmer block w-full bg-gradient-to-r from-[#c0392b] to-[#e74c3c] text-white font-extrabold text-xl py-5 rounded-xl transition-all duration-300 shadow-lg hover:shadow-red-700/40 hover:scale-105 flex items-center justify-center gap-2"
+              className="btn-shimmer block w-full bg-gradient-to-r from-[#c0392b] via-[#e74c3c] to-[#c0392b] text-white font-extrabold text-xl py-5 rounded-xl transition-all duration-300 shadow-[0_0_30px_rgba(231,76,60,0.4)] hover:shadow-red-600/60 hover:scale-[1.02] flex items-center justify-center gap-2"
             >
-              YES! REGISTER NOW @ ₹{price}{" "}
+              PUT MY BUSINESS ON AUTO PILOT @ ₹{price}{" "}
               <ArrowRight className="w-6 h-6" />
             </button>
           )}
 
-          <p className="text-gray-500 text-xs mt-3">
-            ₹{price} Inc. GST · 100% Value
+          <p className="text-gray-400 text-xs mt-3">
+            ₹{price} Inc. GST · 100% Value Guarantee · Direct Zoom Access
           </p>
         </div>
 
         {/* 3 bullet proofs */}
-        <div className="flex flex-wrap justify-center gap-6 text-sm text-gray-400">
+        <div className="flex flex-wrap justify-center gap-6 text-sm text-gray-300">
           <div className="flex items-center gap-2">
-            <Users className="text-[#f39c12] w-4 h-4" />
-            <span>50,000+ Entrepreneurs Trained</span>
+            <Users className="text-amber-400 w-4 h-4" />
+            <span>50,000+ Business Leaders Mentored</span>
           </div>
           <div className="flex items-center gap-2">
-            <Zap className="text-[#f39c12] w-4 h-4" />
-            <span>Live Interactive Session</span>
+            <Zap className="text-amber-400 w-4 h-4" />
+            <span>3.5 Hours Live Interactive Intensive</span>
           </div>
           <div className="flex items-center gap-2">
-            <Shield className="text-[#f39c12] w-4 h-4" />
-            <span>Only ₹{price} (Inc. GST)</span>
+            <Shield className="text-amber-400 w-4 h-4" />
+            <span>Zero Coding / Technical Jargon Required</span>
           </div>
         </div>
 
-        {/* Footer with dual logos and copyright */}
-        <div className="mt-12 pt-8 border-t border-gray-800">
-          <div className="flex justify-center items-center gap-4 mb-3">
+        {/* Footer with Auto Pilot Business AI official brand marks */}
+        <div className="mt-14 pt-8 border-t border-white/10">
+          <div className="flex flex-col sm:flex-row justify-center items-center gap-4 sm:gap-6 mb-4">
             <img
-              src={settings.aibb_footer_logo}
-              alt="CEOITBOX"
-              width="120"
-              height="40"
+              src="/images/apba-logo.svg"
+              alt="Auto Pilot Business AI"
+              width="160"
+              height="45"
               loading="lazy"
-              className="h-10 object-contain opacity-60"
+              className="h-10 object-contain drop-shadow"
             />
-            <div className="w-px h-10 bg-white opacity-30" />
+            <div className="hidden sm:block w-px h-8 bg-white/20" />
             <img
-              src={settings.aibb_aibb_logo}
-              alt="AI Business Breakthrough"
-              width="120"
-              height="40"
+              src="/images/apba-badge.svg"
+              alt="Auto Pilot Business AI Masterclass"
+              width="180"
+              height="45"
               loading="lazy"
-              className="h-10 object-contain opacity-60"
+              className="h-9 object-contain drop-shadow"
             />
           </div>
-          <p className="text-gray-600 text-xs">
-            © 2025 CEOITBOX. All rights reserved.
+          <p className="text-gray-400 text-xs">
+            © {new Date().getFullYear()} Auto Pilot Business AI (<span className="text-amber-400">autopilotbusinessai.com</span>). All rights reserved.
           </p>
         </div>
 

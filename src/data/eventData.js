@@ -1,9 +1,10 @@
 import { DEFAULT_SETTINGS } from "./settings";
 
 export const EVENT_DATA = {
-  title: "India's Biggest AI Business Masterclass",
+  title: "Auto Pilot Business AI — Masterclass",
   subtitle: "Revenue Above 5Cr? More Than 5 Team Members? But Still Doing Everything Yourself?",
-  tagline: "It's time to Automate Your Business & Double Revenue With AI",
+  tagline: "Put Your Business On Auto Pilot & Double Revenue With AI Systems",
+  brandDomain: "autopilotbusinessai.com",
   date: "Sunday, 30 August 2026",
   dateShort: "30 Aug (Sun)",
   time: "10:00 AM – 1:30 PM IST",
@@ -21,7 +22,7 @@ export const EVENT_DATA = {
   
   mentor: {
     name: "Rohit Singh",
-    title: "Serial Entrepreneur & Business Automation Pioneer",
+    title: "Founder, Auto Pilot Business AI | Serial Entrepreneur & MSME Automation Pioneer",
     experience: "30+ Years Scaling Businesses",
     photo: DEFAULT_SETTINGS.aibb_mentor_photo,
     stats: [

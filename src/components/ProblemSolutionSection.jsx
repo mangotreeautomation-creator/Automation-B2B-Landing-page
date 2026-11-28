@@ -65,28 +65,32 @@ export default function ProblemSolutionSection({ priceOverride, onOpenRegister }
   const price = priceOverride ?? 299;
 
   return (
-    <section className="bg-[#111111] py-16 px-4">
-      <div className="max-w-5xl mx-auto">
+    <section className="bg-gradient-to-b from-[#0a0f1d] via-[#0d1424] to-[#070b14] py-18 px-4 relative overflow-hidden">
+      {/* Background ambient lighting */}
+      <div className="absolute top-1/2 left-0 w-[400px] h-[400px] bg-amber-500/5 blur-[140px] pointer-events-none rounded-full" />
+      <div className="absolute top-1/3 right-0 w-[400px] h-[400px] bg-sky-500/5 blur-[140px] pointer-events-none rounded-full" />
+
+      <div className="max-w-5xl mx-auto relative z-10">
         
         {/* Header */}
         <div className="text-center mb-12">
-          <span className="bg-gradient-to-r from-[#c8a84b] via-[#f5d07a] to-[#c8a84b] text-black text-sm font-bold px-5 py-1.5 rounded-full mb-4 inline-flex items-center gap-2">
-            I Will Show You{" "}
-            <span className="bg-[#c0392b] text-white font-extrabold px-3 py-0.5 rounded-full flex items-center gap-1.5">
+          <span className="bg-gradient-to-r from-[#c8a84b] via-[#f5d07a] to-[#c8a84b] text-black text-xs font-black px-5 py-2 rounded-full mb-4 inline-flex items-center gap-2 shadow-lg shadow-amber-500/20 uppercase tracking-wider">
+            Live Demonstration Inside Auto Pilot AI
+            <span className="bg-[#c0392b] text-white font-extrabold px-3 py-0.5 rounded-full flex items-center gap-1.5 text-xs">
               <span className="w-2 h-2 bg-white rounded-full animate-pulse inline-block" />
               LIVE
             </span>
           </span>
 
-          <h2 className="text-3xl md:text-4xl font-extrabold text-white mt-4 leading-tight">
-            How To Use{" "}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#c8a84b] via-[#f5d07a] to-[#c8a84b]">
-              AI To Solve Business Problems
+          <h2 className="text-3xl md:text-5xl font-black text-white mt-4 leading-tight tracking-tight">
+            How To Put Your Business On{" "}
+            <span className="gold-cyan-gradient-text">
+              Auto Pilot &amp; Eliminate
             </span>{" "}
-            Keeping You Trapped
+            The 6 Trapping Bottlenecks
           </h2>
 
-          <div className="w-16 h-1 bg-[#c0392b] mx-auto mt-4 rounded-full" />
+          <div className="w-20 h-1 bg-gradient-to-r from-amber-500 to-red-500 mx-auto mt-4 rounded-full" />
         </div>
 
         {/* 6 Problem Cards */}
@@ -94,7 +98,7 @@ export default function ProblemSolutionSection({ priceOverride, onOpenRegister }
           {PROBLEMS.map((item, idx) => (
             <div
               key={idx}
-              className="bg-[#1a1a1a] border border-gray-700/60 rounded-2xl overflow-hidden flex flex-col transition-all duration-300 hover:border-[#c0392b]/60 hover:shadow-[0_0_24px_rgba(192,57,43,0.35)] hover:-translate-y-1"
+              className="bg-[#0f172a]/95 border border-white/10 rounded-2xl overflow-hidden flex flex-col transition-all duration-300 hover:border-amber-500/50 hover:shadow-[0_0_30px_rgba(245,158,11,0.2)] hover:-translate-y-1 group backdrop-blur-md"
             >
               <div className="relative">
                 <img
@@ -104,23 +108,23 @@ export default function ProblemSolutionSection({ priceOverride, onOpenRegister }
                   height="176"
                   loading="lazy"
                   decoding="async"
-                  className="w-full h-44 object-cover"
+                  className="w-full h-44 object-cover group-hover:scale-105 transition-transform duration-500"
                 />
-                <div className="absolute bottom-3 left-3 bg-black/70 text-white text-xs font-bold px-3 py-1 rounded-full">
-                  Problem {item.number}
+                <div className="absolute bottom-3 left-3 bg-[#070b14]/90 border border-white/10 text-white text-xs font-bold px-3 py-1 rounded-full backdrop-blur-md">
+                  Bottleneck #{item.number}
                 </div>
               </div>
 
-              <div className="p-4 flex flex-col flex-1">
+              <div className="p-5 flex flex-col flex-1">
                 <h3 className="text-white font-extrabold text-base mb-3 leading-snug">
                   {item.title}
                 </h3>
                 <div className="flex items-center gap-1.5 mb-2">
-                  <span className="text-[10px] font-extrabold tracking-widest bg-gradient-to-r from-[#c8a84b] via-[#f5d07a] to-[#c8a84b] text-transparent bg-clip-text uppercase">
-                    ⚡ Solution
+                  <span className="text-xs font-extrabold tracking-widest text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-300 uppercase">
+                    ⚡ Auto Pilot Solution
                   </span>
                 </div>
-                <p className="text-gray-400 text-sm leading-relaxed">
+                <p className="text-gray-300 text-sm leading-relaxed">
                   {item.solution}
                 </p>
               </div>
@@ -132,13 +136,13 @@ export default function ProblemSolutionSection({ priceOverride, onOpenRegister }
         <div className="text-center">
           <button
             onClick={onOpenRegister}
-            className="btn-shimmer inline-flex items-center gap-2 bg-gradient-to-r from-[#c0392b] to-[#e74c3c] text-white font-extrabold text-lg px-10 py-4 rounded-full transition-all duration-300 shadow-lg hover:shadow-red-700/50 hover:scale-105"
+            className="btn-shimmer inline-flex items-center gap-2 bg-gradient-to-r from-[#c0392b] via-[#e74c3c] to-[#c0392b] text-white font-extrabold text-lg px-10 py-4 rounded-full transition-all duration-300 shadow-[0_0_30px_rgba(231,76,60,0.4)] hover:shadow-red-600/60 hover:scale-105"
           >
-            REGISTER @ ₹{price} ONLY
+            CLAIM YOUR AUTO PILOT SEAT @ ₹{price} ONLY
             <ArrowRight className="w-5 h-5" />
           </button>
-          <p className="text-gray-500 text-xs mt-2">
-            <span className="line-through">₹999</span> → ₹{price} Inc. GST · Limited seats available.
+          <p className="text-gray-400 text-xs mt-2">
+            <span className="line-through text-red-400">₹999</span> → ₹{price} Inc. GST · 100% Actionable AI Blueprint
           </p>
         </div>
 

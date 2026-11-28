@@ -24,6 +24,14 @@ const MENTOR_PHOTO = "/images/mentor-opt3-kurta-mentor.webp";
 // =========================================================================================
 
 export const DEFAULT_SETTINGS = {
+  brand_name: "Auto Pilot Business AI",
+  brand_domain: "autopilotbusinessai.com",
+  brand_website_url: "https://autopilotbusinessai.com",
+  brand_support_email: "support@autopilotbusinessai.com",
+  brand_logo: "/images/apba-logo.svg",
+  brand_badge: "/images/apba-badge.svg",
+  brand_icon: "/images/apba-icon.svg",
+
   aibb_event_date: "30 August 2026 (Sun)",
   aibb_event_date_short: "Sunday, 30 August",
   aibb_event_time: "10:00 AM - 1:30 PM",
@@ -32,14 +40,17 @@ export const DEFAULT_SETTINGS = {
   aibb_event_live: "true",
   aibb_hero_photo: HERO_PHOTO,
   aibb_mentor_photo: MENTOR_PHOTO,
+  
   aibb_award_1: "https://wsrv.nl/?url=ceoitbox.com/wp-content/uploads/2025/10/Frame-56.jpg&w=800&output=webp&q=75",
   aibb_award_2: "https://wsrv.nl/?url=ceoitbox.com/wp-content/uploads/2025/10/Frame-50.jpg&w=800&output=webp&q=75",
   aibb_award_3: "https://wsrv.nl/?url=ceoitbox.com/wp-content/uploads/2025/07/IMG_20221218_183030-scaled-e1752130505417-1024x652.jpg&w=800&output=webp&q=75",
   aibb_award_4: "https://wsrv.nl/?url=ceoitbox.com/wp-content/uploads/2025/10/Frame-52.jpg&w=800&output=webp&q=75",
   aibb_award_5: "https://wsrv.nl/?url=ceoitbox.com/wp-content/uploads/2025/10/Frame-53.jpg&w=800&output=webp&q=75",
   aibb_award_6: "https://wsrv.nl/?url=ceoitbox.com/wp-content/uploads/2025/10/Frame-54.jpg&w=800&output=webp&q=75",
-  aibb_footer_logo: "https://media.base44.com/images/public/69a179956c858b71654d7501/6e9942e6b_CEOITBOXBird.png",
-  aibb_aibb_logo: "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/69a179956c858b71654d7501/a6e61da5a_52b9013e-2608-459f-858c-9120e049d40c.png"
+  
+  // Custom brand logos for Auto Pilot Business AI
+  aibb_footer_logo: "/images/apba-logo.svg",
+  aibb_aibb_logo: "/images/apba-badge.svg"
 };
 
 export const imgOpt = (url, width = 800, height = 0, quality = 80) => {
