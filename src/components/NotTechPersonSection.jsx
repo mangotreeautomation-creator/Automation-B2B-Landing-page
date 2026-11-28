@@ -24,82 +24,82 @@ const TIMELINE = [
     tech: "Computers",
     quote: `"I'll stick to my paper registers"`,
     icon: Monitor,
-    color: "text-cyan-400",
+    color: "text-[#E9AD29]",
   },
   {
     year: "2005",
     tech: "Mobile Phones",
     quote: `"Too complicated, not meant for trade"`,
     icon: Smartphone,
-    color: "text-blue-400",
+    color: "text-[#E9AD29]",
   },
   {
     year: "2015",
     tech: "WhatsApp Business",
     quote: `"My B2B clients don't use messaging"`,
     icon: "whatsapp",
-    color: "text-emerald-400",
+    color: "text-[#25D366]",
   },
   {
     year: "2026",
     tech: "AutoPilot AI",
     quote: `"I am not a technical person..."`,
     icon: Bot,
-    color: "text-indigo-400",
+    color: "text-[#E9AD29]",
   },
 ];
 
 export default function NotTechPersonSection() {
   return (
-    <section className="bg-[#0F172A] py-16 px-4">
-      <div className="max-w-4xl mx-auto text-center">
+    <section className="bg-[#EDEBE4] py-20 px-4 sm:px-6 lg:px-8 text-[#1A1918]">
+      <div className="max-w-5xl mx-auto text-center">
         
-        <h2 className="text-3xl md:text-4xl font-extrabold text-white mb-4">
-          "I Lack Technical Skills" — <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#00F0FF] to-[#38BDF8]">The Costly Misconception Stalling Growth</span>
+        <h2 className="text-3xl md:text-5xl font-extrabold text-[#1E3A2F] mb-4 leading-tight">
+          "I Lack Technical Skills" —{" "}
+          <span className="text-[#E9AD29]">
+            The Costly Misconception Stalling Growth
+          </span>
         </h2>
 
-        <p className="text-gray-400 text-lg mb-10 max-w-2xl mx-auto">
+        <p className="text-[#4E5652] text-base sm:text-lg mb-12 max-w-2xl mx-auto leading-relaxed">
           That is precisely what every traditional business owner repeated about every milestone:
         </p>
 
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-10">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 mb-12">
           {TIMELINE.map((item, idx) => {
             const Icon = item.icon;
             return (
               <div
                 key={idx}
-                className="rounded-xl p-5 border bg-[#131D30] border-slate-700/80 hover:border-cyan-400/40 transition-colors flex flex-col items-center text-center shadow-lg"
+                className="rounded-3xl p-6 border bg-[#1E3A2F] border-[#2D5645] hover:border-[#E9AD29] transition-all flex flex-col items-center text-center shadow-xl text-white"
               >
                 {Icon === "whatsapp" ? (
-                  <WhatsAppIcon className="w-8 h-8 mb-3" />
+                  <WhatsAppIcon className="w-10 h-10 mb-3" />
                 ) : (
-                  <Icon className={`w-8 h-8 mb-3 ${item.color}`} />
+                  <Icon className={`w-10 h-10 mb-3 ${item.color}`} />
                 )}
-                <p className="text-2xl font-extrabold mb-1 text-slate-300">
+                <p className="text-3xl font-extrabold mb-1 text-[#E9AD29]">
                   {item.year}
                 </p>
-                <p className="font-bold text-sm mb-2 text-white">
+                <p className="font-extrabold text-sm mb-2 text-white">
                   {item.tech}
                 </p>
-                <p className="text-gray-400 text-xs italic">{item.quote}</p>
+                <p className="text-[#A2B3AA] text-xs italic">{item.quote}</p>
               </div>
             );
           })}
         </div>
 
-        <p className="text-white text-xl md:text-2xl font-bold mb-8">
+        <p className="text-[#1E3A2F] text-xl sm:text-2xl font-extrabold mb-8 max-w-3xl mx-auto leading-snug">
           Today? Try running any modern enterprise without{" "}
-          <span className="text-cyan-400">computers, smartphones,</span> or{" "}
-          <span className="text-cyan-400">WhatsApp.</span> Completely unthinkable, right?
+          <span className="text-[#E9AD29]">computers, smartphones,</span> or{" "}
+          <span className="text-[#E9AD29]">WhatsApp.</span> Completely unthinkable, right?
         </p>
 
-        <div className="bg-gradient-to-r from-[#00F0FF] via-[#38BDF8] to-[#818CF8] text-slate-950 rounded-2xl p-6 md:p-8 flex flex-col items-center gap-3 shadow-2xl shadow-cyan-500/25 max-w-xl mx-auto mb-6">
-          <Bot className="w-10 h-10 text-slate-950" />
-          <p className="text-slate-950 text-xl md:text-2xl font-extrabold leading-tight">
+        <div className="bg-[#E9AD29] text-[#1A1918] rounded-3xl p-6 md:p-8 flex flex-col items-center gap-3 shadow-xl border border-[#D99E1F] max-w-xl mx-auto">
+          <Bot className="w-10 h-10 text-[#1A1918]" />
+          <p className="text-[#1A1918] text-xl md:text-2xl font-black leading-tight">
             Auto Pilot Business AI in 2026 is what WhatsApp was in 2015.
-          </p>
-          <p className="text-slate-900 text-sm font-semibold">
-            The only strategic choice: Will you adopt systems early and dominate — or resist and struggle to survive?
           </p>
         </div>
 

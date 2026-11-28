@@ -6,38 +6,38 @@ export default function FAQSection() {
   const [openIndex, setOpenIndex] = useState(null);
 
   return (
-    <section className="bg-[#0F172A] py-16 px-4 border-t border-slate-800/80">
-      <div className="max-w-3xl mx-auto">
-        <div className="text-center mb-10">
-          <h2 className="text-3xl md:text-4xl font-extrabold text-white">
-            Frequently Addressed <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#00F0FF] to-[#38BDF8]">Inquiries &amp; Answers</span>
+    <section className="bg-[#EDEBE4] py-20 px-4 sm:px-6 lg:px-8 text-[#1A1918]">
+      <div className="max-w-4xl mx-auto">
+        <div className="text-center mb-12">
+          <h2 className="text-3xl md:text-5xl font-extrabold text-[#1E3A2F]">
+            Frequently Addressed <span className="text-[#E9AD29]">Inquiries &amp; Answers</span>
           </h2>
-          <p className="text-gray-400 text-sm mt-2">
+          <p className="text-[#4E5652] text-sm sm:text-base mt-2">
             Everything you need to know about the Auto Pilot Business AI Masterclass
           </p>
         </div>
 
-        <div className="space-y-3">
+        <div className="space-y-4">
           {EVENT_DATA.faqs.map((item, idx) => (
             <div
               key={idx}
-              className="bg-[#131D30] border border-slate-700/80 rounded-xl overflow-hidden cursor-pointer hover:border-cyan-400/50 transition-colors shadow-md"
+              className="bg-[#1E3A2F] border border-[#2D5645] rounded-3xl overflow-hidden cursor-pointer hover:border-[#E9AD29] transition-all shadow-lg text-white"
               onClick={() => setOpenIndex(openIndex === idx ? null : idx)}
             >
-              <div className="flex items-center justify-between p-5">
-                <p className="text-white font-semibold text-sm md:text-base pr-4">
+              <div className="flex items-center justify-between p-5 sm:p-6">
+                <p className="font-extrabold text-sm sm:text-base pr-4 text-white">
                   {item.q}
                 </p>
-                <ChevronDown
-                  className={`text-[#38BDF8] w-5 h-5 shrink-0 transition-transform duration-300 ${
-                    openIndex === idx ? "rotate-180" : ""
-                  }`}
-                />
+                <div className={`w-8 h-8 rounded-full bg-[#152720] flex items-center justify-center shrink-0 transition-transform duration-300 ${
+                  openIndex === idx ? "rotate-180" : ""
+                }`}>
+                  <ChevronDown className="text-[#E9AD29] w-4 h-4" />
+                </div>
               </div>
 
               {openIndex === idx && (
-                <div className="px-5 pb-5 border-t border-slate-700/40 pt-3">
-                  <p className="text-gray-300 text-sm leading-relaxed">
+                <div className="px-5 sm:px-6 pb-6 border-t border-[#2D5645] pt-4">
+                  <p className="text-[#D8E2DC] text-sm sm:text-base leading-relaxed">
                     {item.a}
                   </p>
                 </div>

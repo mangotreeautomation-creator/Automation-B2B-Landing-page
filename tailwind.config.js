@@ -7,26 +7,29 @@ export default {
   theme: {
     extend: {
       colors: {
-        brand: {
-          dark: '#0d0d0d',
-          darker: '#080808',
-          card: '#161616',
-          cardHover: '#1f1f1f',
-          border: 'rgba(255, 255, 255, 0.08)',
-          borderHover: 'rgba(255, 255, 255, 0.18)',
-          red: '#c0392b',
-          redHover: '#e74c3c',
-          redGlow: '#ff3b30',
-          gold: '#c8a84b',
-          goldLight: '#f5d07a',
-          goldDark: '#9b7e28',
-          green: '#25d366',
+        theme: {
+          cream: '#EDEBE4',        // Warm Linen / Oatmeal canvas
+          creamLight: '#F7F5EF',   // Off-white soft panel
+          creamDark: '#E2DECF',    // Muted linen border
+          pine: '#244537',         // British Racing Forest Pine
+          pineDark: '#1A3328',     // Deep Hunter Pine
+          pineLight: '#325C4B',    // Muted Sage Pine
+          pineCard: '#1E3A2F',     // Card Forest Green
+          gold: '#E9AD29',         // Warm Golden Ochre
+          goldHover: '#F2B835',    // Luminous Honey
+          goldDark: '#C9911C',     // Deep Amber
+          charcoal: '#242324',     // Dark slate flip card
+          charcoalDark: '#1A191A', // Jet Black widget
+          mint: '#D1E7DD',         // Mint pill
+          mintText: '#1B4734',     // Dark text on mint
+          darkText: '#1A1918',     // Rich dark text
+          sage: '#2B5341',         // Sage green for active flip digits
         }
       },
       fontFamily: {
-        sans: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
-        heading: ['Sora', 'Barlow Condensed', 'sans-serif'],
-        condensed: ['Barlow Condensed', 'sans-serif'],
+        sans: ['Outfit', 'Plus Jakarta Sans', 'Inter', '-apple-system', 'sans-serif'],
+        heading: ['Outfit', 'Plus Jakarta Sans', 'sans-serif'],
+        mono: ['JetBrains Mono', 'monospace'],
       },
       animation: {
         'marquee': 'marquee 35s linear infinite',
@@ -34,8 +37,6 @@ export default {
         'pulse-glow': 'pulseGlow 2.5s ease-in-out infinite',
         'shimmer': 'shimmer 2.5s linear infinite',
         'bounce-subtle': 'bounceSubtle 3s ease-in-out infinite',
-        'fade-in': 'fadeIn 0.4s ease-out forwards',
-        'scale-in': 'scaleIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards',
       },
       keyframes: {
         marquee: {
@@ -48,11 +49,11 @@ export default {
         },
         pulseGlow: {
           '0%, 100%': {
-            boxShadow: '0 0 15px rgba(192, 57, 43, 0.4), 0 0 30px rgba(192, 57, 43, 0.2)',
+            boxShadow: '0 0 15px rgba(233, 173, 41, 0.4), 0 0 30px rgba(233, 173, 41, 0.2)',
             transform: 'scale(1)',
           },
           '50%': {
-            boxShadow: '0 0 25px rgba(231, 76, 60, 0.7), 0 0 50px rgba(231, 76, 60, 0.35)',
+            boxShadow: '0 0 25px rgba(233, 173, 41, 0.7), 0 0 50px rgba(233, 173, 41, 0.35)',
             transform: 'scale(1.02)',
           },
         },
@@ -63,14 +64,6 @@ export default {
         bounceSubtle: {
           '0%, 100%': { transform: 'translateY(0)' },
           '50%': { transform: 'translateY(-6px)' },
-        },
-        fadeIn: {
-          '0%': { opacity: '0', transform: 'translateY(8px)' },
-          '100%': { opacity: '1', transform: 'translateY(0)' },
-        },
-        scaleIn: {
-          '0%': { opacity: '0', transform: 'scale(0.95)' },
-          '100%': { opacity: '1', transform: 'scale(1)' },
         },
       },
     },

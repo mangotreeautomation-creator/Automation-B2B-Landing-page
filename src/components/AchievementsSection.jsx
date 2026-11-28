@@ -26,23 +26,23 @@ export default function AchievementsSection() {
   const settings = DEFAULT_SETTINGS;
 
   return (
-    <section className="bg-[#0B0F19] py-16 px-4">
-      <div className="max-w-5xl mx-auto">
+    <section className="bg-[#152720] py-20 px-4 sm:px-6 lg:px-8 text-white">
+      <div className="max-w-6xl mx-auto">
         
-        <div className="text-center mb-10">
-          <h2 className="text-3xl md:text-4xl font-extrabold text-white">
-            Proven Track Record Of <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#00F0FF] to-[#38BDF8]">Industry Excellence</span>
+        <div className="text-center mb-12">
+          <h2 className="text-3xl md:text-5xl font-extrabold text-white">
+            Proven Track Record Of <span className="text-[#E9AD29]">Industry Excellence</span>
           </h2>
-          <p className="text-gray-400 mt-2 text-sm">
+          <p className="text-[#A2B3AA] mt-2 text-sm sm:text-base">
             Recognized nationally by foremost enterprise and leadership platforms
           </p>
         </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-5">
           {AWARDS.map((item, idx) => (
             <div
               key={idx}
-              className="bg-[#131D30] border border-slate-700/80 rounded-xl overflow-hidden hover:border-cyan-400/50 transition-all duration-300 group shadow-lg"
+              className="bg-[#1E3A2F] border border-[#2D5645] rounded-3xl overflow-hidden hover:border-[#E9AD29] transition-all duration-300 group shadow-xl"
             >
               <img
                 src={imgOpt(settings[item.key], 600, 0, 75)}
@@ -50,22 +50,22 @@ export default function AchievementsSection() {
                 width="400"
                 height="160"
                 loading="lazy"
-                className="w-full h-40 object-cover group-hover:scale-105 transition-transform duration-300"
+                className="w-full h-44 object-cover group-hover:scale-105 transition-transform duration-300"
                 onError={(e) => {
                   const parent = e.currentTarget.parentElement;
                   if (parent && !parent.querySelector(".award-placeholder")) {
                     e.currentTarget.style.display = "none";
                     const placeholder = document.createElement("div");
                     placeholder.className =
-                      "award-placeholder w-full h-40 flex flex-col items-center justify-center bg-slate-800 text-gray-400";
-                    placeholder.innerHTML = `<span class="text-xs font-bold text-center p-3">${item.title}</span>`;
+                      "award-placeholder w-full h-44 flex flex-col items-center justify-center bg-[#152720] text-[#A2B3AA]";
+                    placeholder.innerHTML = `<span class="text-xs font-bold text-center p-4">${item.title}</span>`;
                     parent.appendChild(placeholder);
                   }
                 }}
               />
-              <div className="p-3 bg-[#0F172A] border-t border-slate-700/80">
-                <p className="text-white text-xs font-bold truncate">{item.title}</p>
-                <p className="text-cyan-400 text-[10px] truncate mt-0.5">{item.org}</p>
+              <div className="p-4 bg-[#152720] border-t border-[#2D5645]">
+                <p className="text-white text-xs sm:text-sm font-extrabold truncate">{item.title}</p>
+                <p className="text-[#E9AD29] text-[11px] truncate mt-0.5">{item.org}</p>
               </div>
             </div>
           ))}

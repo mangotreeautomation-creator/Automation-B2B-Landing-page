@@ -67,14 +67,14 @@ const REPEATED_CLIENTS = [...CLIENTS, ...CLIENTS];
 
 export default function ClientShowcase() {
   return (
-    <section className="bg-[#090D16] py-10 px-0 overflow-hidden border-t border-b border-slate-800/80">
-      <div className="text-center mb-6 px-4">
-        <p className="text-cyan-400 font-bold uppercase tracking-widest text-xs mb-1">
+    <section className="bg-[#EDEBE4] py-14 px-0 overflow-hidden border-t border-b border-[#E2DECF]">
+      <div className="text-center mb-8 px-4">
+        <p className="text-[#1E3A2F] font-extrabold uppercase tracking-widest text-xs mb-1">
           Proven Industry Track Record
         </p>
-        <h2 className="text-xl md:text-2xl font-extrabold text-white">
+        <h2 className="text-2xl md:text-4xl font-extrabold text-[#1E3A2F]">
           Trusted Across{" "}
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#00F0FF] via-[#38BDF8] to-[#818CF8]">
+          <span className="text-[#E9AD29]">
             Scaled Indian Business Enterprises
           </span>
         </h2>
@@ -91,7 +91,7 @@ export default function ClientShowcase() {
           {REPEATED_CLIENTS.map((item, idx) => (
             <div
               key={idx}
-              className="bg-[#131D30] border border-slate-700/80 rounded-xl px-5 py-3 flex items-center justify-center flex-shrink-0 shadow-sm"
+              className="bg-[#1E3A2F] border border-[#2D5645] rounded-2xl px-6 py-4 flex items-center justify-center flex-shrink-0 shadow-md"
             >
               <img
                 src={item.img}
@@ -99,14 +99,9 @@ export default function ClientShowcase() {
                 width="120"
                 height="36"
                 loading="lazy"
-                className="h-9 object-contain opacity-80 filter brightness-125"
+                className="h-8 object-contain brightness-200 contrast-125"
                 onError={(e) => {
-                  const parent = e.target.parentElement;
                   e.target.style.display = "none";
-                  const span = document.createElement("span");
-                  span.textContent = item.name;
-                  span.className = "text-sm font-semibold text-gray-300 px-2";
-                  parent.appendChild(span);
                 }}
               />
             </div>

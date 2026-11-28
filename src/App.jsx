@@ -24,7 +24,7 @@ export default function App() {
   const handleClose = () => setModalOpen(false);
 
   return (
-    <div className="bg-[#090D16] min-h-screen font-sans text-gray-100 selection:bg-cyan-500 selection:text-black">
+    <div className="bg-[#EDEBE4] min-h-screen font-sans text-[#1A1918] selection:bg-[#E9AD29] selection:text-black">
       {/* Floating notifications & sticky bar */}
       <FomoPopup price={299} onOpenRegister={handleOpen} />
       <StickyBar soldOut={soldOut} onOpenRegister={handleOpen} />

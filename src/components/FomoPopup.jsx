@@ -57,15 +57,15 @@ export default function FomoPopup({ price = 299, onOpenRegister }) {
         visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4 pointer-events-none"
       }`}
     >
-      <div className="bg-[#0F172A] rounded-xl shadow-2xl border border-cyan-500/30 px-3 py-2.5 md:px-4 md:py-3 flex items-center gap-2.5 md:gap-3 max-w-[240px] md:max-w-xs backdrop-blur-md">
-        <div className="w-7 h-7 md:w-9 md:h-9 rounded-full bg-gradient-to-br from-[#00F0FF] to-[#38BDF8] flex items-center justify-center text-slate-950 text-[10px] md:text-sm font-black shrink-0 shadow-md">
+      <div className="bg-[#1E3A2F] rounded-2xl shadow-2xl border border-[#2D5645] px-3.5 py-3 flex items-center gap-3 max-w-[260px] md:max-w-xs backdrop-blur-md text-white">
+        <div className="w-8 h-8 rounded-full bg-[#E9AD29] text-[#152720] flex items-center justify-center text-xs font-black shrink-0 shadow-md">
           AP
         </div>
         <div className="min-w-0">
-          <p className="text-white text-[11px] md:text-sm font-semibold leading-tight">
+          <p className="text-white text-xs font-bold leading-tight">
             {text}
           </p>
-          <p className="text-cyan-400/80 text-[9px] md:text-xs mt-0.5 font-medium">
+          <p className="text-[#E9AD29] text-[10px] mt-0.5 font-semibold">
             Just now · autopilotbusinessai.com
           </p>
         </div>

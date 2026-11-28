@@ -10,7 +10,7 @@ export default function AnnouncementBar({ onOpenRegister }) {
           <Flame className="w-3.5 h-3.5 text-cyan-400" />
           Special Flash Offer
         </span>
-        
+
         <span className="flex items-center gap-1.5">
           <span>⚡ EXCLUSIVE FLASH PASS: ENROLL NOW FOR JUST</span>
           <span className="text-cyan-300 font-extrabold text-sm sm:text-base underline decoration-cyan-400 underline-offset-4">

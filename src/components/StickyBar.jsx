@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowRight } from 'lucide-react';
+import { ArrowUpRight } from 'lucide-react';
 import { DEFAULT_SETTINGS } from '../data/settings';
 
 export default function StickyBar({ priceOverride, soldOut = false, onOpenRegister }) {
@@ -8,19 +8,19 @@ export default function StickyBar({ priceOverride, soldOut = false, onOpenRegist
 
   return (
     <div
-      className="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 w-[92%] max-w-xl px-4 py-3 rounded-2xl shadow-2xl"
+      className="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 w-[92%] max-w-xl px-5 py-3 rounded-full shadow-2xl"
       style={{
-        background: "rgba(11, 15, 25, 0.94)",
-        backdropFilter: "blur(14px)",
-        border: "1px solid rgba(56, 189, 248, 0.25)",
+        background: "rgba(30, 58, 47, 0.95)",
+        backdropFilter: "blur(16px)",
+        border: "1px solid rgba(233, 173, 41, 0.35)",
       }}
     >
       <div className="flex items-center justify-between gap-3">
         <div className="min-w-0">
-          <p className="text-white font-bold text-xs leading-tight">
+          <p className="text-white font-extrabold text-xs sm:text-sm leading-tight truncate">
             {settings.aibb_event_date}
           </p>
-          <p className="text-cyan-400 text-[10px] mt-0.5">
+          <p className="text-[#E9AD29] text-[10px] sm:text-xs mt-0.5 font-bold truncate">
             {settings.aibb_event_time} · Online (Zoom)
           </p>
         </div>
@@ -28,17 +28,19 @@ export default function StickyBar({ priceOverride, soldOut = false, onOpenRegist
         {soldOut ? (
           <button
             disabled
-            className="bg-slate-800 text-gray-400 font-extrabold text-xs px-4 py-2.5 rounded-full flex items-center gap-1.5 whitespace-nowrap cursor-not-allowed opacity-80"
+            className="bg-[#152720] text-gray-400 font-extrabold text-xs px-5 py-2.5 rounded-full cursor-not-allowed opacity-80"
           >
             🚫 SOLD OUT
           </button>
         ) : (
           <button
             onClick={onOpenRegister}
-            className="btn-shimmer bg-gradient-to-r from-[#FF5E36] via-[#FF4D2D] to-[#E02600] text-white font-extrabold text-xs px-5 py-2.5 rounded-full flex items-center gap-1.5 whitespace-nowrap shadow-[0_0_15px_rgba(255,94,54,0.4)] hover:scale-105 transition-transform"
+            className="bg-[#E9AD29] hover:bg-[#F2B835] text-[#152720] font-black text-xs sm:text-sm px-5 py-2.5 rounded-full flex items-center gap-2 whitespace-nowrap shadow-md hover:scale-105 transition-all group cursor-pointer"
           >
-            Register @ ₹{price}{" "}
-            <ArrowRight className="w-3.5 h-3.5" />
+            <span>Register @ ₹{price}</span>
+            <div className="w-5 h-5 rounded-full bg-[#152720] text-white flex items-center justify-center shrink-0 group-hover:rotate-45 transition-transform">
+              <ArrowUpRight className="w-3 h-3" />
+            </div>
           </button>
         )}
       </div>

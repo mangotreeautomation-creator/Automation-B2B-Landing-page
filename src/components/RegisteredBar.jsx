@@ -16,28 +16,28 @@ export default function RegisteredBar() {
   }, []);
 
   return (
-    <div className="w-[92%] md:w-[80%] max-w-2xl mx-auto bg-[#101726] border border-cyan-500/30 rounded-xl px-3 py-2.5 md:px-5 md:py-3 mb-6 shadow-lg backdrop-blur-md">
-      <div className="flex items-center justify-between mb-1.5">
-        <span className="text-white font-extrabold text-xs md:text-sm flex items-center gap-1.5">
-          🔥 {count.toLocaleString("en-IN")} Ambitious Founders Enrolled
+    <div className="w-[92%] md:w-[80%] max-w-2xl mx-auto bg-[#1E3A2F] border border-[#2D5645] rounded-2xl px-4 py-3 md:px-6 md:py-3.5 mb-8 shadow-xl text-white">
+      <div className="flex items-center justify-between mb-2">
+        <span className="font-extrabold text-xs md:text-sm flex items-center gap-1.5 text-white">
+          <span className="text-[#E9AD29]">🔥</span> {count.toLocaleString("en-IN")} Ambitious Founders Enrolled
         </span>
-        <span className="text-[#FF5E36] font-bold text-xs md:text-sm">
+        <span className="text-[#E9AD29] font-bold text-xs md:text-sm">
           Only {(1500 - count).toLocaleString("en-IN")} spots left
         </span>
       </div>
 
-      <div className="w-full bg-slate-800 rounded-full h-2 overflow-hidden">
+      <div className="w-full bg-[#152720] rounded-full h-2.5 overflow-hidden border border-[#244537]">
         <div
-          className="h-2 rounded-full bg-gradient-to-r from-[#00F0FF] via-[#38BDF8] to-[#FF5E36] transition-all duration-1000"
+          className="h-full rounded-full bg-gradient-to-r from-[#E9AD29] via-[#F2B835] to-[#E9AD29] transition-all duration-1000 shadow-sm"
           style={{ width: `${Math.min((count / 1500) * 100, 100).toFixed(1)}%` }}
         />
       </div>
 
-      <div className="flex items-center justify-between mt-1.5">
-        <span className="text-gray-400 text-[10px]">
+      <div className="flex items-center justify-between mt-2 text-[11px]">
+        <span className="text-[#A2B3AA]">
           Live Seats for {settings.aibb_event_date_short}
         </span>
-        <span className="text-cyan-400 text-[10px] font-semibold">
+        <span className="text-[#E9AD29] font-bold">
           {(100 - Math.min((count / 1500) * 100, 100)).toFixed(0)}% Capacity Remaining
         </span>
       </div>

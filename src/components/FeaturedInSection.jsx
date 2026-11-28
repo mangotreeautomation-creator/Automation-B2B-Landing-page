@@ -34,14 +34,14 @@ const REPEATED_LOGOS = [...LOGOS, ...LOGOS, ...LOGOS];
 
 export default function FeaturedInSection() {
   return (
-    <section className="bg-[#0B101D] py-6 border-t border-b border-slate-800/80 overflow-hidden">
-      <p className="text-center text-cyan-400/90 text-xs font-bold uppercase tracking-widest mb-4">
+    <section className="bg-[#EDEBE4] py-8 border-t border-b border-[#E2DECF] overflow-hidden">
+      <p className="text-center text-[#1E3A2F] text-xs font-extrabold uppercase tracking-widest mb-5">
         Prominently Featured Across National Platforms
       </p>
 
       <div className="relative w-full overflow-hidden">
         <div
-          className="flex gap-12 items-center"
+          className="flex gap-14 items-center"
           style={{
             animation: "marquee-featured 30s linear infinite",
             width: "max-content",
@@ -52,8 +52,8 @@ export default function FeaturedInSection() {
               key={idx}
               src={item.img}
               alt={item.name}
-              width="120"
-              height="40"
+              width="130"
+              height="42"
               loading="lazy"
               className="h-10 object-contain featured-logo"
               onError={(e) => {
@@ -70,8 +70,8 @@ export default function FeaturedInSection() {
           100% { transform: translateX(-33.333%); }
         }
         .featured-logo {
-          opacity: 0.6;
-          filter: grayscale(1) brightness(1.6);
+          opacity: 0.75;
+          filter: grayscale(1) contrast(1.2);
           transition: opacity 0.3s, filter 0.3s;
         }
         .featured-logo:hover {
