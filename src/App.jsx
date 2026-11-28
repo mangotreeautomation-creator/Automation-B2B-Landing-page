@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import AnnouncementBar from './components/AnnouncementBar';
 import FomoPopup from './components/FomoPopup';
 import StickyBar from './components/StickyBar';
 import HeroSection from './components/HeroSection';
@@ -24,7 +25,10 @@ export default function App() {
   const handleClose = () => setModalOpen(false);
 
   return (
-    <div className="bg-[#1a1a1a] min-h-screen font-sans">
+    <div className="bg-[#090D16] min-h-screen font-sans text-gray-100 selection:bg-cyan-500 selection:text-black">
+      {/* Top Announcement Bar */}
+      <AnnouncementBar onOpenRegister={handleOpen} />
+
       {/* Floating notifications & sticky bar */}
       <FomoPopup price={299} onOpenRegister={handleOpen} />
       <StickyBar soldOut={soldOut} onOpenRegister={handleOpen} />
@@ -67,7 +71,7 @@ export default function App() {
         {/* 11. Final CTA */}
         <FinalCTASection soldOut={soldOut} onOpenRegister={handleOpen} />
 
-        {/* 12. Official Brand Footer */}
+        {/* 12. Full Brand Footer */}
         <Footer />
       </div>
 

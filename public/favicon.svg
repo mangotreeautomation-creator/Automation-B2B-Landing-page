@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <linearGradient id="aiGradFav" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+    <radialGradient id="bgGlowFav" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#090D16" />
+    </radialGradient>
+  </defs>
+  <circle cx="50" cy="50" r="48" fill="url(#bgGlowFav)" stroke="#38BDF8" stroke-width="3" />
+  <ellipse cx="50" cy="50" rx="40" ry="16" stroke="#38BDF8" stroke-width="2" stroke-dasharray="4 2" opacity="0.6" transform="rotate(-28 50 50)" />
+  <path d="M 50 18 L 16 54 L 38 56 L 50 36 Z" fill="url(#aiGradFav)" />
+  <path d="M 50 18 L 84 54 L 62 56 L 50 36 Z" fill="url(#aiGradFav)" />
+  <path d="M 50 14 L 57 52 L 50 68 L 43 52 Z" fill="#FFFFFF" />
+  <circle cx="50" cy="46" r="5" fill="#00F0FF" />
+  <circle cx="50" cy="74" r="3" fill="#F59E0B" />
+</svg>

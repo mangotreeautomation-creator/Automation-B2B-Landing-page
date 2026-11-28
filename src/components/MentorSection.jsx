@@ -1,61 +1,44 @@
 import React from 'react';
-import { ArrowRight, Award, Building2, TrendingUp, Users, Globe2, Briefcase } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { DEFAULT_SETTINGS } from '../data/settings';
 
 const STATS = [
   {
-    label: "Autonomous Empire",
-    value: "8 businesses across tech, exports, real estate & manufacturing running self-operating systems",
-    icon: Building2,
+    label: "Built",
+    value: "8 automated enterprises across exports, manufacturing, tech, and real estate",
   },
   {
-    label: "Total Scale",
-    value: "Scaled to ₹1,050+ Crore empire from a humble single-product business",
-    icon: TrendingUp,
+    label: "Revenue",
+    value: "₹1050+ Crore cumulative empire running completely on autonomous systems",
   },
   {
-    label: "Global Reach",
-    value: "Tier-1 direct exporter to Walmart, Costco, Carrefour, Tesco in 50+ countries",
-    icon: Globe2,
+    label: "Global",
+    value: "Direct supplier to Walmart, Costco, Carrefour, Tesco in 50+ countries",
   },
-  {
-    label: "Social Impact",
-    value: "Providing direct sustainable livelihood to over 2,500+ Indian families",
-    icon: Briefcase,
-  },
-  {
-    label: "Nationwide Mentorship",
-    value: "50,000+ entrepreneurs & MSME founders trained in AI business transformation",
-    icon: Users,
-  },
+  { label: "Impact", value: "Providing direct livelihoods to 2,500+ Indian families" },
+  { label: "Training", value: "50,000+ MSME business owners mentored across India" },
 ];
 
 export default function MentorSection({ priceOverride, onOpenRegister }) {
   const price = priceOverride ?? 299;
 
   return (
-    <section className="bg-gradient-to-b from-[#0b0f1d] to-[#070b14] py-16 px-4 relative overflow-hidden">
-      {/* Background ambient lighting */}
-      <div className="absolute top-10 right-0 w-[450px] h-[450px] bg-amber-500/5 blur-[140px] pointer-events-none rounded-full" />
-
-      <div className="max-w-5xl mx-auto relative z-10">
+    <section className="bg-[#0F172A] py-16 px-4 border-t border-slate-800/80">
+      <div className="max-w-5xl mx-auto">
         <div className="text-center mb-12">
-          <div className="inline-block bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs font-bold px-4 py-1.5 rounded-full mb-3 uppercase tracking-wider">
-            Proven Proven Track Record
-          </div>
           <h2 className="text-3xl md:text-4xl font-extrabold text-white">
-            Meet Your <span className="text-[#f5d07a]">Mentor</span>
+            Learn From <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#00F0FF] to-[#38BDF8]">Rohit Singh</span>
           </h2>
-          <p className="text-gray-400 text-sm mt-2 max-w-xl mx-auto">
-            Learn directly from someone who has built, scaled, and automated large-scale enterprises with zero owner dependency.
+          <p className="text-gray-400 text-sm mt-2">
+            Pioneer of Autonomous MSME Architecture &amp; Auto Pilot Business AI
           </p>
         </div>
 
         <div className="flex flex-col md:flex-row gap-10 items-start">
-          {/* Mentor Photo Card */}
-          <div className="flex-shrink-0 flex flex-col items-center md:items-start w-full md:w-auto">
+          {/* Mentor Photo */}
+          <div className="flex-shrink-0 flex flex-col items-center md:items-start">
             <div className="relative group">
-              <div className="absolute -inset-1 bg-gradient-to-r from-amber-500 to-sky-500 rounded-3xl blur-xl opacity-20 group-hover:opacity-35 transition duration-500" />
+              <div className="absolute -inset-1 bg-gradient-to-r from-[#00F0FF]/30 to-[#6366F1]/30 rounded-3xl blur-xl opacity-40" />
               <img
                 src={DEFAULT_SETTINGS.aibb_mentor_photo}
                 alt="Rohit Singh"
@@ -63,66 +46,61 @@ export default function MentorSection({ priceOverride, onOpenRegister }) {
                 height="320"
                 loading="lazy"
                 decoding="async"
-                className="relative w-64 h-80 rounded-2xl object-cover object-top shadow-2xl border border-white/15 bg-[#121929]"
+                className="relative w-64 h-80 rounded-2xl object-cover object-top shadow-2xl border border-slate-700/80"
               />
             </div>
-            
-            <p className="text-[#f5d07a] font-extrabold text-2xl mt-4 text-center md:text-left">
+            <p className="text-transparent bg-clip-text bg-gradient-to-r from-[#00F0FF] to-[#38BDF8] font-extrabold text-2xl mt-4 text-center md:text-left">
               Rohit Singh
             </p>
-            <p className="text-gray-300 font-semibold text-sm text-center md:text-left">
-              Founder &amp; Chief Architect, <span className="text-amber-400">Auto Pilot Business AI</span>
-            </p>
-            <p className="text-gray-400 text-xs text-center md:text-left mt-1">
-              Serial Entrepreneur · MSME Automation Pioneer
+            <p className="text-cyan-400 text-xs font-semibold text-center md:text-left">
+              Founder &amp; Chief Architect, Auto Pilot Business AI
             </p>
           </div>
 
           {/* Bio pillars */}
-          <div className="flex-1 space-y-5">
+          <div className="flex-1 space-y-6">
             
             {/* The Business Empire */}
-            <div className="bg-[#121929]/90 border border-white/10 rounded-2xl p-6 shadow-xl backdrop-blur-md">
-              <h3 className="text-amber-400 font-extrabold text-lg mb-4 flex items-center gap-2">
-                <Building2 className="w-5 h-5 text-amber-400" />
-                The Business Empire &amp; Scale
+            <div className="bg-[#131D30] border border-slate-700/80 rounded-xl p-5 shadow-lg">
+              <h3 className="text-cyan-300 font-bold text-lg mb-3">
+                The Business Empire:
               </h3>
-              <div className="space-y-3">
+              <div className="space-y-2">
                 {STATS.map((item, idx) => (
-                  <div key={idx} className="flex items-start gap-3 text-sm">
-                    <span className="font-bold text-white bg-white/5 border border-white/10 px-2.5 py-0.5 rounded text-xs shrink-0 mt-0.5">
-                      {item.label}
+                  <div key={idx} className="flex gap-2">
+                    <span className="text-[#FF5E36] font-bold text-sm w-16 shrink-0">
+                      {item.label}:
                     </span>
-                    <span className="text-gray-300 leading-snug">{item.value}</span>
+                    <span className="text-gray-300 text-sm">{item.value}</span>
                   </div>
                 ))}
               </div>
             </div>
 
             {/* The Dark Period */}
-            <div className="bg-[#121929]/80 border border-red-500/20 rounded-2xl p-6 shadow-xl">
-              <h3 className="text-red-400 font-extrabold text-base mb-2">
-                The Hard Truth: It Wasn't Always Like This
-              </h3>
-              <p className="text-gray-300 text-sm leading-relaxed">
-                Before discovering AI automation systems, Rohit nearly lost everything — facing massive operational chaos, high employee turnover, and working himself to severe health breakdowns. He knows firsthand how exhausting it feels to be a hostage to your own company.
+            <div className="bg-[#101726] border-l-4 border-[#FF5E36] pl-4 py-3 rounded-r-xl shadow-md">
+              <h3 className="text-white font-bold mb-2">The Dark Period:</h3>
+              <p className="text-gray-400 text-sm">
+                Before discovering autonomous systems, Rohit lost ₹9+ crore, came dangerously close to bankruptcy, and worked himself into chronic health stress and insulin dependency. He deeply understands the exhaustion of being trapped.
               </p>
             </div>
 
             {/* The Turning Point */}
-            <div className="bg-gradient-to-r from-amber-500/10 via-sky-500/10 to-transparent border border-amber-500/30 rounded-2xl p-6 shadow-xl">
-              <h3 className="text-amber-300 font-extrabold text-base mb-2">
-                The Breakthrough: The Auto Pilot Framework
-              </h3>
-              <p className="text-gray-200 text-sm leading-relaxed mb-4">
-                He systematized his companies using the proprietary <strong>Auto Pilot Business AI Architecture</strong>. Now, all 8 enterprises run completely smoothly with zero micromanagement, giving him total time freedom to mentor business owners across India.
+            <div className="bg-[#101726] border-l-4 border-cyan-400 pl-4 py-3 rounded-r-xl shadow-md">
+              <h3 className="text-cyan-300 font-bold mb-2">The Turning Point:</h3>
+              <p className="text-gray-300 text-sm">
+                He realized that <strong>AI + Robust Systems = Total Freedom</strong>. Beyond textbook theory, he systematized all 8 of his enterprises on AutoPilot. Now he trains 50,000+ Indian founders to reclaim their time and scale fearlessly.
               </p>
+            </div>
+
+            {/* Register CTA */}
+            <div className="text-center md:text-left">
               <button
                 onClick={onOpenRegister}
-                className="bg-gradient-to-r from-[#c0392b] to-[#e74c3c] hover:brightness-110 text-white font-extrabold text-sm px-6 py-3 rounded-xl transition duration-300 shadow-md flex items-center gap-2"
+                className="btn-shimmer inline-flex items-center gap-2 bg-gradient-to-r from-[#FF5E36] via-[#FF4D2D] to-[#E02600] text-white font-extrabold text-lg px-8 py-4 rounded-xl transition-all duration-300 shadow-lg shadow-orange-950/50 hover:shadow-[0_0_25px_rgba(255,77,45,0.45)] hover:scale-105"
               >
-                LEARN THE AUTO PILOT FRAMEWORK @ ₹{price}{" "}
-                <ArrowRight className="w-4 h-4" />
+                REGISTER @ ₹{price} — LEARN FROM ROHIT{" "}
+                <ArrowRight className="w-5 h-5" />
               </button>
             </div>
 

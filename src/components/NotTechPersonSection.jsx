@@ -22,44 +22,44 @@ const TIMELINE = [
   {
     year: "1995",
     tech: "Computers",
-    quote: `"I'll stick to my register book"`,
+    quote: `"I'll stick to my paper registers"`,
     icon: Monitor,
-    color: "text-blue-400",
+    color: "text-cyan-400",
   },
   {
     year: "2005",
     tech: "Mobile Phones",
-    quote: '"Too complicated, not needed"',
+    quote: `"Too complicated, not meant for trade"`,
     icon: Smartphone,
-    color: "text-indigo-400",
+    color: "text-blue-400",
   },
   {
     year: "2015",
-    tech: "WhatsApp for Business",
-    quote: `"My customers don't use it"`,
+    tech: "WhatsApp Business",
+    quote: `"My B2B clients don't use messaging"`,
     icon: "whatsapp",
-    color: "text-green-500",
+    color: "text-emerald-400",
   },
   {
     year: "2026",
-    tech: "AI",
-    quote: `"I'm not a tech person..."`,
+    tech: "AutoPilot AI",
+    quote: `"I am not a technical person..."`,
     icon: Bot,
-    color: "text-fuchsia-400",
+    color: "text-indigo-400",
   },
 ];
 
 export default function NotTechPersonSection() {
   return (
-    <section className="bg-gradient-to-b from-[#0a0f1d] via-[#0d1424] to-[#070b14] py-16 px-4 relative overflow-hidden">
-      <div className="max-w-4xl mx-auto text-center relative z-10">
+    <section className="bg-[#0F172A] py-16 px-4">
+      <div className="max-w-4xl mx-auto text-center">
         
         <h2 className="text-3xl md:text-4xl font-extrabold text-white mb-4">
-          "But I'm Not a <span className="text-[#f5d07a]">Tech Person</span>..."
+          "I Lack Technical Skills" — <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#00F0FF] to-[#38BDF8]">The Costly Misconception Stalling Growth</span>
         </h2>
 
-        <p className="text-gray-300 text-lg mb-10">
-          That's exactly what every business owner said before every major transformation:
+        <p className="text-gray-400 text-lg mb-10 max-w-2xl mx-auto">
+          That is precisely what every traditional business owner repeated about every milestone:
         </p>
 
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-10">
@@ -68,14 +68,14 @@ export default function NotTechPersonSection() {
             return (
               <div
                 key={idx}
-                className="rounded-2xl p-5 border bg-[#0f172a]/90 border-white/10 flex flex-col items-center text-center hover:border-amber-400/40 transition-all duration-300 backdrop-blur-md shadow-lg"
+                className="rounded-xl p-5 border bg-[#131D30] border-slate-700/80 hover:border-cyan-400/40 transition-colors flex flex-col items-center text-center shadow-lg"
               >
                 {Icon === "whatsapp" ? (
                   <WhatsAppIcon className="w-8 h-8 mb-3" />
                 ) : (
                   <Icon className={`w-8 h-8 mb-3 ${item.color}`} />
                 )}
-                <p className="text-2xl font-black mb-1 text-gray-400">
+                <p className="text-2xl font-extrabold mb-1 text-slate-300">
                   {item.year}
                 </p>
                 <p className="font-bold text-sm mb-2 text-white">
@@ -87,19 +87,19 @@ export default function NotTechPersonSection() {
           })}
         </div>
 
-        <p className="text-white text-xl md:text-2xl font-extrabold mb-8">
-          Today? Try running a business without{" "}
-          <span className="text-amber-400">computers, phones,</span> or{" "}
-          <span className="text-emerald-400">WhatsApp.</span> Impossible, right?
+        <p className="text-white text-xl md:text-2xl font-bold mb-8">
+          Today? Try running any modern enterprise without{" "}
+          <span className="text-cyan-400">computers, smartphones,</span> or{" "}
+          <span className="text-cyan-400">WhatsApp.</span> Completely unthinkable, right?
         </p>
 
-        <div className="bg-gradient-to-r from-[#F59E0B] via-[#FFE27A] to-[#F59E0B] rounded-2xl p-6 md:p-8 flex flex-col items-center gap-3 shadow-[0_0_35px_rgba(245,158,11,0.25)] max-w-xl mx-auto mb-6">
-          <Bot className="w-10 h-10 text-black" />
-          <p className="text-black text-xl md:text-2xl font-black leading-tight">
-            AI in 2026 is exactly like WhatsApp in 2015.
+        <div className="bg-gradient-to-r from-[#00F0FF] via-[#38BDF8] to-[#818CF8] text-slate-950 rounded-2xl p-6 md:p-8 flex flex-col items-center gap-3 shadow-2xl shadow-cyan-500/25 max-w-xl mx-auto mb-6">
+          <Bot className="w-10 h-10 text-slate-950" />
+          <p className="text-slate-950 text-xl md:text-2xl font-extrabold leading-tight">
+            Auto Pilot Business AI in 2026 is what WhatsApp was in 2015.
           </p>
-          <p className="text-black/80 text-sm font-semibold max-w-md">
-            Will you put your business on Auto Pilot now — or struggle while your competitors automate?
+          <p className="text-slate-900 text-sm font-semibold">
+            The only strategic choice: Will you adopt systems early and dominate — or resist and struggle to survive?
           </p>
         </div>
 

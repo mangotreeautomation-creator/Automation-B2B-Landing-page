@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <linearGradient id="aiGradEmblem" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+    <linearGradient id="goldGradEmblem" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#FBBF24" />
+    </linearGradient>
+    <radialGradient id="bgGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#0B0F19" />
+    </radialGradient>
+    <filter id="glowEmblem" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Circular Outer Badge Background -->
+  <circle cx="50" cy="50" r="48" fill="url(#bgGlow)" stroke="url(#aiGradEmblem)" stroke-width="2.5" />
+  
+  <!-- Dashed Orbit Ring -->
+  <ellipse cx="50" cy="50" rx="42" ry="18" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="5 3" opacity="0.6" transform="rotate(-28 50 50)" />
+  
+  <!-- Aerodynamic Wings -->
+  <path d="M 50 20 L 14 54 L 38 56 L 50 38 Z" fill="url(#aiGradEmblem)" opacity="0.9" filter="url(#glowEmblem)" />
+  <path d="M 50 20 L 86 54 L 62 56 L 50 38 Z" fill="url(#aiGradEmblem)" />
+  
+  <!-- Jet Core -->
+  <path d="M 50 14 L 58 52 L 50 70 L 42 52 Z" fill="#FFFFFF" />
+  <polygon points="50,34 55,52 50,60 45,52" fill="url(#goldGradEmblem)" />
+
+  <!-- Luminous AI Core -->
+  <circle cx="50" cy="46" r="6" fill="#00F0FF" filter="url(#glowEmblem)" />
+  <circle cx="50" cy="46" r="2.5" fill="#FFFFFF" />
+
+  <!-- Base Jet Thruster Flame -->
+  <circle cx="50" cy="76" r="3" fill="#F59E0B" filter="url(#glowEmblem)" />
+  <circle cx="50" cy="81" r="1.5" fill="#EF4444" />
+</svg>

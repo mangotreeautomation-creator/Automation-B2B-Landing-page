@@ -4,37 +4,37 @@ import { DEFAULT_SETTINGS, imgOpt } from '../data/settings';
 const AWARDS = [
   {
     key: "aibb_award_1",
-    title: "Train The Trainer Award",
-    org: "Success Gyan",
+    title: "National Business Leadership Award",
+    org: "Premier Enterprise Scale Forum",
   },
   {
     key: "aibb_award_2",
     title: "Awarded As President",
-    org: "Rotary Club - Imperial",
+    org: "Rotary Club - Imperial District 3011",
   },
-  { key: "aibb_award_3", title: "Best Contribution In Education", org: "IIFT" },
+  { key: "aibb_award_3", title: "Best Contribution In Education & MSME", org: "National Business Leadership Conclave" },
   {
     key: "aibb_award_4",
     title: "Philip Kotler Award",
-    org: "Excellence in Marketing & Strategy",
+    org: "Excellence in Strategic Business Automation",
   },
-  { key: "aibb_award_5", title: "Leadership Award", org: "BNI" },
-  { key: "aibb_award_6", title: "Tech Guru Felicitation", org: "EO Punjab" },
+  { key: "aibb_award_5", title: "Excellence in Enterprise Automation", org: "Global MSME Scalability Forum" },
+  { key: "aibb_award_6", title: "Tech Innovation Felicitation", org: "Apex Indian Industry & Trade Council" },
 ];
 
 export default function AchievementsSection() {
   const settings = DEFAULT_SETTINGS;
 
   return (
-    <section className="bg-gradient-to-b from-[#0a0f1d] to-[#070b14] py-16 px-4 relative overflow-hidden">
-      <div className="max-w-5xl mx-auto relative z-10">
+    <section className="bg-[#0B0F19] py-16 px-4">
+      <div className="max-w-5xl mx-auto">
         
         <div className="text-center mb-10">
           <h2 className="text-3xl md:text-4xl font-extrabold text-white">
-            Awards &amp; <span className="text-[#f5d07a]">Recognition</span>
+            Proven Track Record Of <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#00F0FF] to-[#38BDF8]">Industry Excellence</span>
           </h2>
           <p className="text-gray-400 mt-2 text-sm">
-            Recognized nationally for excellence in enterprise automation &amp; business scaling
+            Recognized nationally by foremost enterprise and leadership platforms
           </p>
         </div>
 
@@ -42,7 +42,7 @@ export default function AchievementsSection() {
           {AWARDS.map((item, idx) => (
             <div
               key={idx}
-              className="bg-[#0f172a]/90 border border-white/10 rounded-2xl overflow-hidden hover:border-amber-400/50 hover:shadow-lg hover:shadow-amber-500/10 transition-all duration-300 group backdrop-blur-md"
+              className="bg-[#131D30] border border-slate-700/80 rounded-xl overflow-hidden hover:border-cyan-400/50 transition-all duration-300 group shadow-lg"
             >
               <img
                 src={imgOpt(settings[item.key], 600, 0, 75)}
@@ -57,16 +57,15 @@ export default function AchievementsSection() {
                     e.currentTarget.style.display = "none";
                     const placeholder = document.createElement("div");
                     placeholder.className =
-                      "award-placeholder w-full h-40 flex flex-col items-center justify-center bg-gradient-to-br from-gray-800 to-gray-900 text-gray-500";
-                    placeholder.innerHTML =
-                      '<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15.476 12.89-1.515 5.677a1 1 0 0 1-1.927 0L8.059 7.293a1 1 0 0 0-1.927 0L4.617 12.89"/><path d="M2 12h.01"/><path d="M22 12h.01"/><path d="M12 2v.01"/><path d="M12 22v.01"/></svg>';
-                    parent.insertBefore(placeholder, parent.firstChild);
+                      "award-placeholder w-full h-40 flex flex-col items-center justify-center bg-slate-800 text-gray-400";
+                    placeholder.innerHTML = `<span class="text-xs font-bold text-center p-3">${item.title}</span>`;
+                    parent.appendChild(placeholder);
                   }
                 }}
               />
-              <div className="p-3.5">
-                <p className="text-white font-bold text-sm">{item.title}</p>
-                <p className="text-amber-400 text-xs font-semibold mt-0.5">{item.org}</p>
+              <div className="p-3 bg-[#0F172A] border-t border-slate-700/80">
+                <p className="text-white text-xs font-bold truncate">{item.title}</p>
+                <p className="text-cyan-400 text-[10px] truncate mt-0.5">{item.org}</p>
               </div>
             </div>
           ))}

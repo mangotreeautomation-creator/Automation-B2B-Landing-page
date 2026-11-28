@@ -1,5 +1,5 @@
 import React from 'react';
-import { Calendar, Clock, Timer, Monitor, ArrowRight, Zap, Sparkles } from 'lucide-react';
+import { Calendar, Clock, Timer, Monitor, ArrowRight, Zap } from 'lucide-react';
 import { DEFAULT_SETTINGS } from '../data/settings';
 
 const MENTOR_HERO_IMAGE = "/images/rohit-singh-hero.webp";
@@ -24,50 +24,48 @@ export default function HeroSection({
   };
 
   return (
-    <section className="bg-gradient-to-b from-[#070b14] via-[#0d1322] to-[#0a0f1d] pt-4 pb-16 px-4 relative overflow-hidden">
-      {/* Ambient background glows */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-gradient-to-b from-amber-500/15 via-sky-500/5 to-transparent blur-[140px] pointer-events-none rounded-full" />
-      <div className="absolute top-60 right-[-100px] w-[400px] h-[400px] bg-sky-500/10 blur-[150px] pointer-events-none rounded-full" />
-      <div className="absolute top-96 left-[-100px] w-[350px] h-[350px] bg-amber-500/10 blur-[130px] pointer-events-none rounded-full" />
-
-      <div className="max-w-5xl mx-auto relative z-10">
+    <section className="bg-gradient-to-b from-[#090D16] via-[#0F172A] to-[#111827] pt-6 pb-16 px-4">
+      <div className="max-w-5xl mx-auto">
         
-        {/* Top Brand Logo */}
-        <div className="flex justify-center items-center py-3 mb-4">
-          <img
-            src="/images/apba-logo.svg"
-            alt="Auto Pilot Business AI"
-            className="h-10 md:h-12 w-auto object-contain drop-shadow-[0_2px_15px_rgba(245,158,11,0.25)]"
-          />
+        {/* Brand Header Bar */}
+        <div className="flex justify-between items-center mb-6 pb-4 border-b border-slate-800/80">
+          <div className="flex items-center gap-3">
+            <img
+              src="/images/autopilot-logo.svg"
+              alt="Auto Pilot Business AI"
+              className="h-10 sm:h-12 w-auto"
+            />
+          </div>
+          <div className="hidden sm:flex items-center gap-2 bg-[#131D30] border border-cyan-500/30 px-3.5 py-1 rounded-full text-xs font-semibold text-cyan-400">
+            <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping" />
+            <span className="text-gray-300">Live 2026 Batch Enrollment</span>
+          </div>
         </div>
 
         {/* Top limited time offer banner on desktop */}
-        <div className="hidden md:flex items-center justify-center gap-2 bg-gradient-to-r from-red-600/30 via-red-600/60 to-red-600/30 border border-red-500/40 text-white text-center py-2 px-4 rounded-xl mb-6 text-sm font-semibold tracking-wide backdrop-blur-md">
-          <span className="w-2 h-2 rounded-full bg-red-400 animate-ping"></span>
-          <span>⚡ LIMITED-TIME ENTRY: GRAB YOUR LIVE ACCESS BEFORE SEATS FILL!</span>
+        <div className="hidden md:block bg-gradient-to-r from-[#FF5E36] via-[#FF4D2D] to-[#E02600] text-white text-center py-2 px-4 rounded-lg mb-4 text-sm font-semibold tracking-wide shadow-[0_0_20px_rgba(255,94,54,0.35)] animate-pulse">
+          ⚡ EXCLUSIVE LIVE PASS: SECURE YOUR ACCESS NOW!
         </div>
 
         {/* Headings */}
         <div className="text-center mb-10">
-          <div className="inline-flex items-center gap-2 bg-gradient-to-r from-amber-500/15 via-sky-500/15 to-amber-500/15 border border-amber-400/40 text-amber-300 text-xs font-extrabold px-5 py-2 rounded-full mb-4 tracking-widest uppercase shadow-lg shadow-amber-500/10 backdrop-blur-md">
-            <Sparkles className="w-3.5 h-3.5 text-amber-400" />
-            India's #1 Auto Pilot Business AI Masterclass
+          <div className="inline-block bg-gradient-to-r from-cyan-500/15 via-blue-500/15 to-indigo-500/15 border border-cyan-400/40 text-cyan-300 text-xs font-extrabold px-5 py-1.5 rounded-full mb-4 tracking-widest uppercase shadow-sm">
+            India's Premier AI Business Masterclass
           </div>
 
-          <h1 className="text-3xl md:text-5xl font-black text-white leading-tight mb-4 tracking-tight">
-            Revenue Above 5Cr? More Than 5 Team Members?
+          <h1 className="text-3xl md:text-5xl font-extrabold text-white leading-tight mb-4">
+            Turnover Above 5Cr? Leading Over 5 Team Members?
             <br />
-            <span className="gold-cyan-gradient-text text-2xl md:text-4xl font-black">
-              Put Your Business On Auto Pilot With AI
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#00F0FF] via-[#38BDF8] to-[#818CF8] text-2xl md:text-4xl">
+              Still Trapped Handling Everything Yourself?
             </span>
           </h1>
 
-          <p className="text-gray-300 text-base md:text-xl max-w-3xl mx-auto leading-relaxed">
-            Stop doing everything yourself. Deploy autonomous workflows &amp;{" "}
-            <span className="text-[#f5d07a] font-extrabold">
-              Double Your Revenue
-            </span>{" "}
-            with the proven Auto Pilot Business AI framework.
+          <p className="text-gray-300 text-lg md:text-xl max-w-3xl mx-auto">
+            Transform Your Operations Into AutoPilot &amp;{" "}
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#00F0FF] via-[#38BDF8] to-[#818CF8] font-bold">
+              Multiply Profits With AI
+            </span>
           </p>
         </div>
 
@@ -77,8 +75,8 @@ export default function HeroSection({
           {/* Left Column: Rohit Singh image & stats */}
           <div className="flex-1 flex flex-col items-center">
             <div className="relative group">
-              <div className="absolute -inset-1 bg-gradient-to-r from-amber-500 via-sky-500 to-red-500 rounded-3xl blur-2xl opacity-30 group-hover:opacity-50 transition duration-500" />
-              <div className="relative rounded-2xl overflow-hidden border border-white/15 shadow-2xl bg-[#0f172a]">
+              <div className="absolute -inset-1 bg-gradient-to-r from-[#00F0FF]/30 via-[#6366F1]/30 to-[#FF5E36]/30 rounded-3xl blur-2xl opacity-40 group-hover:opacity-60 transition duration-500" />
+              <div className="relative rounded-2xl overflow-hidden border border-slate-700/80 shadow-2xl bg-[#131D30]">
                 <img
                   src={settings.aibb_hero_photo || MENTOR_HERO_IMAGE}
                   alt="Rohit Singh"
@@ -92,15 +90,19 @@ export default function HeroSection({
               </div>
             </div>
 
-            <div className="text-center mt-3.5">
-              <h2 className="text-[#f5d07a] text-4xl font-black tracking-tight">
+            <div className="text-center mt-3">
+              <h2 className="text-transparent bg-clip-text bg-gradient-to-r from-[#00F0FF] to-[#38BDF8] text-4xl font-extrabold">
                 Rohit Singh
               </h2>
-              <p className="text-gray-300 text-sm mt-1 max-w-xs font-medium">
-                Founder, <span className="text-white font-bold">Auto Pilot Business AI</span> · Managing{" "}
-                <span className="text-amber-400 font-bold">8 businesses</span>{" "}
+              <p className="text-gray-300 text-xs font-semibold uppercase tracking-wider mt-0.5">
+                Founder &amp; Chief Architect — Auto Pilot Business AI
+              </p>
+              <p className="text-gray-400 text-xs mt-1 max-w-xs">
+                Built &amp; scaling{" "}
+                <span className="text-cyan-400 font-bold">8 companies</span>{" "}
                 generating{" "}
-                <span className="text-amber-400 font-bold">₹2,500+ Cr</span>
+                <span className="text-cyan-400 font-bold">₹2,500+ crore</span>{" "}
+                on complete AutoPilot
               </p>
             </div>
           </div>
@@ -108,17 +110,17 @@ export default function HeroSection({
           {/* Right Column: Webinar Details card */}
           <div className="flex-1 w-full max-w-md">
             <div className="flex justify-center mb-4">
-              <div className="bg-gradient-to-r from-amber-400 to-amber-500 text-black font-black text-sm uppercase tracking-wider px-8 py-2 rounded-full shadow-lg shadow-amber-500/20">
-                Webinar Details
+              <div className="bg-gradient-to-r from-[#00F0FF] to-[#0284C7] text-slate-950 font-extrabold text-base px-8 py-2 rounded-full shadow-lg shadow-cyan-500/20">
+                Masterclass Blueprint
               </div>
             </div>
 
-            <div className="bg-[#121929]/95 border border-white/15 rounded-2xl p-6 shadow-2xl backdrop-blur-xl shadow-black/80">
+            <div className="bg-[#131D30] border border-slate-700/80 rounded-2xl p-6 shadow-2xl">
               <div className="grid grid-cols-2 gap-5 mb-6">
                 
                 {/* Date */}
                 <div className="flex items-start gap-3">
-                  <Calendar className="text-red-400 w-6 h-6 mt-0.5 shrink-0" />
+                  <Calendar className="text-[#38BDF8] w-6 h-6 mt-0.5 shrink-0" />
                   <div>
                     <p className="text-gray-400 text-xs uppercase tracking-wider">
                       Date
@@ -131,7 +133,7 @@ export default function HeroSection({
 
                 {/* Time */}
                 <div className="flex items-start gap-3">
-                  <Clock className="text-red-400 w-6 h-6 mt-0.5 shrink-0" />
+                  <Clock className="text-[#38BDF8] w-6 h-6 mt-0.5 shrink-0" />
                   <div>
                     <p className="text-gray-400 text-xs uppercase tracking-wider">
                       Time
@@ -143,69 +145,83 @@ export default function HeroSection({
                 </div>
 
                 {/* Duration */}
-                <div className="flex items-start gap-3">
-                  <Timer className="text-red-400 w-6 h-6 mt-0.5 shrink-0" />
+                <div className="flex items-start gap-3 border-t border-slate-700/80 pt-4">
+                  <Timer className="text-[#38BDF8] w-6 h-6 mt-0.5 shrink-0" />
                   <div>
                     <p className="text-gray-400 text-xs uppercase tracking-wider">
                       Duration
                     </p>
-                    <p className="text-white font-bold text-sm">3.5 Hours</p>
+                    <p className="text-white font-bold text-sm">
+                      3.5 Hours
+                    </p>
                   </div>
                 </div>
 
-                {/* Online Platform */}
-                <div className="flex items-start gap-3">
-                  <Monitor className="text-red-400 w-6 h-6 mt-0.5 shrink-0" />
+                {/* Online */}
+                <div className="flex items-start gap-3 border-t border-slate-700/80 pt-4">
+                  <Monitor className="text-[#38BDF8] w-6 h-6 mt-0.5 shrink-0" />
                   <div>
                     <p className="text-gray-400 text-xs uppercase tracking-wider">
-                      Platform
+                      Online
                     </p>
-                    <p className="text-white font-bold text-sm">Zoom (Live)</p>
+                    <p className="text-white font-bold text-sm">
+                      ZOOM (Live)
+                    </p>
                   </div>
                 </div>
 
               </div>
 
-              {/* Price Tag */}
-              <div className="text-center py-4 bg-white/[0.04] border border-white/10 rounded-xl mb-6">
-                <p className="text-gray-400 text-xs uppercase tracking-wider mb-1">
-                  Registration Price
-                </p>
-                <div className="flex items-center justify-center gap-3">
-                  <span className="text-[#f5d07a] text-5xl font-black">
-                    ₹{price}
-                  </span>
-                  <span className="text-gray-400 text-sm font-semibold">
-                    (Inc. GST)
-                  </span>
-                </div>
-                <p className="text-red-400 text-xs font-semibold mt-1">
-                  Limited seats available at this offer!
-                </p>
-              </div>
-
-              {/* CTA Button */}
+              {/* Action Button */}
               {soldOut ? (
                 <button
                   disabled
-                  className="w-full bg-gray-700 text-gray-300 font-extrabold text-lg py-4 rounded-xl cursor-not-allowed flex items-center justify-center gap-2 opacity-80"
+                  className="w-full bg-slate-800 text-gray-400 font-extrabold text-lg py-4 rounded-full cursor-not-allowed flex items-center justify-center gap-2 opacity-80"
                 >
-                  SOLD OUT
+                  🚫 SOLD OUT
                 </button>
               ) : (
                 <button
                   onClick={handleRegisterClick}
-                  className="btn-shimmer block w-full bg-gradient-to-r from-[#c0392b] via-[#e74c3c] to-[#c0392b] text-white font-extrabold text-lg py-4 rounded-xl transition-all duration-300 shadow-[0_0_30px_rgba(231,76,60,0.4)] hover:shadow-red-600/60 hover:scale-[1.02] flex items-center justify-center gap-2"
+                  className="btn-shimmer w-full bg-gradient-to-r from-[#FF5E36] via-[#FF4D2D] to-[#E02600] text-white font-extrabold text-lg py-4 rounded-full transition-all duration-300 shadow-lg shadow-orange-950/50 hover:shadow-[0_0_25px_rgba(255,77,45,0.45)] hover:scale-105 flex items-center justify-center gap-2"
                 >
-                  YES! REGISTER NOW @ ₹{price}{" "}
+                  RESERVE YOUR SEAT NOW
                   <ArrowRight className="w-5 h-5" />
                 </button>
               )}
 
-              <p className="text-center text-gray-400 text-xs mt-3">
-                ⚡ 100% Secure Checkout · Instant Zoom Access
-              </p>
+              {/* Price Row */}
+              <div className="text-center mt-3">
+                <p className="text-cyan-400 text-sm font-semibold">
+                  <Zap className="inline w-4 h-4 mr-1 text-cyan-300" />
+                  <span className="line-through text-gray-400 mr-1">₹999</span>
+                  <span className="text-cyan-300 font-extrabold text-base">
+                    ₹{price}
+                  </span>
+                  <span className="text-gray-300">
+                    {" "}Inc. GST · Limited Time Access!
+                  </span>
+                </p>
+              </div>
+
             </div>
+
+            {/* Bottom 3 credibility stats */}
+            <div className="flex justify-around mt-4 text-center">
+              <div>
+                <p className="text-cyan-400 font-extrabold text-xl">50,000+</p>
+                <p className="text-gray-400 text-xs">Entrepreneurs Trained</p>
+              </div>
+              <div>
+                <p className="text-cyan-400 font-extrabold text-xl">8</p>
+                <p className="text-gray-400 text-xs">Autonomous Businesses</p>
+              </div>
+              <div>
+                <p className="text-cyan-400 font-extrabold text-xl">₹1,000Cr+</p>
+                <p className="text-gray-400 text-xs">Revenue Generated</p>
+              </div>
+            </div>
+
           </div>
 
         </div>
