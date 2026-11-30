@@ -1,8 +1,17 @@
 import React from 'react';
 import { Mail, MessageSquare, Lock, MapPin, Globe } from 'lucide-react';
 
-export default function Footer() {
+export default function Footer({ onOpenPolicy }) {
   const currentYear = new Date().getFullYear();
+
+  const handlePolicyClick = (e, policyKey) => {
+    e.preventDefault();
+    if (onOpenPolicy) {
+      onOpenPolicy(policyKey);
+    } else {
+      window.location.hash = `#${policyKey}`;
+    }
+  };
 
   return (
     <footer className="bg-[#0E1A15] border-t border-[#1E3A2F] pt-14 pb-24 sm:pb-16 px-4 sm:px-6 lg:px-8 text-[#A2B3AA] text-xs sm:text-sm">
@@ -36,24 +45,40 @@ export default function Footer() {
             </p>
             <ul className="space-y-1.5 text-xs text-[#84948C]">
               <li>
-                <a href="#privacy" onClick={(e) => { e.preventDefault(); alert("Privacy Policy: Your personal information is strictly protected and never shared or sold."); }} className="hover:text-[#E9AD29] transition">
+                <button
+                  type="button"
+                  onClick={(e) => handlePolicyClick(e, 'privacy')}
+                  className="hover:text-[#E9AD29] transition text-left cursor-pointer"
+                >
                   Privacy Policy
-                </a>
+                </button>
               </li>
               <li>
-                <a href="#terms" onClick={(e) => { e.preventDefault(); alert("Terms & Conditions: All tickets grant direct access to the live masterclass and accompanying resources."); }} className="hover:text-[#E9AD29] transition">
+                <button
+                  type="button"
+                  onClick={(e) => handlePolicyClick(e, 'terms')}
+                  className="hover:text-[#E9AD29] transition text-left cursor-pointer"
+                >
                   Terms of Service
-                </a>
+                </button>
               </li>
               <li>
-                <a href="#refund" onClick={(e) => { e.preventDefault(); alert("Cancellation Policy: 100% money back guarantee if you find zero actionable value during the session."); }} className="hover:text-[#E9AD29] transition">
+                <button
+                  type="button"
+                  onClick={(e) => handlePolicyClick(e, 'refund')}
+                  className="hover:text-[#E9AD29] transition text-left cursor-pointer"
+                >
                   Cancellation &amp; Refund Policy
-                </a>
+                </button>
               </li>
               <li>
-                <a href="#disclaimer" onClick={(e) => { e.preventDefault(); alert("Disclaimer: Business results depend on diligent application of frameworks taught."); }} className="hover:text-[#E9AD29] transition">
+                <button
+                  type="button"
+                  onClick={(e) => handlePolicyClick(e, 'disclaimer')}
+                  className="hover:text-[#E9AD29] transition text-left cursor-pointer"
+                >
                   Earnings Disclaimer
-                </a>
+                </button>
               </li>
             </ul>
           </div>
