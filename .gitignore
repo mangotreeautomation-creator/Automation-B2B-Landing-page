@@ -23,6 +23,7 @@ dist-ssr
 *.sln
 *.sw?
 
-# Temporary test screenshots
-*.png
+# Root test screenshots
+/*.png
+!public/**
 scraped_reference/
