@@ -1,118 +1,173 @@
 import React from 'react';
+import { Building2, Sparkles, CheckCircle2 } from 'lucide-react';
 
 const CLIENTS = [
   {
-    name: "Lotus",
-    img: "https://ceoitbox.com/wp-content/uploads/2025/08/Logo-Lotus-e1755578110565.png",
-  },
-  {
-    name: "Meena Bazar",
-    img: "https://ceoitbox.com/wp-content/uploads/2025/08/Logo-Meena-Bazar-e1755578080459.png",
-  },
-  {
-    name: "Rajmandir",
-    img: "https://ceoitbox.com/wp-content/uploads/2025/08/Logo-Rajmandir-e1755578049919.png",
-  },
-  {
-    name: "Tejoo",
-    img: "https://ceoitbox.com/wp-content/uploads/2025/08/Logo-Tejoo-e1755578007427.png",
-  },
-  {
     name: "Honda",
-    img: "https://ceoitbox.com/wp-content/uploads/2025/06/Logo-Honda-e1750853085989.png",
-  },
-  {
-    name: "Anmol",
-    img: "https://ceoitbox.com/wp-content/uploads/2025/06/Logo-Anmol-e1750853121312.png",
-  },
-  {
-    name: "Bika",
-    img: "https://ceoitbox.com/wp-content/uploads/2025/06/Logo-Bika-e1750853153191.png",
-  },
-  {
-    name: "Monto",
-    img: "https://ceoitbox.com/wp-content/uploads/2025/06/Logo-Monto-e1750853181571.png",
-  },
-  {
-    name: "Okaya",
-    img: "https://ceoitbox.com/wp-content/uploads/2025/06/Logo-Okaya-e1750853204462.png",
+    tag: "Automotive",
+    initial: "H",
   },
   {
     name: "Suzuki",
-    img: "https://ceoitbox.com/wp-content/uploads/2025/06/Logo-Suzuki1-e1750852021681.png",
+    tag: "Automotive",
+    initial: "S",
   },
   {
-    name: "Action Tesa",
-    img: "https://ceoitbox.com/wp-content/uploads/2025/08/Logo-Action-Tesa-e1755578321470.png",
+    name: "Lotus Herbals",
+    tag: "Personal Care",
+    initial: "LH",
   },
   {
-    name: "Advance",
-    img: "https://ceoitbox.com/wp-content/uploads/2025/08/Logo-Advance-e1755578284435.png",
+    name: "Meena Bazar",
+    tag: "Ethnic Fashion",
+    initial: "MB",
   },
   {
-    name: "Aludecor",
-    img: "https://ceoitbox.com/wp-content/uploads/2025/08/Logo-Aludecor-e1755578235354.png",
+    name: "Rajmandir",
+    tag: "Hypermarkets",
+    initial: "RM",
+  },
+  {
+    name: "Tejoo Sarees",
+    tag: "Textile Retail",
+    initial: "TS",
   },
   {
     name: "Bikano",
-    img: "https://ceoitbox.com/wp-content/uploads/2025/08/Logo-Bikano-e1755578192695.png",
+    tag: "Packaged Foods",
+    initial: "BK",
   },
   {
-    name: "KR Mangalam",
-    img: "https://ceoitbox.com/wp-content/uploads/2025/08/Logo-KR-MAngalam-e1755578156511.png",
+    name: "Anmol Biscuits",
+    tag: "FMCG Goods",
+    initial: "AB",
+  },
+  {
+    name: "Action Tesa",
+    tag: "Interior Infra",
+    initial: "AT",
+  },
+  {
+    name: "Okaya Power",
+    tag: "Batteries & EV",
+    initial: "OK",
+  },
+  {
+    name: "Aludecor",
+    tag: "Architecture",
+    initial: "AD",
+  },
+  {
+    name: "Advance Laminates",
+    tag: "Plywood Infra",
+    initial: "AL",
+  },
+  {
+    name: "Monto Motors",
+    tag: "Automotive",
+    initial: "MM",
+  },
+  {
+    name: "Bika Group",
+    tag: "Manufacturing",
+    initial: "BG",
+  },
+  {
+    name: "K.R. Mangalam",
+    tag: "Education",
+    initial: "KR",
   },
 ];
 
-const REPEATED_CLIENTS = [...CLIENTS, ...CLIENTS];
+const ROW_1 = [...CLIENTS, ...CLIENTS];
+const ROW_2 = [...CLIENTS.slice().reverse(), ...CLIENTS.slice().reverse()];
 
 export default function ClientShowcase() {
   return (
-    <section className="bg-[#EDEBE4] py-14 px-0 overflow-hidden border-t border-b border-[#E2DECF]">
-      <div className="text-center mb-8 px-4">
-        <p className="text-[#1E3A2F] font-extrabold uppercase tracking-widest text-xs mb-1">
-          Proven Industry Track Record
-        </p>
-        <h2 className="text-2xl md:text-4xl font-extrabold text-[#1E3A2F]">
-          Trusted Across{" "}
-          <span className="text-[#E9AD29]">
-            Scaled Indian Business Enterprises
-          </span>
+    <section className="bg-[#EDEBE4] py-16 px-0 overflow-hidden border-t border-b border-[#E2DECF] font-sans">
+      
+      {/* Section Header */}
+      <div className="text-center mb-10 px-4">
+        <div className="inline-flex items-center gap-1.5 bg-[#1E3A2F] border border-[#2D5645] text-[#E9AD29] text-xs font-black uppercase tracking-widest px-4 py-1.5 rounded-full mb-3 shadow-sm">
+          <Sparkles className="w-3.5 h-3.5 text-[#E9AD29]" />
+          Trusted By The Best
+        </div>
+        <h2 className="text-3xl md:text-5xl font-black text-[#1E3A2F] tracking-tight">
+          Our <span className="text-[#E9AD29]">Clients</span>
         </h2>
+        <p className="text-[#4E5652] text-sm sm:text-base font-medium mt-2 max-w-xl mx-auto">
+          Trusted Across Scaled Indian Business Enterprises &amp; Fast-Growing MSMEs
+        </p>
       </div>
 
-      <div className="relative w-full overflow-hidden">
+      {/* Row 1: Leftward scrolling Marquee */}
+      <div className="relative w-full overflow-hidden mb-4">
         <div
-          className="flex gap-8 items-center"
+          className="flex gap-4 sm:gap-6 items-center"
           style={{
-            animation: "marquee-clients 30s linear infinite",
+            animation: "marquee-left 32s linear infinite",
             width: "max-content",
           }}
         >
-          {REPEATED_CLIENTS.map((item, idx) => (
+          {ROW_1.map((item, idx) => (
             <div
-              key={idx}
-              className="bg-[#1E3A2F] border border-[#2D5645] rounded-2xl px-6 py-4 flex items-center justify-center flex-shrink-0 shadow-md"
+              key={`r1-${idx}`}
+              className="bg-[#1E3A2F] border border-[#2D5645] hover:border-[#E9AD29] rounded-2xl px-5 py-3.5 flex items-center gap-3.5 flex-shrink-0 shadow-lg text-white transition-all cursor-default group"
             >
-              <img
-                src={item.img}
-                alt={item.name}
-                width="120"
-                height="36"
-                loading="lazy"
-                className="h-8 object-contain brightness-200 contrast-125"
-                onError={(e) => {
-                  e.target.style.display = "none";
-                }}
-              />
+              <div className="w-9 h-9 rounded-xl bg-[#152720] border border-[#244537] flex items-center justify-center font-black text-xs text-[#E9AD29] shrink-0 shadow-inner group-hover:scale-105 transition-transform">
+                {item.initial}
+              </div>
+              <div className="flex flex-col">
+                <span className="font-extrabold text-white text-sm sm:text-base tracking-wide whitespace-nowrap leading-tight">
+                  {item.name}
+                </span>
+                <span className="text-[10px] text-[#A2B3AA] font-bold uppercase tracking-wider mt-0.5">
+                  {item.tag}
+                </span>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      {/* Row 2: Rightward scrolling Marquee */}
+      <div className="relative w-full overflow-hidden">
+        <div
+          className="flex gap-4 sm:gap-6 items-center"
+          style={{
+            animation: "marquee-right 34s linear infinite",
+            width: "max-content",
+          }}
+        >
+          {ROW_2.map((item, idx) => (
+            <div
+              key={`r2-${idx}`}
+              className="bg-[#152720] border border-[#2D5645] hover:border-[#E9AD29] rounded-2xl px-5 py-3.5 flex items-center gap-3.5 flex-shrink-0 shadow-lg text-white transition-all cursor-default group"
+            >
+              <div className="w-9 h-9 rounded-xl bg-[#1E3A2F] border border-[#2D5645] flex items-center justify-center font-black text-xs text-[#E9AD29] shrink-0 shadow-inner group-hover:scale-105 transition-transform">
+                {item.initial}
+              </div>
+              <div className="flex flex-col">
+                <span className="font-extrabold text-white text-sm sm:text-base tracking-wide whitespace-nowrap leading-tight">
+                  {item.name}
+                </span>
+                <span className="text-[10px] text-[#A2B3AA] font-bold uppercase tracking-wider mt-0.5">
+                  {item.tag}
+                </span>
+              </div>
             </div>
           ))}
         </div>
       </div>
 
       <style>{`
-        @keyframes marquee-clients {
+        @keyframes marquee-left {
           0% { transform: translateX(0); }
           100% { transform: translateX(-50%); }
+        }
+        @keyframes marquee-right {
+          0% { transform: translateX(-50%); }
+          100% { transform: translateX(0); }
         }
       `}</style>
     </section>
