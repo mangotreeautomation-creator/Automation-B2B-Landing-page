@@ -23,7 +23,6 @@ export default {
           mint: '#D1E7DD',         // Mint pill
           mintText: '#1B4734',     // Dark text on mint
           darkText: '#1A1918',     // Rich dark text
-          sage: '#2B5341',         // Sage green for active flip digits
         }
       },
       fontFamily: {
