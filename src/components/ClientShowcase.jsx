@@ -6,76 +6,91 @@ const CLIENTS = [
     name: "Honda",
     tag: "Automotive",
     initial: "H",
+    logo: "/images/clients/honda.png",
   },
   {
     name: "Suzuki",
     tag: "Automotive",
     initial: "S",
+    logo: "/images/clients/suzuki.png",
   },
   {
     name: "Lotus Herbals",
     tag: "Personal Care",
     initial: "LH",
+    logo: "/images/clients/lotus.png",
   },
   {
     name: "Meena Bazar",
     tag: "Ethnic Fashion",
     initial: "MB",
+    logo: "/images/clients/meena_bazar.png",
   },
   {
     name: "Rajmandir",
     tag: "Hypermarkets",
     initial: "RM",
+    logo: "/images/clients/rajmandir.png",
   },
   {
     name: "Tejoo Sarees",
     tag: "Textile Retail",
     initial: "TS",
+    logo: "/images/clients/tejoo.png",
   },
   {
     name: "Bikano",
     tag: "Packaged Foods",
     initial: "BK",
+    logo: "/images/clients/bikano.png",
   },
   {
     name: "Anmol Biscuits",
     tag: "FMCG Goods",
     initial: "AB",
+    logo: "/images/clients/anmol.png",
   },
   {
     name: "Action Tesa",
     tag: "Interior Infra",
     initial: "AT",
+    logo: "/images/clients/action_tesa.png",
   },
   {
     name: "Okaya Power",
     tag: "Batteries & EV",
     initial: "OK",
+    logo: "/images/clients/okaya.png",
   },
   {
     name: "Aludecor",
     tag: "Architecture",
     initial: "AD",
+    logo: "/images/clients/aludecor.png",
   },
   {
     name: "Advance Laminates",
     tag: "Plywood Infra",
     initial: "AL",
+    logo: "/images/clients/advance.png",
   },
   {
     name: "Monto Motors",
     tag: "Automotive",
     initial: "MM",
+    logo: "/images/clients/monto.png",
   },
   {
     name: "Bika Group",
     tag: "Manufacturing",
     initial: "BG",
+    logo: "/images/clients/bika.png",
   },
   {
     name: "K.R. Mangalam",
     tag: "Education",
     initial: "KR",
+    logo: "/images/clients/kr_mangalam.png",
   },
 ];
 
@@ -114,8 +129,17 @@ export default function ClientShowcase() {
               key={`r1-${idx}`}
               className="bg-[#1E3A2F] border border-[#2D5645] hover:border-[#E9AD29] rounded-2xl px-5 py-3.5 flex items-center gap-3.5 flex-shrink-0 shadow-lg text-white transition-all cursor-default group"
             >
-              <div className="w-9 h-9 rounded-xl bg-[#152720] border border-[#244537] flex items-center justify-center font-black text-xs text-[#E9AD29] shrink-0 shadow-inner group-hover:scale-105 transition-transform">
-                {item.initial}
+              <div className="w-10 h-10 rounded-xl bg-white border border-[#2D5645]/40 flex items-center justify-center p-1.5 shrink-0 shadow-sm group-hover:scale-105 transition-transform overflow-hidden">
+                {item.logo ? (
+                  <img
+                    src={item.logo}
+                    alt={item.name}
+                    className="w-full h-full object-contain"
+                    loading="lazy"
+                  />
+                ) : (
+                  <span className="font-black text-xs text-[#1E3A2F]">{item.initial}</span>
+                )}
               </div>
               <div className="flex flex-col">
                 <span className="font-extrabold text-white text-sm sm:text-base tracking-wide whitespace-nowrap leading-tight">
@@ -144,8 +168,17 @@ export default function ClientShowcase() {
               key={`r2-${idx}`}
               className="bg-[#152720] border border-[#2D5645] hover:border-[#E9AD29] rounded-2xl px-5 py-3.5 flex items-center gap-3.5 flex-shrink-0 shadow-lg text-white transition-all cursor-default group"
             >
-              <div className="w-9 h-9 rounded-xl bg-[#1E3A2F] border border-[#2D5645] flex items-center justify-center font-black text-xs text-[#E9AD29] shrink-0 shadow-inner group-hover:scale-105 transition-transform">
-                {item.initial}
+              <div className="w-10 h-10 rounded-xl bg-white border border-[#2D5645]/40 flex items-center justify-center p-1.5 shrink-0 shadow-sm group-hover:scale-105 transition-transform overflow-hidden">
+                {item.logo ? (
+                  <img
+                    src={item.logo}
+                    alt={item.name}
+                    className="w-full h-full object-contain"
+                    loading="lazy"
+                  />
+                ) : (
+                  <span className="font-black text-xs text-[#1E3A2F]">{item.initial}</span>
+                )}
               </div>
               <div className="flex flex-col">
                 <span className="font-extrabold text-white text-sm sm:text-base tracking-wide whitespace-nowrap leading-tight">
