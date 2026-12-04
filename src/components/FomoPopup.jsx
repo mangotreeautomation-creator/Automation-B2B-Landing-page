@@ -4,8 +4,7 @@ const NAMES = [
   "Rahul S.", "Priya M.", "Amit K.", "Sneha R.", "Vikram P.",
   "Neha G.", "Suresh B.", "Divya T.", "Manish J.", "Pooja A.",
   "Rajan D.", "Anjali N.", "Deepak C.", "Kavita L.", "Arjun V.",
-  "Sunita H.", "Nikhil E.", "Meera F.", "Sanjay O.", "Ritika W.",
-  "Rohit Q.", "Swati Z.", "Anil X.", "Nisha Y.", "Karan U."
+  "Sunita H.", "Nikhil E.", "Meera F.", "Sanjay O.", "Ritika W."
 ];
 
 const CITIES = [
@@ -15,11 +14,10 @@ const CITIES = [
 ];
 
 const TEMPLATES = [
-  (name, city) => `🎉 ${name} from ${city} just secured a seat!`,
-  (name, city) => `✅ ${name} (${city}) enrolled in AutoPilot AI`,
-  (name, city) => `🔥 ${name} from ${city} joined the Masterclass!`,
-  (name, city) => `💺 ${name} (${city}) confirmed their reservation`,
-  (name, city, price) => `⚡ ${name} from ${city} enrolled for ₹${price}`
+  (name, city) => `${name} from ${city} just secured a seat!`,
+  (name, city) => `${name} (${city}) enrolled in AutoPilot AI`,
+  (name, city) => `${name} from ${city} joined the Masterclass`,
+  (name, city, price) => `${name} (${city}) booked pass @ ₹${price}`,
 ];
 
 function getRandom(arr) {
@@ -31,6 +29,8 @@ export default function FomoPopup({ price = 299, onOpenRegister }) {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
+    let showTimer;
+    let hideTimer;
     const trigger = () => {
       const name = getRandom(NAMES);
       const city = getRandom(CITIES);
@@ -38,14 +38,15 @@ export default function FomoPopup({ price = 299, onOpenRegister }) {
       setText(fn(name, city, price));
       setVisible(true);
 
-      setTimeout(() => setVisible(false), 4000);
-
-      const nextInterval = 15000 + Math.random() * 10000;
-      setTimeout(trigger, nextInterval);
+      hideTimer = setTimeout(() => setVisible(false), 4000);
+      showTimer = setTimeout(trigger, 16000 + Math.random() * 10000);
     };
 
-    const initialTimer = setTimeout(trigger, 6000);
-    return () => clearTimeout(initialTimer);
+    showTimer = setTimeout(trigger, 7500);
+    return () => {
+      clearTimeout(showTimer);
+      clearTimeout(hideTimer);
+    };
   }, [price]);
 
   if (!text) return null;
@@ -53,19 +54,20 @@ export default function FomoPopup({ price = 299, onOpenRegister }) {
   return (
     <div
       onClick={onOpenRegister}
-      className={`fixed left-3 md:left-4 bottom-28 md:bottom-24 z-[200] transition-all duration-500 cursor-pointer ${
+      className={`hidden sm:block fixed left-4 bottom-24 z-40 transition-all duration-500 cursor-pointer ${
         visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4 pointer-events-none"
       }`}
     >
-      <div className="bg-[#1E3A2F] rounded-2xl shadow-2xl border border-[#2D5645] px-3.5 py-3 flex items-center gap-3 max-w-[260px] md:max-w-xs backdrop-blur-md text-white">
-        <div className="w-8 h-8 rounded-full bg-[#E9AD29] text-[#152720] flex items-center justify-center text-xs font-black shrink-0 shadow-md">
+      <div className="bg-[#152720]/95 rounded-2xl shadow-2xl border border-[#2D5645] px-3.5 py-2.5 flex items-center gap-3 max-w-[270px] backdrop-blur-md text-white hover:border-[#E9AD29] transition-colors">
+        <div className="w-8 h-8 rounded-full bg-[#E9AD29] text-[#152720] flex items-center justify-center text-[11px] font-extrabold shrink-0 shadow-sm">
           AP
         </div>
         <div className="min-w-0">
-          <p className="text-white text-xs font-bold leading-tight">
+          <p className="text-white text-xs font-semibold leading-snug">
             {text}
           </p>
-          <p className="text-[#E9AD29] text-[10px] mt-0.5 font-semibold">
+          <p className="text-[#E9AD29] text-[10px] mt-0.5 font-medium flex items-center gap-1">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#25D366] inline-block" />
             Just now · autopilotbusinessai.com
           </p>
         </div>

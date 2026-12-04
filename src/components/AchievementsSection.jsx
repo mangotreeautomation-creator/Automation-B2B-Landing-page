@@ -1,5 +1,6 @@
 import React from 'react';
-import { DEFAULT_SETTINGS, imgOpt } from '../data/settings';
+import { Award } from 'lucide-react';
+import { DEFAULT_SETTINGS } from '../data/settings';
 
 const AWARDS = [
   {
@@ -42,13 +43,14 @@ export default function AchievementsSection() {
       <div className="max-w-6xl mx-auto">
         
         <div className="text-center mb-12">
-          <div className="inline-block bg-[#1E3A2F] border border-[#2D5645] text-[#E9AD29] text-xs font-black uppercase tracking-widest px-4 py-1.5 rounded-full mb-3 shadow-sm">
+          <div className="inline-flex items-center gap-1.5 bg-[#1E3A2F] border border-[#2D5645] text-[#E9AD29] text-[11px] font-bold uppercase tracking-[0.18em] px-4 py-1.5 rounded-full mb-3 shadow-sm">
+            <Award className="w-3.5 h-3.5 text-[#E9AD29]" />
             Felicitation &amp; Honors
           </div>
-          <h2 className="text-3xl md:text-5xl font-extrabold text-white">
+          <h2 className="font-display text-3xl md:text-5xl font-extrabold text-white leading-tight">
             Proven Track Record Of <span className="text-[#E9AD29]">Industry Excellence</span>
           </h2>
-          <p className="text-[#A2B3AA] mt-2 text-sm sm:text-base max-w-2xl mx-auto">
+          <p className="text-[#A2B3AA] mt-3 text-sm sm:text-base max-w-2xl mx-auto">
             Recognized nationally by foremost enterprise forums, leadership platforms, and industry councils
           </p>
         </div>
@@ -57,32 +59,26 @@ export default function AchievementsSection() {
           {AWARDS.map((item, idx) => (
             <div
               key={idx}
-              className="bg-[#1E3A2F] border border-[#2D5645] rounded-3xl overflow-hidden hover:border-[#E9AD29] transition-all duration-300 group shadow-xl flex flex-col"
+              className="bg-[#1E3A2F] border border-[#2D5645] rounded-3xl overflow-hidden hover:border-[#E9AD29] transition-all duration-300 group shadow-xl flex flex-col hover:-translate-y-1"
             >
-              <div className="overflow-hidden bg-[#152720]">
+              <div className="relative overflow-hidden bg-[#0E1A15] h-52">
                 <img
                   src={settings[item.key]}
                   alt={item.title}
                   width="400"
                   height="240"
                   loading="lazy"
-                  className="w-full h-48 sm:h-52 object-cover object-center group-hover:scale-105 transition-transform duration-300"
-                  onError={(e) => {
-                    const parent = e.currentTarget.parentElement;
-                    if (parent && !parent.querySelector(".award-placeholder")) {
-                      e.currentTarget.style.display = "none";
-                      const placeholder = document.createElement("div");
-                      placeholder.className =
-                        "award-placeholder w-full h-48 sm:h-52 flex flex-col items-center justify-center bg-[#152720] text-[#A2B3AA]";
-                      placeholder.innerHTML = `<span class="text-xs font-bold text-center p-4">${item.title}</span>`;
-                      parent.appendChild(placeholder);
-                    }
-                  }}
+                  className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                 />
+                <div className="absolute inset-x-0 bottom-0 h-14 bg-gradient-to-t from-[#152720] to-transparent" />
               </div>
-              <div className="p-4 sm:p-5 bg-[#152720] border-t border-[#2D5645] mt-auto">
-                <p className="text-white text-sm sm:text-base font-extrabold truncate">{item.title}</p>
-                <p className="text-[#E9AD29] text-xs truncate mt-0.5 font-semibold">{item.org}</p>
+              <div className="p-5 bg-[#152720] border-t border-[#2D5645]/80 flex-1 flex flex-col justify-center">
+                <p className="font-display text-white text-sm sm:text-base font-bold leading-snug">
+                  {item.title}
+                </p>
+                <p className="text-[#E9AD29] text-xs mt-1 font-medium leading-snug">
+                  {item.org}
+                </p>
               </div>
             </div>
           ))}

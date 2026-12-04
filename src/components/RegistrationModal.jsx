@@ -105,7 +105,7 @@ export default function RegistrationModal({
             EXCLUSIVE FLASH PASS
           </div>
 
-          <h3 className="text-xl sm:text-2xl font-black text-white leading-tight">
+          <h3 className="font-display text-xl sm:text-2xl font-extrabold text-white leading-tight">
             Reserve Your Masterclass Access
           </h3>
           <p className="text-xs text-[#A2B3AA] mt-1">

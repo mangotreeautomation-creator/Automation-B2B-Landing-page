@@ -18,23 +18,24 @@ export default {
           gold: '#E9AD29',         // Warm Golden Ochre
           goldHover: '#F2B835',    // Luminous Honey
           goldDark: '#C9911C',     // Deep Amber
-          charcoal: '#242324',     // Dark slate flip card
-          charcoalDark: '#1A191A', // Jet Black widget
+          charcoal: '#242324',     // Dark slate
+          charcoalDark: '#1A191A', // Jet Black
           mint: '#D1E7DD',         // Mint pill
           mintText: '#1B4734',     // Dark text on mint
           darkText: '#1A1918',     // Rich dark text
         }
       },
       fontFamily: {
-        sans: ['Outfit', 'Plus Jakarta Sans', 'Inter', '-apple-system', 'sans-serif'],
-        heading: ['Outfit', 'Plus Jakarta Sans', 'sans-serif'],
+        sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+        display: ['Plus Jakarta Sans', 'Inter', '-apple-system', 'sans-serif'],
+        heading: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
         mono: ['JetBrains Mono', 'monospace'],
       },
       animation: {
         'marquee': 'marquee 35s linear infinite',
         'marquee-reverse': 'marquee-reverse 35s linear infinite',
         'pulse-glow': 'pulseGlow 2.5s ease-in-out infinite',
-        'shimmer': 'shimmer 2.5s linear infinite',
+        'shimmer': 'shimmer 2.8s linear infinite',
         'bounce-subtle': 'bounceSubtle 3s ease-in-out infinite',
       },
       keyframes: {
@@ -48,17 +49,15 @@ export default {
         },
         pulseGlow: {
           '0%, 100%': {
-            boxShadow: '0 0 15px rgba(233, 173, 41, 0.4), 0 0 30px rgba(233, 173, 41, 0.2)',
-            transform: 'scale(1)',
+            boxShadow: '0 0 15px rgba(233, 173, 41, 0.35), 0 0 30px rgba(233, 173, 41, 0.15)',
           },
           '50%': {
-            boxShadow: '0 0 25px rgba(233, 173, 41, 0.7), 0 0 50px rgba(233, 173, 41, 0.35)',
-            transform: 'scale(1.02)',
+            boxShadow: '0 0 28px rgba(233, 173, 41, 0.6), 0 0 50px rgba(233, 173, 41, 0.25)',
           },
         },
         shimmer: {
-          '0%': { backgroundPosition: '-200% 0' },
-          '100%': { backgroundPosition: '200% 0' },
+          '0%': { transform: 'translateX(-100%)' },
+          '100%': { transform: 'translateX(200%)' },
         },
         bounceSubtle: {
           '0%, 100%': { transform: 'translateY(0)' },
@@ -68,4 +67,4 @@ export default {
     },
   },
   plugins: [],
-}
+};

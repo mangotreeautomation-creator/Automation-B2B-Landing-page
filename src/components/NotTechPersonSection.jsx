@@ -25,6 +25,7 @@ const TIMELINE = [
     quote: `"I'll stick to my paper registers"`,
     icon: Monitor,
     color: "text-[#E9AD29]",
+    featured: false,
   },
   {
     year: "2005",
@@ -32,6 +33,7 @@ const TIMELINE = [
     quote: `"Too complicated, not meant for trade"`,
     icon: Smartphone,
     color: "text-[#E9AD29]",
+    featured: false,
   },
   {
     year: "2015",
@@ -39,6 +41,7 @@ const TIMELINE = [
     quote: `"My B2B clients don't use messaging"`,
     icon: "whatsapp",
     color: "text-[#25D366]",
+    featured: false,
   },
   {
     year: "2026",
@@ -46,17 +49,18 @@ const TIMELINE = [
     quote: `"I am not a technical person..."`,
     icon: Bot,
     color: "text-[#E9AD29]",
+    featured: true,
   },
 ];
 
 export default function NotTechPersonSection() {
   return (
-    <section className="bg-[#EDEBE4] py-20 px-4 sm:px-6 lg:px-8 text-[#1A1918]">
+    <section className="bg-cream-grid py-20 px-4 sm:px-6 lg:px-8 text-[#1A1918]">
       <div className="max-w-5xl mx-auto text-center">
         
-        <h2 className="text-3xl md:text-5xl font-extrabold text-[#1E3A2F] mb-4 leading-tight">
-          "I Lack Technical Skills" —{" "}
-          <span className="text-[#E9AD29]">
+        <h2 className="font-display text-3xl md:text-5xl font-extrabold text-[#1E3A2F] mb-4 leading-tight">
+          &ldquo;I Lack Technical Skills&rdquo; —{" "}
+          <span className="text-[#D49312] sm:text-[#E9AD29]">
             The Costly Misconception Stalling Growth
           </span>
         </h2>
@@ -65,40 +69,58 @@ export default function NotTechPersonSection() {
           That is precisely what every traditional business owner repeated about every milestone:
         </p>
 
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 mb-12">
-          {TIMELINE.map((item, idx) => {
-            const Icon = item.icon;
-            return (
-              <div
-                key={idx}
-                className="rounded-3xl p-6 border bg-[#1E3A2F] border-[#2D5645] hover:border-[#E9AD29] transition-all flex flex-col items-center text-center shadow-xl text-white"
-              >
-                {Icon === "whatsapp" ? (
-                  <WhatsAppIcon className="w-10 h-10 mb-3" />
-                ) : (
-                  <Icon className={`w-10 h-10 mb-3 ${item.color}`} />
-                )}
-                <p className="text-3xl font-extrabold mb-1 text-[#E9AD29]">
-                  {item.year}
-                </p>
-                <p className="font-extrabold text-sm mb-2 text-white">
-                  {item.tech}
-                </p>
-                <p className="text-[#A2B3AA] text-xs italic">{item.quote}</p>
-              </div>
-            );
-          })}
+        {/* Timeline Cards with subtle connector */}
+        <div className="relative mb-12">
+          <div className="hidden md:block absolute top-1/2 left-10 right-10 h-[2px] bg-[#D5CFC0] -translate-y-1/2 z-0" />
+
+          <div className="relative z-10 grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
+            {TIMELINE.map((item, idx) => {
+              const Icon = item.icon;
+              return (
+                <div
+                  key={idx}
+                  className={`rounded-3xl p-5 sm:p-6 border transition-all duration-300 flex flex-col items-center text-center shadow-xl text-white hover:-translate-y-1 ${
+                    item.featured
+                      ? 'bg-gradient-to-b from-[#1E3A2F] to-[#13261E] border-2 border-[#E9AD29] ring-4 ring-[#E9AD29]/15'
+                      : 'bg-[#1E3A2F] border-[#2D5645] hover:border-[#E9AD29]'
+                  }`}
+                >
+                  <div className="w-12 h-12 rounded-2xl bg-[#152720] border border-[#2D5645] flex items-center justify-center mb-3.5 shadow-inner">
+                    {Icon === "whatsapp" ? (
+                      <WhatsAppIcon className="w-7 h-7" />
+                    ) : (
+                      <Icon className={`w-6 h-6 ${item.color}`} />
+                    )}
+                  </div>
+                  <p className="font-display text-2xl sm:text-3xl font-extrabold mb-1 text-[#E9AD29] tabular-nums">
+                    {item.year}
+                  </p>
+                  <p className="font-display font-bold text-sm mb-2 text-white">
+                    {item.tech}
+                  </p>
+                  <p className="text-[#A2B3AA] text-xs italic leading-relaxed">{item.quote}</p>
+                  {item.featured && (
+                    <span className="mt-3 text-[10px] font-extrabold uppercase tracking-wider bg-[#E9AD29] text-[#152720] px-2.5 py-0.5 rounded-full">
+                      Now Happening
+                    </span>
+                  )}
+                </div>
+              );
+            })}
+          </div>
         </div>
 
-        <p className="text-[#1E3A2F] text-xl sm:text-2xl font-extrabold mb-8 max-w-3xl mx-auto leading-snug">
+        <p className="font-display text-[#1E3A2F] text-xl sm:text-2xl font-extrabold mb-8 max-w-3xl mx-auto leading-snug">
           Today? Try running any modern enterprise without{" "}
-          <span className="text-[#E9AD29]">computers, smartphones,</span> or{" "}
-          <span className="text-[#E9AD29]">WhatsApp.</span> Completely unthinkable, right?
+          <span className="text-[#C98D14]">computers, smartphones,</span> or{" "}
+          <span className="text-[#C98D14]">WhatsApp.</span> Completely unthinkable, right?
         </p>
 
-        <div className="bg-[#E9AD29] text-[#1A1918] rounded-3xl p-6 md:p-8 flex flex-col items-center gap-3 shadow-xl border border-[#D99E1F] max-w-xl mx-auto">
-          <Bot className="w-10 h-10 text-[#1A1918]" />
-          <p className="text-[#1A1918] text-xl md:text-2xl font-black leading-tight">
+        <div className="bg-gradient-to-r from-[#E9AD29] to-[#F2B835] text-[#152720] rounded-3xl p-6 md:p-8 flex flex-col items-center gap-3 shadow-xl border border-[#D49312] max-w-xl mx-auto">
+          <div className="w-12 h-12 rounded-2xl bg-[#152720] text-[#E9AD29] flex items-center justify-center shadow-md">
+            <Bot className="w-6 h-6" />
+          </div>
+          <p className="font-display text-[#152720] text-lg md:text-2xl font-extrabold leading-tight">
             Auto Pilot Business AI in 2026 is what WhatsApp was in 2015.
           </p>
         </div>
