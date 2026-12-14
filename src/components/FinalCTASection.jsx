@@ -1,15 +1,16 @@
 import React from 'react';
 import { ArrowUpRight, Users, Zap, Shield, CheckCircle2 } from 'lucide-react';
+import { EVENT_DATA } from '../data/eventData';
 
 const INCLUDED = [
-  "3.5-Hour Live Interactive Masterclass with Rohit Singh",
-  "Ready-to-Use AI Prompt Vault & SOP Delegation Templates",
-  "Live Q&A Session for Your Business Bottlenecks",
+  "3.5-Hour Live Implementation Workshop with Rohit Singh",
+  "40+ Ready-to-Use AI Prompts & 3-Min SOP Builder",
+  "WhatsApp Lead Capture & Payment Follow-Up Scripts",
   "100% Actionable Value Guarantee or Full Refund",
 ];
 
 export default function FinalCTASection({ priceOverride, soldOut = false, onOpenRegister }) {
-  const price = priceOverride ?? 299;
+  const price = priceOverride ?? EVENT_DATA.price;
 
   return (
     <section className="relative bg-gradient-to-b from-[#152720] to-[#0E1A15] py-20 sm:py-24 text-white overflow-hidden">
@@ -22,16 +23,16 @@ export default function FinalCTASection({ priceOverride, soldOut = false, onOpen
             {/* Left Value Pitch */}
             <div className="lg:col-span-7 text-center lg:text-left">
               <div className="inline-block bg-[#152720] border border-[#E9AD29]/40 text-[#E9AD29] text-[11px] uppercase font-bold tracking-[0.18em] px-4 py-1 rounded-full mb-4">
-                {soldOut ? "All Seats Sold Out" : "Limited Batch Seats Available"}
+                {soldOut ? "Batch Capacity Reached" : "250-Seat Interactive Live Batch"}
               </div>
 
               <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-black text-white mb-4 leading-[1.12]">
-                Ready To Put Your Business{" "}
+                Ready To Put Your Daily Operations{" "}
                 <span className="text-[#E9AD29]">On AutoPilot?</span>
               </h2>
 
               <p className="text-[#A2B3AA] text-sm sm:text-base mb-7 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
-                Every week delayed traps you inside exhausting operational firefighting, while competitors deploy automated systems to scale faster with smaller teams.
+                Spend 3.5 focused hours on Sunday installing practical workflows that save 15–18 hours of manual chasing every single week.
               </p>
 
               {/* Included checklist */}
@@ -44,19 +45,19 @@ export default function FinalCTASection({ priceOverride, soldOut = false, onOpen
                 ))}
               </div>
 
-              {/* 3 bullet proofs */}
+              {/* 3 realistic bullet proofs */}
               <div className="flex flex-wrap justify-center lg:justify-start gap-5 text-xs sm:text-sm text-[#D8E2DC] font-medium">
                 <div className="flex items-center gap-2">
                   <Users className="text-[#E9AD29] w-4 h-4" />
-                  <span>50,000+ Trained</span>
+                  <span>3 Partner Businesses Automated</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <Zap className="text-[#E9AD29] w-4 h-4" />
-                  <span>Live Interactive Zoom</span>
+                  <span>Live Screen-Share Workshop</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <Shield className="text-[#E9AD29] w-4 h-4" />
-                  <span className="tabular-nums">100% Guarantee</span>
+                  <span>100% Refund Guarantee</span>
                 </div>
               </div>
             </div>
@@ -70,7 +71,7 @@ export default function FinalCTASection({ priceOverride, soldOut = false, onOpen
 
                 <div className="flex items-baseline justify-center gap-3 mb-6">
                   <span className="font-mono text-gray-400 text-xl sm:text-2xl line-through tabular-nums">
-                    ₹999
+                    ₹{EVENT_DATA.originalPrice}
                   </span>
                   <span className="font-display text-[#E9AD29] text-6xl font-black tracking-tight tabular-nums">
                     ₹{price}
@@ -85,7 +86,7 @@ export default function FinalCTASection({ priceOverride, soldOut = false, onOpen
                     disabled
                     className="w-full bg-[#1E3A2F] text-gray-400 font-bold text-lg py-4 rounded-full cursor-not-allowed opacity-80"
                   >
-                    🚫 SOLD OUT
+                    🚫 BATCH FULL
                   </button>
                 ) : (
                   <button
@@ -100,7 +101,7 @@ export default function FinalCTASection({ priceOverride, soldOut = false, onOpen
                 )}
 
                 <p className="text-[#A2B3AA] text-xs mt-4 font-medium tabular-nums">
-                  Instant Zoom Link &amp; Bonus Kit Confirmation
+                  Instant Zoom Link &amp; Implementation Kit Access
                 </p>
               </div>
             </div>

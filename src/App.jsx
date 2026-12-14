@@ -4,13 +4,12 @@ import StickyBar from './components/StickyBar';
 import HeroSection from './components/HeroSection';
 import RegisteredBar from './components/RegisteredBar';
 import FeaturedInSection from './components/FeaturedInSection';
+import TransformationProofSection from './components/TransformationProofSection';
 import ProblemSolutionSection from './components/ProblemSolutionSection';
-import QuotesSection from './components/QuotesSection';
-import NotTechPersonSection from './components/NotTechPersonSection';
 import WhoIsItForSection from './components/WhoIsItForSection';
+import WorkshopRoadmapSection from './components/WorkshopRoadmapSection';
+import ToolkitShowcaseSection from './components/ToolkitShowcaseSection';
 import MentorSection from './components/MentorSection';
-import ClientShowcase from './components/ClientShowcase';
-import AchievementsSection from './components/AchievementsSection';
 import FAQSection from './components/FAQSection';
 import FinalCTASection from './components/FinalCTASection';
 import Footer from './components/Footer';
@@ -50,7 +49,6 @@ export default function App() {
   const handleOpen = () => setModalOpen(true);
   const handleClose = () => setModalOpen(false);
 
-  // Sync with browser back/forward buttons & URL changes
   useEffect(() => {
     const handlePopState = () => {
       setActivePolicy(getPolicyFromUrl());
@@ -82,9 +80,8 @@ export default function App() {
   };
 
   return (
-    <div className="bg-[#EDEBE4] min-h-screen font-sans text-[#1A1918] selection:bg-[#E9AD29] selection:text-black">
+    <div className="bg-[#EDEBE4] min-h-screen font-sans text-[#1A1918] selection:bg-[#E9AD29] selection:text-[#152720]">
       
-      {/* If a policy page is selected, display PolicyPage view */}
       {activePolicy ? (
         <PolicyPage
           policy={activePolicy}
@@ -94,55 +91,47 @@ export default function App() {
         />
       ) : (
         <>
-          {/* Floating notifications & sticky bar */}
           <FomoPopup price={299} onOpenRegister={handleOpen} />
           <StickyBar soldOut={soldOut} onOpenRegister={handleOpen} />
 
-          {/* Hero Section */}
+          {/* 1. Executive Hero */}
           <HeroSection soldOut={soldOut} onOpenRegister={handleOpen} />
 
-          {/* Below Fold content */}
-          <div className="below-fold">
-            {/* 1. Urgency / Registered Bar */}
-            <RegisteredBar />
+          {/* 2. Live Cohort Seat Bar */}
+          <RegisteredBar />
 
-            {/* 2. Featured In Marquee */}
-            <FeaturedInSection />
+          {/* 3. Live Workflows Ticker */}
+          <FeaturedInSection />
 
-            {/* 3. 6 Problem-Solution Cards */}
-            <ProblemSolutionSection onOpenRegister={handleOpen} />
+          {/* 4. 3 Real Partner Company Case Studies */}
+          <TransformationProofSection />
 
-            {/* 4. Industry Leaders Quotes */}
-            <QuotesSection />
+          {/* 5. 4 Operational Bottlenecks -> AutoPilot Fixes */}
+          <ProblemSolutionSection onOpenRegister={handleOpen} />
 
-            {/* 5. "Not a Tech Person..." Evolution Timeline */}
-            <NotTechPersonSection />
+          {/* 6. Fit vs Skip Comparison Matrix */}
+          <WhoIsItForSection onOpenRegister={handleOpen} />
 
-            {/* 6. Who is it for */}
-            <WhoIsItForSection onOpenRegister={handleOpen} />
+          {/* 7. 3.5-Hour Live Execution Roadmap */}
+          <WorkshopRoadmapSection onOpenRegister={handleOpen} />
 
-            {/* 7. Mentor Section */}
-            <MentorSection onOpenRegister={handleOpen} />
+          {/* 8. Free Implementation Toolkit */}
+          <ToolkitShowcaseSection />
 
-            {/* 8. Trusted Clients Marquee */}
-            <ClientShowcase />
+          {/* 9. Meet Your Architect (Rohit Singh) */}
+          <MentorSection onOpenRegister={handleOpen} />
 
-            {/* 9. Awards & Recognition */}
-            <AchievementsSection />
+          {/* 10. Split FAQ Section */}
+          <FAQSection />
 
-            {/* 10. Frequently Asked Questions */}
-            <FAQSection />
+          {/* 11. Final VIP Pass CTA */}
+          <FinalCTASection soldOut={soldOut} onOpenRegister={handleOpen} />
 
-            {/* 11. Final CTA */}
-            <FinalCTASection soldOut={soldOut} onOpenRegister={handleOpen} />
-
-            {/* 12. Full Brand Footer */}
-            <Footer onOpenPolicy={handleOpenPolicy} />
-          </div>
+          {/* 12. Brand Footer */}
+          <Footer onOpenPolicy={handleOpenPolicy} />
         </>
       )}
 
-      {/* Central Registration Modal */}
       {modalOpen && <RegistrationModal onClose={handleClose} />}
     </div>
   );

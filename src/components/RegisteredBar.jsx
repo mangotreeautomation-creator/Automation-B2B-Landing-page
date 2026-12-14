@@ -1,25 +1,27 @@
 import React, { useState, useEffect } from 'react';
 import { Flame } from 'lucide-react';
 import { DEFAULT_SETTINGS } from '../data/settings';
+import { EVENT_DATA } from '../data/eventData';
 
 export default function RegisteredBar() {
   const settings = DEFAULT_SETTINGS;
-  const [count, setCount] = useState(1284);
+  const totalSeats = EVENT_DATA.seatsTotal;
+  const [count, setCount] = useState(EVENT_DATA.seatsBooked);
 
   useEffect(() => {
     let timer;
     const scheduleUpdate = () => {
       timer = setTimeout(() => {
-        setCount((prev) => (prev < 1492 ? prev + 1 : prev));
+        setCount((prev) => (prev < totalSeats - 4 ? prev + 1 : prev));
         scheduleUpdate();
-      }, 20000 + Math.random() * 25000);
+      }, 24000 + Math.random() * 22000);
     };
 
     scheduleUpdate();
     return () => clearTimeout(timer);
-  }, []);
+  }, [totalSeats]);
 
-  const pct = Math.min((count / 1500) * 100, 100);
+  const pct = Math.min((count / totalSeats) * 100, 100);
 
   return (
     <div className="bg-[#EDEBE4] pb-8 pt-2">
@@ -30,11 +32,11 @@ export default function RegisteredBar() {
             <span className="font-display font-bold text-xs sm:text-sm flex items-center gap-2 text-white">
               <Flame className="w-4 h-4 text-[#E9AD29] shrink-0 fill-[#E9AD29]/20" />
               <span>
-                <span className="font-mono tabular-nums text-[#E9AD29]">{count.toLocaleString("en-IN")}</span> Ambitious Founders Enrolled
+                <span className="font-mono tabular-nums text-[#E9AD29]">{count}</span> / {totalSeats} Founders Enrolled In This Live Cohort
               </span>
             </span>
             <span className="lg:hidden font-mono text-[#E9AD29] font-bold text-xs tabular-nums whitespace-nowrap">
-              {(1500 - count).toLocaleString("en-IN")} left
+              {totalSeats - count} left
             </span>
           </div>
 
@@ -52,7 +54,7 @@ export default function RegisteredBar() {
               Batch: {settings.aibb_event_date_short}
             </span>
             <span className="font-mono text-[#E9AD29] font-bold tabular-nums whitespace-nowrap">
-              Only {(1500 - count).toLocaleString("en-IN")} spots left ({(100 - pct).toFixed(0)}%)
+              Only {totalSeats - count} seats remaining
             </span>
           </div>
 
