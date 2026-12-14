@@ -6,10 +6,10 @@ export const EVENT_DATA = {
   domain: "autopilotbusinessai.com",
   supportEmail: "support@autopilotbusinessai.com",
 
-  title: "Live Implementation Workshop · AI Systems For Business Owners",
-  headline: "Running a ₹1Cr–₹25Cr Business, Yet Still Stuck Doing Everything Yourself?",
-  subheadline: "Install AutoPilot AI Workflows — No Tech Team Needed",
-  tagline: "Replace daily WhatsApp follow-ups, manual trackers, and staff bottlenecks with calm, self-running AI workflows.",
+  title: "Live AI Workshop · Auto Pilot Business AI",
+  headline: "Still Handling Your ₹1Cr+ Business All By Yourself?",
+  subheadline: "Automate Daily Operations With Simple AI — Zero Tech Team Needed",
+  tagline: "Turn messy WhatsApp follow-ups and manual trackers into calm, self-running systems.",
 
   date: DEFAULT_SETTINGS.aibb_event_date,
   dateShort: DEFAULT_SETTINGS.aibb_event_date_short,

@@ -25,14 +25,14 @@ export default function HeroSection({
   };
 
   return (
-    <section className="relative bg-cream-grid pt-7 sm:pt-9 pb-14 overflow-hidden">
+    <section className="relative bg-cream-grid pt-5 sm:pt-7 pb-12 overflow-hidden">
       <div className="pointer-events-none absolute -top-28 left-1/2 -translate-x-1/2 w-[960px] h-[440px] rounded-full bg-[#E9AD29]/10 blur-3xl" />
 
       <div className="relative section-shell">
         
         {/* Clean Eyebrow */}
-        <div className="flex justify-center mb-5">
-          <div className="inline-flex items-center gap-2.5 bg-[#1E3A2F] text-[#F7F5EF] border border-[#2D5645] text-[11px] sm:text-xs font-semibold px-5 py-1.5 rounded-full tracking-[0.14em] uppercase shadow-sm">
+        <div className="flex justify-center mb-4">
+          <div className="inline-flex items-center gap-2.5 bg-[#1E3A2F] text-[#F7F5EF] border border-[#2D5645] text-[11px] font-semibold px-4 py-1.5 rounded-full tracking-[0.14em] uppercase shadow-sm">
             <span className="relative flex h-2 w-2 shrink-0">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#E9AD29] opacity-75" />
               <span className="relative inline-flex rounded-full h-2 w-2 bg-[#E9AD29]" />
@@ -41,37 +41,38 @@ export default function HeroSection({
           </div>
         </div>
 
-        {/* Headings */}
-        <div className="text-center mb-10">
-          <h1 className="font-display text-3xl sm:text-4xl lg:text-[44px] xl:text-[48px] font-bold text-[#1E3A2F] leading-[1.18] mb-3 max-w-4xl mx-auto">
+        {/* Headings with clean vertical spacing */}
+        <div className="text-center mb-8 sm:mb-10">
+          <h1 className="font-display text-2xl sm:text-3xl lg:text-[40px] font-bold text-[#1E3A2F] leading-[1.2] mx-auto">
             {EVENT_DATA.headline}
-            <span className="block text-[#D49312] sm:text-[#E9AD29] text-xl sm:text-3xl lg:text-[32px] font-bold mt-2 leading-[1.25]">
-              {EVENT_DATA.subheadline}
-            </span>
           </h1>
 
-          <p className="text-[#4E5652] text-base sm:text-lg font-normal max-w-2xl mx-auto leading-relaxed">
+          <p className="font-display text-[#C98D14] sm:text-[#D49312] text-lg sm:text-xl lg:text-[24px] font-semibold mt-3 leading-snug max-w-4xl mx-auto">
+            {EVENT_DATA.subheadline}
+          </p>
+
+          <p className="text-[#4E5652] text-sm sm:text-base font-normal max-w-2xl mx-auto mt-3 leading-relaxed">
             {EVENT_DATA.tagline}
           </p>
         </div>
 
         {/* Wide 12-column Hero Showcase */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 xl:gap-16 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 xl:gap-14 items-center">
           
           {/* Left Column: Rohit Singh Portrait */}
           <div className="lg:col-span-5 flex flex-col items-center">
-            <div className="relative group w-full max-w-[330px] sm:max-w-[350px]">
+            <div className="relative group w-full max-w-[300px] sm:max-w-[320px]">
               <div className="absolute -inset-2 bg-gradient-to-tr from-[#E9AD29]/25 via-[#244537]/10 to-[#E9AD29]/20 rounded-[28px] blur-xl opacity-60 group-hover:opacity-85 transition duration-500" />
               <div className="relative rounded-3xl overflow-hidden border-2 border-[#E9AD29] shadow-2xl bg-[#1E3A2F]">
                 <img
                   src={settings.aibb_hero_photo || MENTOR_HERO_IMAGE}
                   alt="Rohit Singh"
-                  width="350"
-                  height="360"
+                  width="320"
+                  height="325"
                   fetchPriority="high"
                   loading="eager"
                   decoding="async"
-                  className="w-full h-[335px] sm:h-[365px] object-cover object-top transition-transform duration-500 group-hover:scale-[1.02]"
+                  className="w-full h-[295px] sm:h-[325px] object-cover object-top transition-transform duration-500 group-hover:scale-[1.02]"
                 />
                 <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#0E1A15]/90 via-[#0E1A15]/40 to-transparent" />
                 <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between gap-2 bg-[#152720]/90 backdrop-blur-md border border-[#E9AD29]/40 rounded-2xl px-3.5 py-2 text-white shadow-lg">

@@ -12,7 +12,8 @@
 
   h1, h2, h3, h4, .font-heading, .font-display {
     font-family: 'DM Sans', 'Inter', -apple-system, sans-serif;
-    letter-spacing: -0.015em;
+    letter-spacing: -0.005em;
+    word-spacing: 0.02em;
   }
 
   body {
