@@ -4,20 +4,21 @@
 
 @layer base {
   html {
-    font-family: 'Geist', 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     text-rendering: optimizeLegibility;
   }
 
   h1, h2, h3, h4, .font-heading, .font-display {
-    font-family: 'Satoshi', 'Geist', -apple-system, sans-serif;
-    letter-spacing: -0.03em;
+    font-family: 'DM Sans', 'Inter', -apple-system, sans-serif;
+    letter-spacing: -0.015em;
   }
 
   body {
     background-color: #EDEBE4;
     color: #1A1918;
+    line-height: 1.65;
     overflow-x: hidden;
   }
 }
@@ -25,7 +26,7 @@
 /* Unified wide container: balanced ~1.5-2 inch side breathing space on desktop */
 .section-shell {
   width: 100%;
-  max-width: 1680px;
+  max-width: 1640px;
   margin-left: auto;
   margin-right: auto;
   padding-left: 1.25rem;
@@ -34,8 +35,8 @@
 
 @media (min-width: 640px) {
   .section-shell {
-    padding-left: 2.25rem;
-    padding-right: 2.25rem;
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
   }
 }
 
@@ -60,22 +61,18 @@
   }
 }
 
-/* Subtle architectural grid texture for light sections */
+/* Subtle architectural dot textures */
 .bg-cream-grid {
   background-color: #EDEBE4;
-  background-image:
-    radial-gradient(rgba(30, 58, 47, 0.07) 1px, transparent 1px);
-  background-size: 26px 26px;
+  background-image: radial-gradient(rgba(30, 58, 47, 0.055) 1px, transparent 1px);
+  background-size: 28px 28px;
 }
 
-/* Subtle pine dot texture for dark sections */
 .bg-pine-grid {
-  background-image:
-    radial-gradient(rgba(233, 173, 41, 0.07) 1px, transparent 1px);
-  background-size: 26px 26px;
+  background-image: radial-gradient(rgba(233, 173, 41, 0.06) 1px, transparent 1px);
+  background-size: 28px 28px;
 }
 
-/* Clean tabular numbers for prices, dates, timers */
 .tabular-nums {
   font-variant-numeric: tabular-nums;
 }
@@ -84,21 +81,17 @@
 ::-webkit-scrollbar {
   width: 8px;
 }
-
 ::-webkit-scrollbar-track {
   background: #EDEBE4;
 }
-
 ::-webkit-scrollbar-thumb {
   background: #2D5645;
   border-radius: 9999px;
 }
-
 ::-webkit-scrollbar-thumb:hover {
   background: #1E3A2F;
 }
 
-/* Pause marquee gently on hover */
 .marquee-hover-pause:hover .marquee-track {
   animation-play-state: paused !important;
 }

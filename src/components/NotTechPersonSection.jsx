@@ -55,10 +55,10 @@ const TIMELINE = [
 
 export default function NotTechPersonSection() {
   return (
-    <section className="bg-cream-grid py-20 text-[#1A1918]">
+    <section className="bg-cream-grid py-24 text-[#1A1918]">
       <div className="section-shell text-center">
         
-        <h2 className="font-display text-3xl md:text-5xl font-extrabold text-[#1E3A2F] mb-4 leading-tight">
+        <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1E3A2F] mb-4 leading-tight">
           &ldquo;I Lack Technical Skills&rdquo; —{" "}
           <span className="text-[#D49312] sm:text-[#E9AD29]">
             The Costly Misconception Stalling Growth

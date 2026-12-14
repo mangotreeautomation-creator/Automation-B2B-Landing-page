@@ -8,13 +8,13 @@ export default function MentorSection({ priceOverride, onOpenRegister }) {
   const mentor = EVENT_DATA.mentor;
 
   return (
-    <section className="relative bg-[#1E3A2F] bg-pine-grid py-20 border-t border-[#2D5645] text-white">
+    <section className="relative bg-[#1E3A2F] bg-pine-grid py-24 border-t border-[#2D5645] text-white">
       <div className="section-shell">
         <div className="text-center mb-14">
-          <p className="text-[#E9AD29] font-bold uppercase tracking-[0.18em] text-[11px] mb-2">
+          <p className="text-[#E9AD29] font-semibold uppercase tracking-[0.18em] text-xs mb-2.5">
             Meet Your Architect
           </p>
-          <h2 className="font-display text-3xl md:text-5xl font-black text-white">
+          <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white">
             Learn With <span className="text-[#E9AD29]">{mentor.name}</span>
           </h2>
           <p className="text-[#A2B3AA] text-sm sm:text-base mt-2.5 max-w-xl mx-auto">

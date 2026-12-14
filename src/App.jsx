@@ -4,12 +4,13 @@ import StickyBar from './components/StickyBar';
 import HeroSection from './components/HeroSection';
 import RegisteredBar from './components/RegisteredBar';
 import FeaturedInSection from './components/FeaturedInSection';
-import TransformationProofSection from './components/TransformationProofSection';
 import ProblemSolutionSection from './components/ProblemSolutionSection';
+import NotTechPersonSection from './components/NotTechPersonSection';
+import AchievementsSection from './components/AchievementsSection';
 import WhoIsItForSection from './components/WhoIsItForSection';
-import WorkshopRoadmapSection from './components/WorkshopRoadmapSection';
-import ToolkitShowcaseSection from './components/ToolkitShowcaseSection';
 import MentorSection from './components/MentorSection';
+import ClientShowcase from './components/ClientShowcase';
+import QuotesSection from './components/QuotesSection';
 import FAQSection from './components/FAQSection';
 import FinalCTASection from './components/FinalCTASection';
 import Footer from './components/Footer';
@@ -103,31 +104,34 @@ export default function App() {
           {/* 3. Live Workflows Ticker */}
           <FeaturedInSection />
 
-          {/* 4. 3 Real Partner Company Case Studies */}
-          <TransformationProofSection />
-
-          {/* 5. 4 Operational Bottlenecks -> AutoPilot Fixes */}
+          {/* 4. Before vs After: 6 Business Problems Solved */}
           <ProblemSolutionSection onOpenRegister={handleOpen} />
 
-          {/* 6. Fit vs Skip Comparison Matrix */}
+          {/* 5. 1995-2026 Adoption Timeline (Reordered above Awards & Quotes) */}
+          <NotTechPersonSection />
+
+          {/* 6. Proven Track Record Of Industry Excellence (Awards) */}
+          <AchievementsSection />
+
+          {/* 7. Is This Built For You */}
           <WhoIsItForSection onOpenRegister={handleOpen} />
 
-          {/* 7. 3.5-Hour Live Execution Roadmap */}
-          <WorkshopRoadmapSection onOpenRegister={handleOpen} />
-
-          {/* 8. Free Implementation Toolkit */}
-          <ToolkitShowcaseSection />
-
-          {/* 9. Meet Your Architect (Rohit Singh) */}
+          {/* 8. Meet Your Architect (Rohit Singh) */}
           <MentorSection onOpenRegister={handleOpen} />
 
-          {/* 10. Split FAQ Section */}
+          {/* 9. Our Clients Marquee */}
+          <ClientShowcase />
+
+          {/* 10. Global Industry Perspective Quotes */}
+          <QuotesSection />
+
+          {/* 11. Frequently Asked Questions */}
           <FAQSection />
 
-          {/* 11. Final VIP Pass CTA */}
+          {/* 12. Final VIP Pass CTA */}
           <FinalCTASection soldOut={soldOut} onOpenRegister={handleOpen} />
 
-          {/* 12. Brand Footer */}
+          {/* 13. Full Brand Footer */}
           <Footer onOpenPolicy={handleOpenPolicy} />
         </>
       )}

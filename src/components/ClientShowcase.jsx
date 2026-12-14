@@ -99,15 +99,15 @@ const ROW_2 = [...CLIENTS.slice().reverse(), ...CLIENTS.slice().reverse()];
 
 export default function ClientShowcase() {
   return (
-    <section className="bg-[#EDEBE4] py-16 px-0 overflow-hidden border-t border-b border-[#E2DECF] marquee-hover-pause">
+    <section className="bg-[#EDEBE4] py-20 px-0 overflow-hidden border-t border-b border-[#E2DECF] marquee-hover-pause">
       
       {/* Section Header */}
-      <div className="text-center mb-10 px-4">
-        <div className="inline-flex items-center gap-1.5 bg-[#1E3A2F] border border-[#2D5645] text-[#E9AD29] text-[11px] font-bold uppercase tracking-[0.18em] px-4 py-1.5 rounded-full mb-3 shadow-sm">
+      <div className="section-shell text-center mb-12">
+        <div className="inline-flex items-center gap-1.5 bg-[#1E3A2F] border border-[#2D5645] text-[#E9AD29] text-[11px] font-semibold uppercase tracking-[0.18em] px-4 py-1.5 rounded-full mb-3 shadow-sm">
           <Sparkles className="w-3.5 h-3.5 text-[#E9AD29]" />
-          Trusted By The Best
+          Trusted Partnerships
         </div>
-        <h2 className="font-display text-3xl md:text-5xl font-extrabold text-[#1E3A2F] tracking-tight">
+        <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1E3A2F] tracking-tight">
           Our <span className="text-[#D49312] sm:text-[#E9AD29]">Clients</span>
         </h2>
         <p className="text-[#4E5652] text-sm sm:text-base font-medium mt-2 max-w-xl mx-auto">
