@@ -38,8 +38,8 @@ export default function WhoIsItForSection({ priceOverride, onOpenRegister }) {
   const price = priceOverride ?? 299;
 
   return (
-    <section className="bg-[#F7F5EF] border-t border-[#E2DECF] py-20 px-4 sm:px-6 lg:px-8 text-[#1A1918]">
-      <div className="max-w-5xl mx-auto">
+    <section className="bg-[#F7F5EF] border-t border-[#E2DECF] py-20 text-[#1A1918]">
+      <div className="section-shell">
         
         <div className="text-center mb-10">
           <h2 className="font-display text-3xl md:text-5xl font-extrabold text-[#1E3A2F] leading-tight">
@@ -67,7 +67,7 @@ export default function WhoIsItForSection({ priceOverride, onOpenRegister }) {
           ))}
         </div>
 
-        <div className="bg-gradient-to-r from-[#152720] to-[#1E3A2F] border border-[#E9AD29]/40 rounded-3xl p-6 mb-10 text-center shadow-xl max-w-3xl mx-auto">
+        <div className="bg-gradient-to-r from-[#152720] to-[#1E3A2F] border border-[#E9AD29]/40 rounded-3xl p-6 sm:p-7 mb-10 text-center shadow-xl max-w-4xl mx-auto">
           <p className="font-display text-white font-bold text-base sm:text-lg leading-relaxed">
             If you resonated with <span className="text-[#E9AD29] font-extrabold">YES</span> to even a SINGLE challenge — this live session at just{" "}
             <span className="font-mono text-[#E9AD29] font-extrabold tabular-nums">₹{price}</span> will permanently change how you operate.

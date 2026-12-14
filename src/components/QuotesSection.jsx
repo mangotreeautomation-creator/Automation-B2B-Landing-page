@@ -4,8 +4,8 @@ import { EVENT_DATA } from '../data/eventData';
 
 export default function QuotesSection() {
   return (
-    <section className="bg-[#152720] py-20 px-4 sm:px-6 lg:px-8 border-t border-b border-[#244537] text-white">
-      <div className="max-w-6xl mx-auto">
+    <section className="bg-[#152720] py-20 border-t border-b border-[#244537] text-white">
+      <div className="section-shell">
         <div className="text-center mb-12">
           <p className="text-[#E9AD29] font-bold uppercase tracking-[0.18em] text-[11px] mb-2.5 flex items-center justify-center gap-2">
             <span className="w-2 h-2 rounded-full bg-[#E9AD29] animate-pulse" />

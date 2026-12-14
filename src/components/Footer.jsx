@@ -14,8 +14,8 @@ export default function Footer({ onOpenPolicy }) {
   };
 
   return (
-    <footer className="bg-[#0B1511] border-t border-[#1E3A2F] pt-14 pb-28 sm:pb-24 px-4 sm:px-6 lg:px-8 text-[#A2B3AA] text-xs sm:text-sm">
-      <div className="max-w-6xl mx-auto space-y-8">
+    <footer className="bg-[#0B1511] border-t border-[#1E3A2F] pt-14 pb-28 sm:pb-24 text-[#A2B3AA] text-xs sm:text-sm">
+      <div className="section-shell space-y-8">
         
         {/* Top Grid: Logo & Support info */}
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">

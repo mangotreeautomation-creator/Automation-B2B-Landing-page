@@ -4,15 +4,15 @@
 
 @layer base {
   html {
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-family: 'Geist', 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     text-rendering: optimizeLegibility;
   }
 
   h1, h2, h3, h4, .font-heading, .font-display {
-    font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif;
-    letter-spacing: -0.02em;
+    font-family: 'Satoshi', 'Geist', -apple-system, sans-serif;
+    letter-spacing: -0.03em;
   }
 
   body {
@@ -22,18 +22,56 @@
   }
 }
 
+/* Unified wide container: balanced ~1.5-2 inch side breathing space on desktop */
+.section-shell {
+  width: 100%;
+  max-width: 1680px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .section-shell {
+    padding-left: 2.25rem;
+    padding-right: 2.25rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .section-shell {
+    padding-left: 4.5rem;
+    padding-right: 4.5rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .section-shell {
+    padding-left: 6rem;
+    padding-right: 6rem;
+  }
+}
+
+@media (min-width: 1536px) {
+  .section-shell {
+    padding-left: 8.5rem;
+    padding-right: 8.5rem;
+  }
+}
+
 /* Subtle architectural grid texture for light sections */
 .bg-cream-grid {
   background-color: #EDEBE4;
   background-image:
-    radial-gradient(rgba(30, 58, 47, 0.08) 1px, transparent 1px);
-  background-size: 24px 24px;
+    radial-gradient(rgba(30, 58, 47, 0.07) 1px, transparent 1px);
+  background-size: 26px 26px;
 }
 
 /* Subtle pine dot texture for dark sections */
 .bg-pine-grid {
   background-image:
-    radial-gradient(rgba(233, 173, 41, 0.08) 1px, transparent 1px);
+    radial-gradient(rgba(233, 173, 41, 0.07) 1px, transparent 1px);
   background-size: 26px 26px;
 }
 

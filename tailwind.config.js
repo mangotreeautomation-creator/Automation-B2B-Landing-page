@@ -26,10 +26,10 @@ export default {
         }
       },
       fontFamily: {
-        sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
-        display: ['Plus Jakarta Sans', 'Inter', '-apple-system', 'sans-serif'],
-        heading: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
-        mono: ['JetBrains Mono', 'monospace'],
+        sans: ['Geist', 'Satoshi', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+        display: ['Satoshi', 'Geist', '-apple-system', 'sans-serif'],
+        heading: ['Satoshi', 'Geist', 'sans-serif'],
+        mono: ['Geist Mono', 'ui-monospace', 'monospace'],
       },
       animation: {
         'marquee': 'marquee 35s linear infinite',

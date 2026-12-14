@@ -6,8 +6,8 @@ export default function ProblemSolutionSection({ priceOverride, onOpenRegister }
   const price = priceOverride ?? 299;
 
   return (
-    <section className="relative bg-[#1E3A2F] bg-pine-grid py-20 px-4 sm:px-6 lg:px-8 text-white">
-      <div className="max-w-6xl mx-auto">
+    <section className="relative bg-[#1E3A2F] bg-pine-grid py-20 text-white">
+      <div className="section-shell">
         
         {/* Header */}
         <div className="text-center mb-14">

@@ -19,7 +19,7 @@ export default function PolicyPage({ policy = 'privacy', onBack, onSelectPolicy,
       
       {/* Top Sticky Header */}
       <header className="sticky top-0 z-40 bg-[#1E3A2F] border-b border-[#2D5645] text-white shadow-md">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between gap-4">
+        <div className="section-shell py-4 flex items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <button
               onClick={onBack}
@@ -48,7 +48,7 @@ export default function PolicyPage({ policy = 'privacy', onBack, onSelectPolicy,
       </header>
 
       {/* Main Content Area */}
-      <main className="max-w-4xl mx-auto px-4 sm:px-6 py-10">
+      <main className="section-shell py-10">
         
         {/* Navigation Tabs */}
         <div className="flex flex-wrap items-center justify-center gap-2 mb-10 pb-4 border-b border-[#DCD7C9]">

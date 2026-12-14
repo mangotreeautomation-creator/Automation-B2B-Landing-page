@@ -55,8 +55,8 @@ const TIMELINE = [
 
 export default function NotTechPersonSection() {
   return (
-    <section className="bg-cream-grid py-20 px-4 sm:px-6 lg:px-8 text-[#1A1918]">
-      <div className="max-w-5xl mx-auto text-center">
+    <section className="bg-cream-grid py-20 text-[#1A1918]">
+      <div className="section-shell text-center">
         
         <h2 className="font-display text-3xl md:text-5xl font-extrabold text-[#1E3A2F] mb-4 leading-tight">
           &ldquo;I Lack Technical Skills&rdquo; —{" "}
@@ -116,11 +116,11 @@ export default function NotTechPersonSection() {
           <span className="text-[#C98D14]">WhatsApp.</span> Completely unthinkable, right?
         </p>
 
-        <div className="bg-gradient-to-r from-[#E9AD29] to-[#F2B835] text-[#152720] rounded-3xl p-6 md:p-8 flex flex-col items-center gap-3 shadow-xl border border-[#D49312] max-w-xl mx-auto">
-          <div className="w-12 h-12 rounded-2xl bg-[#152720] text-[#E9AD29] flex items-center justify-center shadow-md">
+        <div className="bg-gradient-to-r from-[#E9AD29] to-[#F2B835] text-[#152720] rounded-3xl px-6 py-6 md:px-10 md:py-7 flex flex-col sm:flex-row items-center justify-center gap-4 shadow-xl border border-[#D49312] max-w-3xl mx-auto">
+          <div className="w-12 h-12 rounded-2xl bg-[#152720] text-[#E9AD29] flex items-center justify-center shadow-md shrink-0">
             <Bot className="w-6 h-6" />
           </div>
-          <p className="font-display text-[#152720] text-lg md:text-2xl font-extrabold leading-tight">
+          <p className="font-display text-[#152720] text-lg md:text-2xl font-black leading-tight text-center sm:text-left">
             Auto Pilot Business AI in 2026 is what WhatsApp was in 2015.
           </p>
         </div>
