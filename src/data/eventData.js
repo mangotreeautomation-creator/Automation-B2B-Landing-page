@@ -17,8 +17,9 @@ export const EVENT_DATA = {
   duration: "3.5 Hours Live",
   platform: "ZOOM (Live + Q&A)",
   language: "Simple Hindi + English (Hinglish)",
-  originalPrice: 999,
-  price: 299,
+  originalPrice: 299,
+  price: 0,
+  priceLabel: "FREE",
   seatsTotal: 250,
   seatsBooked: 186,
 
@@ -169,6 +170,10 @@ export const EVENT_DATA = {
 
   faqs: [
     {
+      q: "Is this workshop genuinely Free? Are there any hidden fees?",
+      a: "Yes, 100% Free for this Sunday's batch (regularly ₹299). There is zero registration charge — simply fill in your name, WhatsApp number, email, and team size to unlock your Zoom seat and implementation templates.",
+    },
+    {
       q: "I am not a technical person or coder. Will I actually be able to use these systems?",
       a: "Yes, 100%. Every workflow taught in this session is built using simple no-code tools and plain Hindi/English instructions. If you can send a WhatsApp voice note and use Google, you can implement everything we demonstrate.",
     },
@@ -178,19 +183,15 @@ export const EVENT_DATA = {
     },
     {
       q: "Is my business too small (or too traditional) for AI automation?",
-      a: "Lean teams of 3 to 40 people actually see results the fastest — often within 48 hours of attending. Whether you are in manufacturing, wholesale trading, services, or retail distribution, the bottlenecks of follow-ups, SOPs, and collections are identical.",
+      a: "Lean teams of 1 to 25+ employees actually see results the fastest — often within 48 hours of attending. Whether you are in manufacturing, wholesale trading, services, or retail distribution, the bottlenecks of follow-ups, SOPs, and collections are identical.",
     },
     {
-      q: "What if I miss part of the 3.5-hour session or can't attend live?",
-      a: "We recommend attending live so you can ask questions directly during our interactive Q&A. If an urgent conflict comes up, write to support@autopilotbusinessai.com for a free transfer to the next live Sunday batch.",
+      q: "What if I miss part of the 3.5-hour session?",
+      a: "We recommend attending live this Sunday at 10:00 AM so you can ask questions directly during our interactive Q&A. If an urgent conflict comes up, write to support@autopilotbusinessai.com for a transfer to the next Sunday batch.",
     },
     {
-      q: "What do I get immediately after paying ₹299?",
-      a: "Right after checkout, you get instant confirmation with your private Zoom joining link, calendar invite, VIP WhatsApp cohort access, and access to the AutoPilot Implementation Templates demonstrated live.",
-    },
-    {
-      q: "Is there any risk or hidden fee?",
-      a: "Zero risk. Your ₹299 pass covers the complete 3.5-hour live workshop + templates. If you attend live and feel you didn't gain practical value for your business, email us within 24 hours for a 100% refund.",
+      q: "What do I get immediately after registering?",
+      a: "Right after submitting the form, you get instant confirmation with your private Zoom joining link, calendar details, VIP WhatsApp community invite, and access to the AutoPilot Implementation Templates demonstrated live.",
     },
   ],
 };

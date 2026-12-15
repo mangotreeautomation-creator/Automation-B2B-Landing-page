@@ -3,28 +3,25 @@ import React, { useState, useEffect } from 'react';
 const NAMES = [
   "Rahul S.", "Priya M.", "Amit K.", "Sneha R.", "Vikram P.",
   "Neha G.", "Suresh B.", "Divya T.", "Manish J.", "Pooja A.",
-  "Rajan D.", "Anjali N.", "Deepak C.", "Kavita L.", "Arjun V.",
-  "Sunita H.", "Nikhil E.", "Meera F.", "Sanjay O.", "Ritika W."
+  "Rajan D.", "Anjali N.", "Deepak C.", "Kavita L.", "Arjun V."
 ];
 
 const CITIES = [
   "Mumbai", "Delhi", "Bangalore", "Hyderabad", "Chennai",
-  "Pune", "Ahmedabad", "Jaipur", "Kolkata", "Surat",
-  "Lucknow", "Indore", "Nagpur", "Bhopal", "Vadodara"
+  "Pune", "Ahmedabad", "Jaipur", "Kolkata", "Surat"
 ];
 
 const TEMPLATES = [
-  (name, city) => `${name} from ${city} just secured a seat!`,
-  (name, city) => `${name} (${city}) enrolled in AutoPilot AI`,
-  (name, city) => `${name} from ${city} joined the Masterclass`,
-  (name, city, price) => `${name} (${city}) booked pass @ ₹${price}`,
+  (name, city) => `${name} from ${city} just claimed a free seat!`,
+  (name, city) => `${name} (${city}) registered for This Sunday`,
+  (name, city) => `${name} from ${city} joined the Free AI Workshop`,
 ];
 
 function getRandom(arr) {
   return arr[Math.floor(Math.random() * arr.length)];
 }
 
-export default function FomoPopup({ price = 299, onOpenRegister }) {
+export default function FomoPopup({ onOpenRegister }) {
   const [text, setText] = useState(null);
   const [visible, setVisible] = useState(false);
 
@@ -35,7 +32,7 @@ export default function FomoPopup({ price = 299, onOpenRegister }) {
       const name = getRandom(NAMES);
       const city = getRandom(CITIES);
       const fn = getRandom(TEMPLATES);
-      setText(fn(name, city, price));
+      setText(fn(name, city));
       setVisible(true);
 
       hideTimer = setTimeout(() => setVisible(false), 4500);
@@ -47,19 +44,19 @@ export default function FomoPopup({ price = 299, onOpenRegister }) {
       clearTimeout(showTimer);
       clearTimeout(hideTimer);
     };
-  }, [price]);
+  }, []);
 
   if (!text) return null;
 
   return (
     <div
-      onClick={onOpenRegister}
+      onClick={() => onOpenRegister('fomo_popup')}
       className={`hidden sm:block fixed left-5 bottom-24 z-40 transition-all duration-300 cursor-pointer ${
         visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4 pointer-events-none"
       }`}
     >
       <div className="bg-[#152720] rounded-2xl shadow-[0_18px_40px_rgba(0,0,0,0.35)] border border-[#E9AD29]/45 px-4 py-3 flex items-center gap-3 max-w-[290px] text-white hover:border-[#E9AD29] transition-colors">
-        <div className="w-8 h-8 rounded-full bg-[#E9AD29] text-[#152720] flex items-center justify-center text-[11px] font-black shrink-0 shadow-sm">
+        <div className="w-8 h-8 rounded-full bg-[#E9AD29] text-[#152720] flex items-center justify-center text-[11px] font-bold shrink-0 shadow-sm">
           AP
         </div>
         <div className="min-w-0">

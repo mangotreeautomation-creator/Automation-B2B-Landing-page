@@ -6,33 +6,20 @@ import { EVENT_DATA } from '../data/eventData';
 const MENTOR_HERO_IMAGE = "/images/rohit-singh-hero.webp";
 
 export default function HeroSection({
-  razorpayUrl,
-  directCheckout = false,
-  priceOverride,
   soldOut = false,
   onOpenRegister,
 }) {
   const settings = DEFAULT_SETTINGS;
-  const price = priceOverride ?? EVENT_DATA.price;
-
-  const handleRegisterClick = () => {
-    if (soldOut) return;
-    if (directCheckout && razorpayUrl) {
-      window.open(razorpayUrl, "_blank");
-    } else {
-      onOpenRegister();
-    }
-  };
 
   return (
-    <section className="relative bg-cream-grid pt-5 sm:pt-7 pb-12 overflow-hidden">
+    <section className="relative bg-cream-grid pt-5 sm:pt-8 pb-10 sm:pb-14 overflow-hidden">
       <div className="pointer-events-none absolute -top-28 left-1/2 -translate-x-1/2 w-[960px] h-[440px] rounded-full bg-[#E9AD29]/10 blur-3xl" />
 
       <div className="relative section-shell">
         
         {/* Clean Eyebrow */}
         <div className="flex justify-center mb-4">
-          <div className="inline-flex items-center gap-2.5 bg-[#1E3A2F] text-[#F7F5EF] border border-[#2D5645] text-[11px] font-semibold px-4 py-1.5 rounded-full tracking-[0.14em] uppercase shadow-sm">
+          <div className="inline-flex items-center gap-2 bg-[#1E3A2F] text-[#F7F5EF] border border-[#2D5645] text-[10px] sm:text-[11px] font-semibold px-3.5 sm:px-4 py-1.5 rounded-full tracking-[0.1em] sm:tracking-[0.14em] uppercase shadow-sm text-center">
             <span className="relative flex h-2 w-2 shrink-0">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#E9AD29] opacity-75" />
               <span className="relative inline-flex rounded-full h-2 w-2 bg-[#E9AD29]" />
@@ -41,17 +28,17 @@ export default function HeroSection({
           </div>
         </div>
 
-        {/* Headings with clean vertical spacing */}
-        <div className="text-center mb-8 sm:mb-10">
-          <h1 className="font-display text-2xl sm:text-3xl lg:text-[40px] font-bold text-[#1E3A2F] leading-[1.2] mx-auto">
+        {/* Headings with clean vertical breathing room */}
+        <div className="text-center mb-7 sm:mb-10">
+          <h1 className="font-display text-2xl sm:text-3xl lg:text-[40px] font-bold text-[#1E3A2F] leading-[1.22] mx-auto">
             {EVENT_DATA.headline}
           </h1>
 
-          <p className="font-display text-[#C98D14] sm:text-[#D49312] text-lg sm:text-xl lg:text-[24px] font-semibold mt-3 leading-snug max-w-4xl mx-auto">
+          <p className="font-display text-[#C98D14] sm:text-[#D49312] text-base sm:text-xl lg:text-[24px] font-semibold mt-2.5 sm:mt-3 leading-snug max-w-4xl mx-auto">
             {EVENT_DATA.subheadline}
           </p>
 
-          <p className="text-[#4E5652] text-sm sm:text-base font-normal max-w-2xl mx-auto mt-3 leading-relaxed">
+          <p className="text-[#4E5652] text-sm sm:text-base font-normal max-w-2xl mx-auto mt-2.5 sm:mt-3 leading-relaxed">
             {EVENT_DATA.tagline}
           </p>
         </div>
@@ -61,7 +48,7 @@ export default function HeroSection({
           
           {/* Left Column: Rohit Singh Portrait */}
           <div className="lg:col-span-5 flex flex-col items-center">
-            <div className="relative group w-full max-w-[300px] sm:max-w-[320px]">
+            <div className="relative group w-full max-w-[290px] sm:max-w-[320px]">
               <div className="absolute -inset-2 bg-gradient-to-tr from-[#E9AD29]/25 via-[#244537]/10 to-[#E9AD29]/20 rounded-[28px] blur-xl opacity-60 group-hover:opacity-85 transition duration-500" />
               <div className="relative rounded-3xl overflow-hidden border-2 border-[#E9AD29] shadow-2xl bg-[#1E3A2F]">
                 <img
@@ -72,30 +59,30 @@ export default function HeroSection({
                   fetchPriority="high"
                   loading="eager"
                   decoding="async"
-                  className="w-full h-[295px] sm:h-[325px] object-cover object-top transition-transform duration-500 group-hover:scale-[1.02]"
+                  className="w-full h-[280px] sm:h-[325px] object-cover object-top transition-transform duration-500 group-hover:scale-[1.02]"
                 />
                 <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#0E1A15]/90 via-[#0E1A15]/40 to-transparent" />
-                <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between gap-2 bg-[#152720]/90 backdrop-blur-md border border-[#E9AD29]/40 rounded-2xl px-3.5 py-2 text-white shadow-lg">
-                  <div>
-                    <p className="text-[10px] uppercase tracking-wider text-[#E9AD29] font-semibold">
+                <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between gap-2 bg-[#152720]/90 backdrop-blur-md border border-[#E9AD29]/40 rounded-2xl px-3 py-2 text-white shadow-lg">
+                  <div className="min-w-0">
+                    <p className="text-[9px] sm:text-[10px] uppercase tracking-wider text-[#E9AD29] font-semibold">
                       AI Systems Architect
                     </p>
-                    <p className="text-xs font-semibold text-white leading-tight">
+                    <p className="text-[11px] sm:text-xs font-semibold text-white leading-tight truncate">
                       Practical MSME Automation
                     </p>
                   </div>
-                  <span className="font-mono text-[11px] font-semibold bg-[#E9AD29] text-[#152720] px-2.5 py-1 rounded-lg tabular-nums">
+                  <span className="font-mono text-[10px] sm:text-[11px] font-semibold bg-[#E9AD29] text-[#152720] px-2 sm:px-2.5 py-1 rounded-lg tabular-nums shrink-0">
                     3+ Co&apos;s
                   </span>
                 </div>
               </div>
             </div>
 
-            <div className="text-center mt-5">
+            <div className="text-center mt-4 sm:mt-5">
               <h2 className="font-display text-[#1E3A2F] text-2xl sm:text-3xl font-bold tracking-tight leading-none">
                 Rohit Singh
               </h2>
-              <p className="text-[#C98D14] text-xs font-semibold uppercase tracking-[0.12em] mt-2">
+              <p className="text-[#C98D14] text-[11px] sm:text-xs font-semibold uppercase tracking-[0.12em] mt-2">
                 Founder — Auto Pilot Business AI
               </p>
               <p className="text-[#4E5652] text-xs sm:text-sm mt-2 max-w-sm mx-auto leading-relaxed">
@@ -109,65 +96,65 @@ export default function HeroSection({
           {/* Right Column: Executive Workshop Card */}
           <div className="lg:col-span-7 w-full">
             <div className="flex justify-center lg:justify-start mb-3.5">
-              <span className="inline-flex items-center bg-[#E9AD29] text-[#152720] font-bold text-xs uppercase tracking-[0.14em] px-5 py-1.5 rounded-full shadow-sm">
+              <span className="inline-flex items-center bg-[#E9AD29] text-[#152720] font-bold text-[11px] sm:text-xs uppercase tracking-[0.14em] px-4 sm:px-5 py-1.5 rounded-full shadow-sm">
                 Live Workshop Schedule
               </span>
             </div>
 
-            <div className="relative bg-gradient-to-b from-[#1E3A2F] to-[#152720] border border-[#2D5645] rounded-3xl p-7 sm:p-9 shadow-2xl text-white">
-              <div className="grid grid-cols-2 gap-6 mb-7">
+            <div className="relative bg-gradient-to-b from-[#1E3A2F] to-[#152720] border border-[#2D5645] rounded-3xl p-5 sm:p-8 shadow-2xl text-white">
+              <div className="grid grid-cols-2 gap-4 sm:gap-6 mb-6 sm:mb-7">
                 
-                <div className="flex items-start gap-3.5">
-                  <div className="w-10 h-10 rounded-xl bg-[#152720] border border-[#2D5645] flex items-center justify-center shrink-0">
+                <div className="flex items-start gap-2.5 sm:gap-3.5">
+                  <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-[#152720] border border-[#2D5645] flex items-center justify-center shrink-0">
                     <Calendar className="text-[#E9AD29] w-4 h-4" />
                   </div>
-                  <div>
+                  <div className="min-w-0">
                     <p className="text-[#A2B3AA] text-[10px] font-semibold uppercase tracking-wider">
                       Date
                     </p>
-                    <p className="font-display text-white font-semibold text-sm sm:text-base mt-0.5 leading-snug">
+                    <p className="font-display text-white font-semibold text-xs sm:text-base mt-0.5 leading-snug">
                       {settings.aibb_event_date}
                     </p>
                   </div>
                 </div>
 
-                <div className="flex items-start gap-3.5">
-                  <div className="w-10 h-10 rounded-xl bg-[#152720] border border-[#2D5645] flex items-center justify-center shrink-0">
+                <div className="flex items-start gap-2.5 sm:gap-3.5">
+                  <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-[#152720] border border-[#2D5645] flex items-center justify-center shrink-0">
                     <Clock className="text-[#E9AD29] w-4 h-4" />
                   </div>
-                  <div>
+                  <div className="min-w-0">
                     <p className="text-[#A2B3AA] text-[10px] font-semibold uppercase tracking-wider">
                       Time
                     </p>
-                    <p className="font-display text-white font-semibold text-sm sm:text-base mt-0.5 leading-snug">
+                    <p className="font-display text-white font-semibold text-xs sm:text-base mt-0.5 leading-snug">
                       {settings.aibb_event_time}
                     </p>
                   </div>
                 </div>
 
-                <div className="flex items-start gap-3.5 border-t border-[#2D5645]/80 pt-5">
-                  <div className="w-10 h-10 rounded-xl bg-[#152720] border border-[#2D5645] flex items-center justify-center shrink-0">
+                <div className="flex items-start gap-2.5 sm:gap-3.5 border-t border-[#2D5645]/80 pt-4 sm:pt-5">
+                  <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-[#152720] border border-[#2D5645] flex items-center justify-center shrink-0">
                     <Timer className="text-[#E9AD29] w-4 h-4" />
                   </div>
-                  <div>
+                  <div className="min-w-0">
                     <p className="text-[#A2B3AA] text-[10px] font-semibold uppercase tracking-wider">
-                      Session Length
+                      Duration
                     </p>
-                    <p className="font-display text-white font-semibold text-sm sm:text-base mt-0.5 leading-snug">
+                    <p className="font-display text-white font-semibold text-xs sm:text-base mt-0.5 leading-snug">
                       {EVENT_DATA.duration}
                     </p>
                   </div>
                 </div>
 
-                <div className="flex items-start gap-3.5 border-t border-[#2D5645]/80 pt-5">
-                  <div className="w-10 h-10 rounded-xl bg-[#152720] border border-[#2D5645] flex items-center justify-center shrink-0">
+                <div className="flex items-start gap-2.5 sm:gap-3.5 border-t border-[#2D5645]/80 pt-4 sm:pt-5">
+                  <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-[#152720] border border-[#2D5645] flex items-center justify-center shrink-0">
                     <Monitor className="text-[#E9AD29] w-4 h-4" />
                   </div>
-                  <div>
+                  <div className="min-w-0">
                     <p className="text-[#A2B3AA] text-[10px] font-semibold uppercase tracking-wider">
-                      Language &amp; Mode
+                      Mode
                     </p>
-                    <p className="font-display text-white font-semibold text-sm sm:text-base mt-0.5 leading-snug">
+                    <p className="font-display text-white font-semibold text-xs sm:text-base mt-0.5 leading-snug">
                       Zoom · Hinglish
                     </p>
                   </div>
@@ -184,38 +171,38 @@ export default function HeroSection({
                 </button>
               ) : (
                 <button
-                  onClick={handleRegisterClick}
-                  className="relative overflow-hidden w-full bg-[#E9AD29] hover:bg-[#F2B835] text-[#152720] font-bold text-sm sm:text-base py-4 px-6 rounded-full transition-all duration-300 shadow-xl shadow-[#E9AD29]/25 hover:scale-[1.015] flex items-center justify-center gap-2.5 cursor-pointer group"
+                  onClick={() => onOpenRegister('hero_cta')}
+                  className="relative overflow-hidden w-full bg-[#E9AD29] hover:bg-[#F2B835] text-[#152720] font-bold text-sm sm:text-base py-3.5 sm:py-4 px-5 sm:px-6 rounded-full transition-all duration-300 shadow-xl shadow-[#E9AD29]/25 hover:scale-[1.015] flex items-center justify-center gap-2.5 cursor-pointer group"
                 >
                   <span className="pointer-events-none absolute inset-0 w-1/2 bg-gradient-to-r from-transparent via-white/35 to-transparent -skew-x-12 animate-shimmer" />
-                  <span className="relative tracking-wide">RESERVE YOUR SEAT NOW</span>
-                  <ArrowRight className="relative w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                  <span className="relative tracking-wide">RESERVE FREE SEAT NOW</span>
+                  <ArrowRight className="relative w-4 h-4 sm:w-5 sm:h-5 group-hover:translate-x-1 transition-transform" />
                 </button>
               )}
 
               <div className="mt-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs">
-                <p className="text-[#A2B3AA] font-medium flex items-center gap-1.5">
+                <p className="text-[#A2B3AA] font-medium flex items-center gap-1.5 flex-wrap justify-center">
                   <Zap className="w-3.5 h-3.5 text-[#E9AD29]" />
                   <span className="line-through text-gray-400 tabular-nums">₹{EVENT_DATA.originalPrice}</span>
-                  <span className="font-mono text-[#E9AD29] font-bold text-base tabular-nums">
-                    ₹{price}
+                  <span className="font-mono text-[#E9AD29] font-bold text-base tracking-wide">
+                    FREE
                   </span>
-                  <span className="text-[#D8E2DC]">Inc. GST · Includes Templates</span>
+                  <span className="text-[#D8E2DC]">· Includes Templates</span>
                 </p>
                 <p className="text-[11px] text-[#8FA89B] flex items-center gap-1">
                   <ShieldCheck className="w-3.5 h-3.5 text-[#25D366]" />
-                  <span>100% Value Guarantee</span>
+                  <span>Instant Zoom Confirmation</span>
                 </p>
               </div>
             </div>
 
-            <div className="grid grid-cols-3 divide-x divide-[#D5CFC0] mt-5 bg-[#F7F5EF] border border-[#E2DECF] rounded-2xl py-4 px-3 shadow-sm text-center">
+            <div className="grid grid-cols-3 divide-x divide-[#D5CFC0] mt-4 sm:mt-5 bg-[#F7F5EF] border border-[#E2DECF] rounded-2xl py-3.5 px-1.5 sm:px-3 shadow-sm text-center">
               {EVENT_DATA.heroStats.map((stat, idx) => (
-                <div key={idx} className="px-2">
-                  <p className="font-display text-[#1E3A2F] font-bold text-xl sm:text-2xl tracking-tight tabular-nums">
+                <div key={idx} className="px-1.5 sm:px-2">
+                  <p className="font-display text-[#1E3A2F] font-bold text-lg sm:text-2xl tracking-tight tabular-nums">
                     {stat.value}
                   </p>
-                  <p className="text-[#4E5652] text-[11px] font-medium mt-1 leading-tight">
+                  <p className="text-[#4E5652] text-[10px] sm:text-[11px] font-medium mt-0.5 leading-tight">
                     {stat.label}
                   </p>
                 </div>

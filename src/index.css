@@ -20,7 +20,11 @@
     background-color: #EDEBE4;
     color: #1A1918;
     line-height: 1.65;
-    overflow-x: hidden;
+    overflow-x: clip;
+  }
+
+  html {
+    overflow-x: clip;
   }
 }
 

@@ -6,7 +6,7 @@ export default function FAQSection() {
   const [openIndex, setOpenIndex] = useState(0);
 
   return (
-    <section className="bg-[#F7F5EF] border-t border-[#E2DECF] py-20 text-[#1A1918]">
+    <section className="bg-[#F7F5EF] border-t border-[#E2DECF] py-16 sm:py-24 text-[#1A1918]">
       <div className="section-shell">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
           

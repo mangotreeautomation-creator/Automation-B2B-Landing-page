@@ -38,10 +38,10 @@ export default function PolicyPage({ policy = 'privacy', onBack, onSelectPolicy,
 
           <div className="flex items-center gap-3">
             <button
-              onClick={onOpenRegister}
-              className="bg-[#E9AD29] hover:bg-[#d89e24] text-black font-extrabold text-xs sm:text-sm px-4 py-2 rounded-xl shadow transition"
+              onClick={() => onOpenRegister('policy_header')}
+              className="bg-[#E9AD29] hover:bg-[#d89e24] text-black font-bold text-xs sm:text-sm px-4 py-2 rounded-xl shadow transition"
             >
-              Book Seat @ ₹299
+              Book Free Seat
             </button>
           </div>
         </div>
@@ -235,9 +235,9 @@ export default function PolicyPage({ policy = 'privacy', onBack, onSelectPolicy,
               </header>
 
               <section className="space-y-4">
-                <h2 className="text-xl font-bold text-[#1E3A2F]">1. 100% Value Satisfaction Guarantee</h2>
+                <h2 className="text-xl font-bold text-[#1E3A2F]">1. Free Workshop Access &amp; Satisfaction Guarantee</h2>
                 <p className="text-sm text-[#4E5652]">
-                  At Auto Pilot Business AI, we stand firmly behind the quality, depth, and practical utility of our systems. If you attend the live masterclass and sincerely feel that the frameworks and practical demonstrations provided zero actionable value for your enterprise, we will gladly refund <strong>100% of your ₹299 ticket fee</strong>. No hard feelings.
+                  At Auto Pilot Business AI, our live introductory batch is currently offered <strong>100% Free</strong> (regularly ₹299) with zero ticket charges. For any future paid cohorts or paid upgrade passes, if you attend live and feel it provided zero actionable value, we gladly provide a full refund within 24 hours.
                 </p>
               </section>
 
@@ -311,7 +311,7 @@ export default function PolicyPage({ policy = 'privacy', onBack, onSelectPolicy,
               <section className="space-y-4">
                 <h2 className="text-xl font-bold text-[#1E3A2F]">2. Real Case Studies vs. Guaranteed Results</h2>
                 <p className="text-sm text-[#4E5652]">
-                  Throughout our landing pages and masterclass presentations, we reference authentic enterprise milestones — including businesses scaling from ₹5 Crore to ₹50 Crore+, saving 20+ owner hours per week, and automating complex operations.
+                  Throughout our landing pages and live sessions, we share operational efficiency metrics observed across partner implementations — such as saving 15–18+ owner hours weekly and streamlining follow-up workflows.
                 </p>
                 <div className="bg-[#FFFBEB] border-l-4 border-[#E9AD29] p-4 rounded-r-xl">
                   <p className="text-xs sm:text-sm text-[#92400E] leading-relaxed">
@@ -384,10 +384,10 @@ export default function PolicyPage({ policy = 'privacy', onBack, onSelectPolicy,
             </p>
           </div>
           <button
-            onClick={onOpenRegister}
-            className="w-full sm:w-auto bg-[#E9AD29] hover:bg-[#d89e24] text-black font-black text-sm sm:text-base px-8 py-4 rounded-2xl shadow-lg transition transform hover:-translate-y-0.5 whitespace-nowrap"
+            onClick={() => onOpenRegister('policy_bottom')}
+            className="w-full sm:w-auto bg-[#E9AD29] hover:bg-[#d89e24] text-black font-bold text-sm sm:text-base px-8 py-4 rounded-2xl shadow-lg transition transform hover:-translate-y-0.5 whitespace-nowrap"
           >
-            Claim Your Seat @ ₹299
+            Claim Your Free Seat
           </button>
         </div>
 

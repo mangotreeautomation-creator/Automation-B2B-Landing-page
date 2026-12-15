@@ -16,6 +16,7 @@ import FinalCTASection from './components/FinalCTASection';
 import Footer from './components/Footer';
 import RegistrationModal from './components/RegistrationModal';
 import PolicyPage from './components/PolicyPage';
+import { captureUtmParams, trackPageEngagement, trackOpenRegistration } from './utils/tracking';
 
 const POLICY_SLUGS = {
   privacy: 'privacy-policy',
@@ -47,10 +48,17 @@ export default function App() {
   const [activePolicy, setActivePolicy] = useState(getPolicyFromUrl);
   const soldOut = false;
 
-  const handleOpen = () => setModalOpen(true);
+  const handleOpen = (source = 'cta_button') => {
+    trackOpenRegistration(typeof source === 'string' ? source : 'cta_button');
+    setModalOpen(true);
+  };
   const handleClose = () => setModalOpen(false);
 
   useEffect(() => {
+    // Capture & persist all UTM/Meta/Ad parameters immediately on arrival
+    captureUtmParams();
+    trackPageEngagement();
+
     const handlePopState = () => {
       setActivePolicy(getPolicyFromUrl());
     };
@@ -92,7 +100,7 @@ export default function App() {
         />
       ) : (
         <>
-          <FomoPopup price={299} onOpenRegister={handleOpen} />
+          <FomoPopup onOpenRegister={handleOpen} />
           <StickyBar soldOut={soldOut} onOpenRegister={handleOpen} />
 
           {/* 1. Executive Hero */}
@@ -107,7 +115,7 @@ export default function App() {
           {/* 4. Before vs After: 6 Business Problems Solved */}
           <ProblemSolutionSection onOpenRegister={handleOpen} />
 
-          {/* 5. 1995-2026 Adoption Timeline (Reordered above Awards & Quotes) */}
+          {/* 5. 1995-2026 Adoption Timeline */}
           <NotTechPersonSection />
 
           {/* 6. Proven Track Record Of Industry Excellence (Awards) */}

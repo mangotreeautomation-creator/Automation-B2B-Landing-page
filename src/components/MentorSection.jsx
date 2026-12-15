@@ -86,11 +86,11 @@ export default function MentorSection({ priceOverride, onOpenRegister }) {
 
             <div className="text-center lg:text-left pt-2">
               <button
-                onClick={onOpenRegister}
-                className="bg-[#E9AD29] hover:bg-[#F2B835] text-[#152720] font-extrabold text-base sm:text-lg py-3.5 px-8 rounded-full inline-flex items-center justify-between gap-4 shadow-xl shadow-[#E9AD29]/20 transition-all hover:scale-[1.03] group cursor-pointer"
+                onClick={() => onOpenRegister('mentor_cta')}
+                className="bg-[#E9AD29] hover:bg-[#F2B835] text-[#152720] font-bold text-sm sm:text-lg py-3.5 sm:py-4 px-6 sm:px-8 rounded-full inline-flex items-center justify-between gap-3 sm:gap-4 shadow-xl shadow-[#E9AD29]/20 transition-all hover:scale-[1.03] group cursor-pointer"
               >
-                <span className="tabular-nums">BOOK YOUR SEAT NOW @ ₹{price}</span>
-                <div className="w-8 h-8 rounded-full bg-[#152720] text-white flex items-center justify-center shrink-0 group-hover:rotate-45 transition-transform">
+                <span>RESERVE YOUR FREE SEAT</span>
+                <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-[#152720] text-white flex items-center justify-center shrink-0 group-hover:rotate-45 transition-transform">
                   <ArrowUpRight className="w-4 h-4" />
                 </div>
               </button>

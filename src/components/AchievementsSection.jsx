@@ -39,7 +39,7 @@ export default function AchievementsSection() {
   const settings = DEFAULT_SETTINGS;
 
   return (
-    <section className="bg-[#152720] py-24 text-white">
+    <section className="bg-[#152720] py-16 sm:py-24 text-white">
       <div className="section-shell">
         
         <div className="text-center max-w-3xl mx-auto mb-14">

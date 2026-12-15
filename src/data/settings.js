@@ -23,9 +23,46 @@ const MENTOR_PHOTO = "/images/mentor-opt2-polo-mentor.webp";
 
 // =========================================================================================
 
+// Dynamic Evergreen "This Sunday" Strategy:
+// Always displays the upcoming Sunday cleanly so the workshop always feels right around the corner.
+export function getUpcomingSundayLabel() {
+  const now = new Date();
+  const day = now.getDay(); // 0 = Sunday
+  const hour = now.getHours();
+
+  let daysUntilSunday = (7 - day) % 7;
+  // If it's Sunday after 10:00 AM (session already started), point to Next/Upcoming Sunday
+  if (day === 0 && hour >= 10) {
+    daysUntilSunday = 7;
+  }
+
+  const target = new Date(now);
+  target.setDate(now.getDate() + daysUntilSunday);
+
+  const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  const datePart = `${target.getDate()} ${months[target.getMonth()]}`;
+
+  if (daysUntilSunday === 0) {
+    return {
+      full: `Today, Sun (${datePart})`,
+      short: `Today · ${datePart}`,
+      sticky: `Today (Sunday, ${datePart})`,
+    };
+  }
+
+  return {
+    full: `This Sunday, ${datePart}`,
+    short: `This Sun · ${datePart}`,
+    sticky: `This Sunday (${datePart})`,
+  };
+}
+
+const upcoming = getUpcomingSundayLabel();
+
 export const DEFAULT_SETTINGS = {
-  aibb_event_date: "30 August 2026 (Sun)",
-  aibb_event_date_short: "Sun, 30 August",
+  aibb_event_date: upcoming.full,
+  aibb_event_date_short: upcoming.short,
+  aibb_event_date_sticky: upcoming.sticky,
   aibb_event_time: "10:00 AM - 1:30 PM",
   aibb_whatsapp_link: "https://chat.whatsapp.com/BLI4siTKaga8NoaiZnZEl0",
   aibb_event_live: "true",

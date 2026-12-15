@@ -30,7 +30,7 @@ export default function Footer({ onOpenPolicy }) {
               />
             </div>
             <p className="text-xs text-[#8FA197] leading-relaxed max-w-sm">
-              Auto Pilot Business AI is India&apos;s leading business automation advisory, empowering thousands of MSME entrepreneurs to implement practical AI, eliminate owner dependency, and build high-growth autonomous organizations.
+              Auto Pilot Business AI helps growing Indian businesses and MSME founders implement practical AI workflows, reduce daily follow-up dependency, and build calm, scalable operations.
             </p>
             <p className="text-xs text-[#E9AD29] font-bold flex items-center gap-1.5">
               <Globe className="w-3.5 h-3.5" />

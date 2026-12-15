@@ -55,52 +55,52 @@ const TIMELINE = [
 
 export default function NotTechPersonSection() {
   return (
-    <section className="bg-cream-grid py-24 text-[#1A1918]">
+    <section className="bg-cream-grid py-16 sm:py-24 text-[#1A1918]">
       <div className="section-shell text-center">
         
-        <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1E3A2F] mb-4 leading-tight">
+        <h2 className="font-display text-2xl sm:text-4xl lg:text-5xl font-bold text-[#1E3A2F] mb-4 leading-tight">
           &ldquo;I Lack Technical Skills&rdquo; —{" "}
           <span className="text-[#D49312] sm:text-[#E9AD29]">
             The Costly Misconception Stalling Growth
           </span>
         </h2>
 
-        <p className="text-[#4E5652] text-base sm:text-lg mb-12 max-w-2xl mx-auto leading-relaxed">
+        <p className="text-[#4E5652] text-sm sm:text-lg mb-10 sm:mb-12 max-w-2xl mx-auto leading-relaxed">
           That is precisely what every traditional business owner repeated about every milestone:
         </p>
 
         {/* Timeline Cards with subtle connector */}
-        <div className="relative mb-12">
+        <div className="relative mb-10 sm:mb-12">
           <div className="hidden md:block absolute top-1/2 left-10 right-10 h-[2px] bg-[#D5CFC0] -translate-y-1/2 z-0" />
 
-          <div className="relative z-10 grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
+          <div className="relative z-10 grid grid-cols-2 md:grid-cols-4 gap-3.5 sm:gap-6">
             {TIMELINE.map((item, idx) => {
               const Icon = item.icon;
               return (
                 <div
                   key={idx}
-                  className={`rounded-3xl p-5 sm:p-6 border transition-all duration-300 flex flex-col items-center text-center shadow-xl text-white hover:-translate-y-1 ${
+                  className={`rounded-2xl sm:rounded-3xl p-4 sm:p-6 border transition-all duration-300 flex flex-col items-center text-center shadow-xl text-white hover:-translate-y-1 ${
                     item.featured
                       ? 'bg-gradient-to-b from-[#1E3A2F] to-[#13261E] border-2 border-[#E9AD29] ring-4 ring-[#E9AD29]/15'
                       : 'bg-[#1E3A2F] border-[#2D5645] hover:border-[#E9AD29]'
                   }`}
                 >
-                  <div className="w-12 h-12 rounded-2xl bg-[#152720] border border-[#2D5645] flex items-center justify-center mb-3.5 shadow-inner">
+                  <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-[#152720] border border-[#2D5645] flex items-center justify-center mb-2.5 sm:mb-3.5 shadow-inner">
                     {Icon === "whatsapp" ? (
-                      <WhatsAppIcon className="w-7 h-7" />
+                      <WhatsAppIcon className="w-6 h-6 sm:w-7 sm:h-7" />
                     ) : (
-                      <Icon className={`w-6 h-6 ${item.color}`} />
+                      <Icon className={`w-5 h-5 sm:w-6 sm:h-6 ${item.color}`} />
                     )}
                   </div>
-                  <p className="font-display text-2xl sm:text-3xl font-extrabold mb-1 text-[#E9AD29] tabular-nums">
+                  <p className="font-display text-xl sm:text-3xl font-bold mb-1 text-[#E9AD29] tabular-nums">
                     {item.year}
                   </p>
-                  <p className="font-display font-bold text-sm mb-2 text-white">
+                  <p className="font-display font-bold text-xs sm:text-sm mb-1.5 sm:mb-2 text-white">
                     {item.tech}
                   </p>
-                  <p className="text-[#A2B3AA] text-xs italic leading-relaxed">{item.quote}</p>
+                  <p className="text-[#A2B3AA] text-[11px] sm:text-xs italic leading-relaxed">{item.quote}</p>
                   {item.featured && (
-                    <span className="mt-3 text-[10px] font-extrabold uppercase tracking-wider bg-[#E9AD29] text-[#152720] px-2.5 py-0.5 rounded-full">
+                    <span className="mt-2.5 sm:mt-3 text-[9px] sm:text-[10px] font-bold uppercase tracking-wider bg-[#E9AD29] text-[#152720] px-2.5 py-0.5 rounded-full">
                       Now Happening
                     </span>
                   )}

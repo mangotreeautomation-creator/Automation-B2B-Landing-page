@@ -49,11 +49,11 @@ export default function RegisteredBar() {
             </div>
           </div>
 
-          <div className="flex items-center justify-between lg:justify-end gap-4 text-xs">
-            <span className="text-[#A2B3AA] font-medium whitespace-nowrap">
+          <div className="flex items-center justify-between lg:justify-end gap-2 sm:gap-4 text-[11px] sm:text-xs flex-wrap">
+            <span className="text-[#A2B3AA] font-medium">
               Batch: {settings.aibb_event_date_short}
             </span>
-            <span className="font-mono text-[#E9AD29] font-bold tabular-nums whitespace-nowrap">
+            <span className="font-mono text-[#E9AD29] font-bold tabular-nums">
               Only {totalSeats - count} seats remaining
             </span>
           </div>
