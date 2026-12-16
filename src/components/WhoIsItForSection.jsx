@@ -35,7 +35,7 @@ export default function WhoIsItForSection({ onOpenRegister }) {
 
         <div className="bg-[#152720] border border-[#E9AD29]/40 rounded-3xl p-5 sm:p-7 mb-8 sm:mb-10 text-center shadow-lg max-w-4xl mx-auto">
           <p className="font-display text-white font-semibold text-sm sm:text-lg leading-relaxed">
-            If you said <span className="text-[#E9AD29] font-bold">YES</span> to even one of these challenges — these 3.5{" "}
+            If you said <span className="text-[#E9AD29] font-bold">YES</span> to even one of these challenges — these 2.5{" "}
             <span className="text-[#E9AD29] font-bold">FREE</span> live hours will transform how your team operates.
           </p>
         </div>

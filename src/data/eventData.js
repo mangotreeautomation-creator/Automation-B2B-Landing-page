@@ -14,7 +14,7 @@ export const EVENT_DATA = {
   date: DEFAULT_SETTINGS.aibb_event_date,
   dateShort: DEFAULT_SETTINGS.aibb_event_date_short,
   time: DEFAULT_SETTINGS.aibb_event_time,
-  duration: "3.5 Hours Live",
+  duration: "2.5 Hours Live",
   platform: "ZOOM (Live + Q&A)",
   language: "Simple Hindi + English (Hinglish)",
   originalPrice: 299,
@@ -42,8 +42,8 @@ export const EVENT_DATA = {
   problemsAndSolutions: [
     {
       number: "01",
-      beforeImage: "/images/generated/before_calls.jpg",
-      afterImage: "/images/generated/case_manufacturing.jpg",
+      beforeImage: "/images/problems/p01_before.webp",
+      afterImage: "/images/problems/p01_after.webp",
       problemTitle: "Business Stops Without You",
       problemDesc: "Stepping away even for 3 days triggers urgent phone calls, stalled approvals, and missed customer follow-ups.",
       solutionTitle: "Autonomous Delegation Engine",
@@ -51,8 +51,8 @@ export const EVENT_DATA = {
     },
     {
       number: "02",
-      beforeImage: "/images/generated/before_paperwork.jpg",
-      afterImage: "/images/generated/case_agency.jpg",
+      beforeImage: "/images/problems/p02_before.webp",
+      afterImage: "/images/problems/p02_after.webp",
       problemTitle: "Staff Ignores Written SOPs",
       problemDesc: "Detailed PDF manuals sit untouched in folders while team members keep repeating the same avoidable mistakes.",
       solutionTitle: "3-Minute Interactive AI SOPs",
@@ -60,8 +60,8 @@ export const EVENT_DATA = {
     },
     {
       number: "03",
-      beforeImage: "/images/generated/before_calls.jpg",
-      afterImage: "/images/generated/case_retail.jpg",
+      beforeImage: "/images/problems/p03_before.webp",
+      afterImage: "/images/problems/p03_after.webp",
       problemTitle: "Slow Replies Kill Warm Leads",
       problemDesc: "Ad inquiries wait 4–6 hours for a callback while prospects move on to faster-responding competitors.",
       solutionTitle: "Instant WhatsApp Qualification",
@@ -69,8 +69,8 @@ export const EVENT_DATA = {
     },
     {
       number: "04",
-      beforeImage: "/images/generated/before_cashflow.jpg",
-      afterImage: "/images/generated/workshop_blueprint.jpg",
+      beforeImage: "/images/problems/p04_before.webp",
+      afterImage: "/images/problems/p04_after.webp",
       problemTitle: "Cash Trapped In Late Invoices",
       problemDesc: "Sales look healthy on paper, yet working capital gets stuck in awkward, manual overdue payment follow-ups.",
       solutionTitle: "Polite Auto Payment Recovery",
@@ -78,8 +78,8 @@ export const EVENT_DATA = {
     },
     {
       number: "05",
-      beforeImage: "/images/generated/before_paperwork.jpg",
-      afterImage: "/images/generated/case_agency.jpg",
+      beforeImage: "/images/problems/p05_before.webp",
+      afterImage: "/images/problems/p05_after.webp",
       problemTitle: "Teams Stuck In Daily Firefighting",
       problemDesc: "Every department blames someone else when deadlines slip because accountability lives in scattered chats.",
       solutionTitle: "Live KPI & Task Scorecards",
@@ -87,8 +87,8 @@ export const EVENT_DATA = {
     },
     {
       number: "06",
-      beforeImage: "/images/generated/before_cashflow.jpg",
-      afterImage: "/images/generated/toolkit_bundle.jpg",
+      beforeImage: "/images/problems/p06_before.webp",
+      afterImage: "/images/problems/p06_after.webp",
       problemTitle: "Zero Personal Time For Founders",
       problemDesc: "You built your company for freedom, yet end up working 12-hour shifts sorting out routine staff queries.",
       solutionTitle: "Predictable AutoPilot Systems",
@@ -165,7 +165,7 @@ export const EVENT_DATA = {
       "After seeing capable founders trapped inside 300+ daily WhatsApp threads and manual trackers, I partnered closely with 3 growing companies to replace repetitive coordination with lean, no-code AI workflows.",
     promiseTitle: "What Makes This Workshop Different",
     promiseDesc:
-      "No exaggerated ₹10,000Cr claims or dry theory. In 3.5 focused hours, we build working workflows live on screen so your team can start using them the very next morning.",
+      "No exaggerated ₹10,000Cr claims or dry theory. In 2.5 focused hours, we build working workflows live on screen so your team can start using them the very next morning.",
   },
 
   faqs: [
@@ -186,7 +186,7 @@ export const EVENT_DATA = {
       a: "Lean teams of 1 to 25+ employees actually see results the fastest — often within 48 hours of attending. Whether you are in manufacturing, wholesale trading, services, or retail distribution, the bottlenecks of follow-ups, SOPs, and collections are identical.",
     },
     {
-      q: "What if I miss part of the 3.5-hour session?",
+      q: "What if I miss part of the 2.5-hour session?",
       a: "We recommend attending live this Sunday at 10:00 AM so you can ask questions directly during our interactive Q&A. If an urgent conflict comes up, write to support@autopilotbusinessai.com for a transfer to the next Sunday batch.",
     },
     {

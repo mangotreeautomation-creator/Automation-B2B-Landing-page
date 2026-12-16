@@ -16,7 +16,7 @@ import FinalCTASection from './components/FinalCTASection';
 import Footer from './components/Footer';
 import RegistrationModal from './components/RegistrationModal';
 import PolicyPage from './components/PolicyPage';
-import { captureUtmParams, trackPageEngagement, trackOpenRegistration } from './utils/tracking';
+import { captureUtmParams } from './utils/tracking';
 
 const POLICY_SLUGS = {
   privacy: 'privacy-policy',
@@ -48,8 +48,7 @@ export default function App() {
   const [activePolicy, setActivePolicy] = useState(getPolicyFromUrl);
   const soldOut = false;
 
-  const handleOpen = (source = 'cta_button') => {
-    trackOpenRegistration(typeof source === 'string' ? source : 'cta_button');
+  const handleOpen = () => {
     setModalOpen(true);
   };
   const handleClose = () => setModalOpen(false);
@@ -57,7 +56,6 @@ export default function App() {
   useEffect(() => {
     // Capture & persist all UTM/Meta/Ad parameters immediately on arrival
     captureUtmParams();
-    trackPageEngagement();
 
     const handlePopState = () => {
       setActivePolicy(getPolicyFromUrl());

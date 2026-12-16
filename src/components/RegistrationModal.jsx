@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { X, CheckCircle2, ArrowUpRight, ShieldCheck } from 'lucide-react';
 import { DEFAULT_SETTINGS } from '../data/settings';
 import { EVENT_DATA } from '../data/eventData';
-import { getStoredUtms, trackLeadComplete } from '../utils/tracking';
+import { getStoredUtms, trackCompleteRegistration } from '../utils/tracking';
 
 export default function RegistrationModal({ onClose }) {
   const settings = DEFAULT_SETTINGS;
@@ -46,6 +46,7 @@ export default function RegistrationModal({ onClose }) {
 
   const handleSubmit = (e) => {
     e.preventDefault();
+    if (loading) return;
     const validationErrors = validate();
     if (Object.keys(validationErrors).length > 0) {
       setErrors(validationErrors);
@@ -70,8 +71,21 @@ export default function RegistrationModal({ onClose }) {
       // Ignore storage failures
     }
 
-    // Fire Meta Pixel Lead & CompleteRegistration with all captured UTMs
-    trackLeadComplete(formData);
+    // Fire Meta Pixel CompleteRegistration strictly once with captured UTMs
+    trackCompleteRegistration(formData);
+
+    // Forward form lead + UTMs to Google Apps Script Webhook when configured
+    if (settings.webhook_url) {
+      fetch(settings.webhook_url, {
+        method: 'POST',
+        mode: 'no-cors',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify(leadPayload),
+        keepalive: true,
+      }).catch(() => {
+        // Non-blocking background sync
+      });
+    }
 
     setTimeout(() => {
       setLoading(false);
@@ -82,7 +96,7 @@ export default function RegistrationModal({ onClose }) {
   return (
     <div className="fixed inset-0 z-[100] flex items-center justify-center p-3 sm:p-4 bg-black/80 backdrop-blur-md">
       <div className="bg-[#1E3A2F] border border-[#2D5645] rounded-3xl shadow-2xl w-full max-w-xl max-h-[92vh] overflow-y-auto text-white">
-        
+
         {/* Header */}
         <div className="bg-[#152720] border-b border-[#2D5645] rounded-t-3xl p-4 sm:p-6 relative">
           <button
@@ -93,7 +107,7 @@ export default function RegistrationModal({ onClose }) {
           >
             <X className="w-4 h-4" />
           </button>
-          
+
           <div className="inline-block bg-[#E9AD29] text-[#152720] text-[10px] font-bold px-3 py-0.5 rounded-full uppercase tracking-wider mb-1.5">
             FREE LIVE WORKSHOP PASS
           </div>
@@ -110,7 +124,7 @@ export default function RegistrationModal({ onClose }) {
         <div className="p-4 sm:p-7">
           {step === 1 ? (
             <form onSubmit={handleSubmit} className="space-y-3 sm:space-y-4">
-              
+
               {/* Hidden UTM Attribution Inputs */}
               {Object.entries(utms).map(([k, v]) => (
                 <input key={k} type="hidden" name={k} value={String(v || '')} />

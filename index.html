@@ -8,7 +8,7 @@
     <meta name="robots" content="index, follow" />
 
     <title>Auto Pilot Business AI | Free Live AI Workshop by Rohit Singh</title>
-    <meta name="description" content="Join Rohit Singh's Free 3.5-Hour Live AI Business Workshop this Sunday. Replace daily WhatsApp follow-ups, messy spreadsheets, and staff bottlenecks with self-running AI workflows." />
+    <meta name="description" content="Join Rohit Singh's Free 2.5-Hour Live AI Business Workshop this Sunday. Replace daily WhatsApp follow-ups, messy spreadsheets, and staff bottlenecks with self-running AI workflows." />
     <link rel="canonical" href="https://autopilotbusinessai.com/" />
 
     <!-- Open Graph / Meta (Facebook, WhatsApp, Instagram, LinkedIn) -->
@@ -17,7 +17,7 @@
     <meta property="og:locale" content="en_IN" />
     <meta property="og:url" content="https://autopilotbusinessai.com/" />
     <meta property="og:title" content="Free Live AI Workshop: Automate Daily Business Operations — Auto Pilot Business AI" />
-    <meta property="og:description" content="Running a ₹1Cr+ business and handling everything manually? Join Rohit Singh this Sunday (10:00 AM IST) for a Free 3.5-Hour Live Workshop — Zero Coding Needed." />
+    <meta property="og:description" content="Running a ₹1Cr+ business and handling everything manually? Join Rohit Singh this Sunday (10:00 AM IST) for a Free 2.5-Hour Live Workshop — Zero Coding Needed." />
     <meta property="og:image" content="https://autopilotbusinessai.com/images/generated/workshop_blueprint.jpg" />
     <meta property="og:image:secure_url" content="https://autopilotbusinessai.com/images/generated/workshop_blueprint.jpg" />
     <meta property="og:image:type" content="image/jpeg" />
@@ -46,8 +46,11 @@
       t.src=v;s=b.getElementsByTagName(e)[0];
       s.parentNode.insertBefore(t,s)}(window, document,'script',
       'https://connect.facebook.net/en_US/fbevents.js');
-      fbq('init', '1450139054857031');
-      fbq('track', 'PageView');
+      if(!window.__APBA_PIXEL_INIT__){
+        window.__APBA_PIXEL_INIT__ = true;
+        fbq('init', '1450139054857031');
+        fbq('track', 'PageView');
+      }
     </script>
     <!-- End Meta Pixel Code -->
   </head>

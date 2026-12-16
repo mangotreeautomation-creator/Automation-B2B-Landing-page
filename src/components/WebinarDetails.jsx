@@ -16,7 +16,7 @@ export default function WebinarDetails() {
       icon: Clock,
       label: "TIME",
       value: EVENT_DATA.time,
-      sub: "3.5 Hours of Power Insights",
+      sub: "2.5 Hours of Power Insights",
       color: "text-red-400",
       bg: "bg-red-500/10 border-red-500/20"
     },

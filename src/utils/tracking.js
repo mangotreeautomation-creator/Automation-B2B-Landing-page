@@ -1,4 +1,8 @@
 // Meta Pixel (1450139054857031) + Full UTM Attribution Capture & Persistence
+// Pixel Events Kept Strictly Minimal (Zero Duplicates):
+// 1. PageView -> Fired once on initial load in index.html
+// 2. SubscribedButtonClick -> Handled automatically by Meta Pixel on button clicks (no manual duplicate)
+// 3. CompleteRegistration -> Fired strictly once on successful registration submit
 
 export const META_PIXEL_ID = '1450139054857031';
 const UTM_STORAGE_KEY = 'apba_utm_attribution_v1';
@@ -71,43 +75,13 @@ export function getStoredUtms() {
   return captureUtmParams();
 }
 
-export function trackPixelEvent(eventName, params = {}, isCustom = false) {
+export function trackCompleteRegistration(formData) {
   if (typeof window === 'undefined') return;
+  // Guard against double-click or duplicate StrictMode firing in the same session
+  if (window.__APBA_COMPLETE_REG_FIRED__) return;
+  window.__APBA_COMPLETE_REG_FIRED__ = true;
+
   const utms = getStoredUtms();
-  const payload = {
-    ...params,
-    ...utms,
-  };
-
-  if (typeof window.fbq === 'function') {
-    if (isCustom) {
-      window.fbq('trackCustom', eventName, payload);
-    } else {
-      window.fbq('track', eventName, payload);
-    }
-  }
-}
-
-export function trackPageEngagement() {
-  trackPixelEvent('ViewContent', {
-    content_name: 'Auto Pilot Business AI Free Workshop',
-    content_category: 'B2B AI Workshop',
-    value: 0,
-    currency: 'INR',
-  });
-}
-
-export function trackOpenRegistration(sourceLabel = 'cta_button') {
-  trackPixelEvent('InitiateCheckout', {
-    content_name: 'Free Live Workshop Seat',
-    content_category: 'B2B AI Workshop',
-    cta_source: sourceLabel,
-    value: 0,
-    currency: 'INR',
-  });
-}
-
-export function trackLeadComplete(formData) {
   const payload = {
     content_name: 'Auto Pilot Business AI Free Live Pass',
     content_category: 'B2B AI Workshop',
@@ -117,8 +91,11 @@ export function trackLeadComplete(formData) {
     company: formData.organization || '',
     employees: formData.employees || '',
     turnover: formData.turnover || '',
+    ...utms,
   };
 
-  trackPixelEvent('Lead', payload);
-  trackPixelEvent('CompleteRegistration', payload);
+  if (typeof window.fbq === 'function') {
+    const eventId = `reg_${Date.now()}_${Math.random().toString(36).slice(2, 8)}`;
+    window.fbq('track', 'CompleteRegistration', payload, { eventID: eventId });
+  }
 }

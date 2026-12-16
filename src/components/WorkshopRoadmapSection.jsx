@@ -14,7 +14,7 @@ export default function WorkshopRoadmapSection({ priceOverride, onOpenRegister }
           <div className="lg:col-span-5">
             <div className="inline-flex items-center gap-2 bg-[#1E3A2F] border border-[#2D5645] text-[#E9AD29] text-[11px] font-bold uppercase tracking-[0.16em] px-4 py-1.5 rounded-full mb-4">
               <Clock className="w-3.5 h-3.5" />
-              <span>3.5-Hour Live Execution Plan</span>
+              <span>2.5-Hour Live Execution Plan</span>
             </div>
 
             <h2 className="font-display text-3xl sm:text-4xl font-black text-white leading-[1.15] mb-4">

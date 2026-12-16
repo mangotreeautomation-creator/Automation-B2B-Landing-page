@@ -13,7 +13,7 @@ export default function FeaturedInSection() {
     <section className="bg-[#F7F5EF] py-7 border-t border-b border-[#E2DECF] overflow-hidden marquee-hover-pause">
       <div className="section-shell">
         <p className="text-center text-[#1E3A2F]/80 text-[11px] font-bold uppercase tracking-[0.2em] mb-4">
-          Core Workflows You Build &amp; Automate In 3.5 Hours
+          Core Workflows You Build &amp; Automate In 2.5 Hours
         </p>
       </div>
 

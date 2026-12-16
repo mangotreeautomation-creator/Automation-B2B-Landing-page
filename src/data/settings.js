@@ -63,7 +63,7 @@ export const DEFAULT_SETTINGS = {
   aibb_event_date: upcoming.full,
   aibb_event_date_short: upcoming.short,
   aibb_event_date_sticky: upcoming.sticky,
-  aibb_event_time: "10:00 AM - 1:30 PM",
+  aibb_event_time: "10:00 AM - 12:30 PM",
   aibb_whatsapp_link: "https://chat.whatsapp.com/BLI4siTKaga8NoaiZnZEl0",
   aibb_event_live: "true",
   aibb_hero_photo: HERO_PHOTO,
@@ -78,7 +78,8 @@ export const DEFAULT_SETTINGS = {
   aibb_aibb_logo: "/images/autopilot-emblem.svg",
   brand_name: "Auto Pilot Business AI",
   domain_name: "autopilotbusinessai.com",
-  support_email: "support@autopilotbusinessai.com"
+  support_email: "support@autopilotbusinessai.com",
+  webhook_url: "https://script.google.com/macros/s/AKfycbxZmB5hTrt02Rr5Lecc0b8bsIhRj0LS3z2YMzrHV9DqxsoymWhzcaHOE476ffY218Ng/exec"
 };
 
 export const imgOpt = (url) => url || "";

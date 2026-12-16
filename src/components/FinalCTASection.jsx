@@ -3,7 +3,7 @@ import { ArrowUpRight, Users, Zap, Shield, CheckCircle2 } from 'lucide-react';
 import { EVENT_DATA } from '../data/eventData';
 
 const INCLUDED = [
-  "3.5-Hour Live Implementation Workshop with Rohit Singh",
+  "2.5-Hour Live Implementation Workshop with Rohit Singh",
   "40+ Ready-to-Use AI Prompts & 3-Min SOP Builder",
   "WhatsApp Lead Capture & Payment Follow-Up Scripts",
   "Live Q&A Session for Your Business Bottlenecks",
@@ -30,7 +30,7 @@ export default function FinalCTASection({ soldOut = false, onOpenRegister }) {
               </h2>
 
               <p className="text-[#A2B3AA] text-sm sm:text-base mb-6 sm:mb-7 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
-                Spend 3.5 focused hours this Sunday installing practical workflows that save 15–18 hours of manual chasing every single week.
+                Spend 2.5 focused hours this Sunday installing practical workflows that save 15–18 hours of manual chasing every single week.
               </p>
 
               {/* Included checklist */}
