@@ -45,7 +45,7 @@ const TIMELINE = [
   },
   {
     year: "2026",
-    tech: "AutoPilot AI",
+    tech: "Agiloai",
     quote: `"I am not a technical person..."`,
     icon: Bot,
     color: "text-[#E9AD29]",
@@ -121,7 +121,7 @@ export default function NotTechPersonSection() {
             <Bot className="w-6 h-6" />
           </div>
           <p className="font-display text-[#152720] text-lg md:text-2xl font-black leading-tight text-center sm:text-left">
-            Auto Pilot Business AI in 2026 is what WhatsApp was in 2015.
+            Agiloai in 2026 is what WhatsApp was in 2015.
           </p>
         </div>
 

@@ -57,7 +57,7 @@ export default function FomoPopup({ onOpenRegister }) {
     >
       <div className="bg-[#152720] rounded-2xl shadow-[0_18px_40px_rgba(0,0,0,0.35)] border border-[#E9AD29]/45 px-4 py-3 flex items-center gap-3 max-w-[290px] text-white hover:border-[#E9AD29] transition-colors">
         <div className="w-8 h-8 rounded-full bg-[#E9AD29] text-[#152720] flex items-center justify-center text-[11px] font-bold shrink-0 shadow-sm">
-          AP
+          AG
         </div>
         <div className="min-w-0">
           <p className="text-white text-xs font-semibold leading-snug">
@@ -65,7 +65,7 @@ export default function FomoPopup({ onOpenRegister }) {
           </p>
           <p className="text-[#E9AD29] text-[10px] mt-0.5 font-medium flex items-center gap-1.5">
             <span className="w-1.5 h-1.5 rounded-full bg-[#25D366] inline-block" />
-            <span>Just now · autopilotbusinessai.com</span>
+            <span>Just now · Agiloai.com</span>
           </p>
         </div>
       </div>

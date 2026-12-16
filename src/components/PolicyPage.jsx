@@ -31,7 +31,7 @@ export default function PolicyPage({ policy = 'privacy', onBack, onSelectPolicy,
             <div className="hidden sm:block h-5 w-[1px] bg-[#2D5645]" />
             <img
               src="/images/autopilot-logo.svg"
-              alt="Auto Pilot Business AI"
+              alt="Agiloai"
               className="hidden sm:block h-7 w-auto"
             />
           </div>
@@ -87,14 +87,14 @@ export default function PolicyPage({ policy = 'privacy', onBack, onSelectPolicy,
                   Privacy Policy
                 </h1>
                 <p className="text-xs text-[#6B7280] mt-2">
-                  Last Updated: November 2026 · Effective for all participants of Auto Pilot Business AI
+                  Last Updated: November 2026 · Effective for all participants of Agiloai
                 </p>
               </header>
 
               <section className="space-y-4">
                 <h2 className="text-xl font-bold text-[#1E3A2F]">1. Overview &amp; Commitment</h2>
                 <p className="text-sm text-[#4E5652]">
-                  Welcome to <strong>Auto Pilot Business AI</strong> (operated at <em>autopilotbusinessai.com</em>). We hold the privacy and data security of our business owners, founders, and masterclass participants in the highest regard. This policy outlines how we collect, utilize, and protect your information when registering for our live AI Masterclass or interacting with our services.
+                  Welcome to <strong>Agiloai</strong> (operated at <em>Agiloai.com</em>). We hold the privacy and data security of our business owners, founders, and masterclass participants in the highest regard. This policy outlines how we collect, utilize, and protect your information when registering for our live AI Masterclass or interacting with our services.
                 </p>
               </section>
 
@@ -146,7 +146,7 @@ export default function PolicyPage({ policy = 'privacy', onBack, onSelectPolicy,
               <section className="space-y-4">
                 <h2 className="text-xl font-bold text-[#1E3A2F]">6. Your Rights &amp; Data Erasure</h2>
                 <p className="text-sm text-[#4E5652]">
-                  You have the right to request a copy of the personal details we hold about you or request complete deletion of your contact records from our communication lists. To opt-out of marketing communications, you can click "unsubscribe" in our emails, reply "STOP" on WhatsApp, or email us at <strong>support@autopilotbusinessai.com</strong>.
+                  You have the right to request a copy of the personal details we hold about you or request complete deletion of your contact records from our communication lists. To opt-out of marketing communications, you can click "unsubscribe" in our emails, reply "STOP" on WhatsApp, or email us at <strong>support@agiloai.com</strong>.
                 </p>
               </section>
             </article>
@@ -171,14 +171,14 @@ export default function PolicyPage({ policy = 'privacy', onBack, onSelectPolicy,
               <section className="space-y-4">
                 <h2 className="text-xl font-bold text-[#1E3A2F]">1. Acceptance of Terms</h2>
                 <p className="text-sm text-[#4E5652]">
-                  By enrolling in or purchasing a ticket for the <strong>Auto Pilot Business AI Live Masterclass</strong>, you agree to abide by these Terms of Service. If you do not accept these conditions, you should not proceed with registration.
+                  By enrolling in or purchasing a ticket for the <strong>Agiloai Live Masterclass</strong>, you agree to abide by these Terms of Service. If you do not accept these conditions, you should not proceed with registration.
                 </p>
               </section>
 
               <section className="space-y-4">
                 <h2 className="text-xl font-bold text-[#1E3A2F]">2. Scope of Educational Service</h2>
                 <p className="text-sm text-[#4E5652]">
-                  Auto Pilot Business AI delivers a comprehensive live interactive digital masterclass conducted by Rohit Singh. The workshop provides actionable frameworks on AI-assisted business delegation, standard operating procedures (SOPs), process automation, and managerial autonomy.
+                  Agiloai delivers a comprehensive live interactive digital masterclass conducted by Sandeep Singh. The workshop provides actionable frameworks on AI-assisted business delegation, standard operating procedures (SOPs), process automation, and managerial autonomy.
                 </p>
               </section>
 
@@ -193,7 +193,7 @@ export default function PolicyPage({ policy = 'privacy', onBack, onSelectPolicy,
               <section className="space-y-4">
                 <h2 className="text-xl font-bold text-[#1E3A2F]">4. Intellectual Property Rights</h2>
                 <p className="text-sm text-[#4E5652]">
-                  All training slides, video materials, framework templates, proprietary prompt architectures, and masterclass recordings are the exclusive intellectual property of <strong>Auto Pilot Business AI</strong> and Rohit Singh.
+                  All training slides, video materials, framework templates, proprietary prompt architectures, and masterclass recordings are the exclusive intellectual property of <strong>Agiloai</strong> and Sandeep Singh.
                 </p>
                 <div className="bg-[#FFFBEB] border-l-4 border-[#E9AD29] p-4 rounded-r-xl">
                   <p className="text-xs sm:text-sm text-[#92400E] font-medium">
@@ -237,7 +237,7 @@ export default function PolicyPage({ policy = 'privacy', onBack, onSelectPolicy,
               <section className="space-y-4">
                 <h2 className="text-xl font-bold text-[#1E3A2F]">1. Free Workshop Access &amp; Satisfaction Guarantee</h2>
                 <p className="text-sm text-[#4E5652]">
-                  At Auto Pilot Business AI, our live introductory batch is currently offered <strong>100% Free</strong> (regularly ₹299) with zero ticket charges. For any future paid cohorts or paid upgrade passes, if you attend live and feel it provided zero actionable value, we gladly provide a full refund within 24 hours.
+                  At Agiloai, our live introductory batch is currently offered <strong>100% Free</strong> (regularly ₹299) with zero ticket charges. For any future paid cohorts or paid upgrade passes, if you attend live and feel it provided zero actionable value, we gladly provide a full refund within 24 hours.
                 </p>
               </section>
 
@@ -249,7 +249,7 @@ export default function PolicyPage({ policy = 'privacy', onBack, onSelectPolicy,
                 <ul className="list-disc pl-5 space-y-2 text-sm text-[#4E5652]">
                   <li>You must have logged in and attended the live masterclass session.</li>
                   <li>Your refund request must be submitted within <strong>24 hours</strong> of the masterclass conclusion.</li>
-                  <li>The request must be sent from your registered email address to <strong>support@autopilotbusinessai.com</strong> with your registered WhatsApp number and payment transaction ID.</li>
+                  <li>The request must be sent from your registered email address to <strong>support@agiloai.com</strong> with your registered WhatsApp number and payment transaction ID.</li>
                 </ul>
               </section>
 
@@ -279,7 +279,7 @@ export default function PolicyPage({ policy = 'privacy', onBack, onSelectPolicy,
               <section className="space-y-4">
                 <h2 className="text-xl font-bold text-[#1E3A2F]">5. Organizer Cancellation Policy</h2>
                 <p className="text-sm text-[#4E5652]">
-                  In the rare event that Auto Pilot Business AI cancels or reschedules the masterclass due to severe technical failure, host illness, or unavoidable force majeure circumstances, you will be offered an automatic rollover to the revised date or an immediate 100% full refund upon your choice.
+                  In the rare event that Agiloai cancels or reschedules the masterclass due to severe technical failure, host illness, or unavoidable force majeure circumstances, you will be offered an automatic rollover to the revised date or an immediate 100% full refund upon your choice.
                 </p>
               </section>
             </article>
@@ -304,7 +304,7 @@ export default function PolicyPage({ policy = 'privacy', onBack, onSelectPolicy,
               <section className="space-y-4">
                 <h2 className="text-xl font-bold text-[#1E3A2F]">1. Educational Purpose Only</h2>
                 <p className="text-sm text-[#4E5652]">
-                  All material, case studies, frameworks, software demonstrations, and advice shared by <strong>Rohit Singh</strong> and <strong>Auto Pilot Business AI</strong> are strictly intended for educational, training, and general advisory purposes. Nothing on this website or during the live session constitutes professional financial, tax, or legal advice.
+                  All material, case studies, frameworks, software demonstrations, and advice shared by <strong>Sandeep Singh</strong> and <strong>Agiloai</strong> are strictly intended for educational, training, and general advisory purposes. Nothing on this website or during the live session constitutes professional financial, tax, or legal advice.
                 </p>
               </section>
 
@@ -360,11 +360,11 @@ export default function PolicyPage({ policy = 'privacy', onBack, onSelectPolicy,
               </p>
             </div>
             <a
-              href="mailto:support@autopilotbusinessai.com"
+              href="mailto:support@agiloai.com"
               className="inline-flex items-center gap-2 bg-[#1E3A2F] text-white text-xs font-bold px-4 py-2.5 rounded-xl hover:bg-[#2D5645] transition shadow-sm"
             >
               <Mail className="w-3.5 h-3.5 text-[#E9AD29]" />
-              <span>support@autopilotbusinessai.com</span>
+              <span>support@agiloai.com</span>
             </a>
           </div>
 
@@ -374,13 +374,13 @@ export default function PolicyPage({ policy = 'privacy', onBack, onSelectPolicy,
         <div className="mt-10 bg-gradient-to-r from-[#1E3A2F] to-[#152720] text-white rounded-3xl p-8 sm:p-10 border border-[#2D5645] flex flex-col sm:flex-row items-center justify-between gap-6 shadow-xl">
           <div className="space-y-2 text-center sm:text-left">
             <span className="inline-block bg-[#E9AD29] text-black text-[11px] font-black uppercase tracking-wider px-3 py-1 rounded-full">
-              Live Masterclass with Rohit Singh
+              Live Masterclass with Sandeep Singh
             </span>
             <h3 className="text-2xl sm:text-3xl font-black">
               Ready to Automate Your Business?
             </h3>
             <p className="text-xs sm:text-sm text-[#A2B3AA] max-w-md">
-              Learn the exact AI &amp; Delegation frameworks used by 50,000+ Indian founders. 100% Money-Back Guarantee.
+              Join our Free 2.5-Hour Live Implementation Workshop on AI-First Strategy &amp; Business Automation.
             </p>
           </div>
           <button
@@ -396,7 +396,7 @@ export default function PolicyPage({ policy = 'privacy', onBack, onSelectPolicy,
       {/* Mini Footer */}
       <footer className="border-t border-[#DCD7C9] py-8 text-center text-xs text-[#6B7280]">
         <div className="max-w-4xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-3">
-          <p>&copy; {new Date().getFullYear()} Auto Pilot Business AI. All Rights Reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Agiloai (Agiloai.com). All Rights Reserved.</p>
           <div className="flex items-center gap-4">
             {tabs.map(t => (
               <button

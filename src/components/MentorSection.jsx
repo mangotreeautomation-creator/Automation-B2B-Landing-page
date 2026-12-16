@@ -17,24 +17,24 @@ export default function MentorSection({ priceOverride, onOpenRegister }) {
           <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white">
             Learn With <span className="text-[#E9AD29]">{mentor.name}</span>
           </h2>
-          <p className="text-[#A2B3AA] text-sm sm:text-base mt-2.5 max-w-xl mx-auto">
-            Practical AI Implementation Guide for Lean Indian Enterprises
+          <p className="text-[#A2B3AA] text-sm sm:text-base mt-2.5 max-w-2xl mx-auto">
+            2x Founder · 8+ Years Tech Business Building · $1M+ Revenue · SaaS &amp; Gen AI Evangelist
           </p>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
           {/* Mentor Photo */}
           <div className="lg:col-span-4 flex flex-col items-center lg:items-start">
-            <div className="relative group w-full max-w-[320px]">
+            <div className="relative group w-full max-w-[360px]">
               <div className="absolute -inset-1.5 bg-[#E9AD29]/25 rounded-[28px] blur-xl opacity-60" />
               <img
                 src={DEFAULT_SETTINGS.aibb_mentor_photo}
                 alt={mentor.name}
-                width="320"
-                height="400"
+                width="360"
+                height="345"
                 loading="lazy"
                 decoding="async"
-                className="relative w-full h-[380px] sm:h-[420px] rounded-3xl object-cover object-top shadow-2xl border-2 border-[#E9AD29]"
+                className="relative w-full h-[320px] sm:h-[345px] rounded-3xl object-cover object-top shadow-2xl border-2 border-[#E9AD29]"
               />
             </div>
             <p className="font-display text-white font-black text-3xl mt-5 text-center lg:text-left">
@@ -50,7 +50,7 @@ export default function MentorSection({ priceOverride, onOpenRegister }) {
             
             <div className="bg-[#152720] border border-[#2D5645] rounded-3xl p-6 sm:p-7 shadow-xl">
               <h3 className="font-display text-[#E9AD29] font-bold text-xl mb-4">
-                Practical Field Experience
+                Founder Track Record &amp; AI Leadership
               </h3>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-4">
                 {mentor.highlights.map((item, idx) => (

@@ -83,7 +83,7 @@ export function trackCompleteRegistration(formData) {
 
   const utms = getStoredUtms();
   const payload = {
-    content_name: 'Auto Pilot Business AI Free Live Pass',
+    content_name: 'Agiloai Free Live Pass',
     content_category: 'B2B AI Workshop',
     value: 0,
     currency: 'INR',

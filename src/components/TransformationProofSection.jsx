@@ -53,7 +53,7 @@ export default function TransformationProofSection() {
                 <div className="space-y-3 text-xs sm:text-[13px] mb-6 flex-1">
                   <div className="bg-[#FAF8F3] border border-[#E6E1D3] rounded-xl p-3">
                     <span className="font-bold text-[#9A3412] uppercase text-[10px] tracking-wider block mb-1">
-                      Before AutoPilot
+                      Before Agiloai
                     </span>
                     <p className="text-[#4E5652] leading-relaxed">{cs.before}</p>
                   </div>

@@ -41,7 +41,7 @@ var COLUMN_SPECS = [
 
 function doGet() {
   return ContentService
-    .createTextOutput(JSON.stringify({ status: 'ok', message: 'Auto Pilot Business AI Webhook is active' }))
+    .createTextOutput(JSON.stringify({ status: 'ok', message: 'Agiloai Webhook is active' }))
     .setMimeType(ContentService.MimeType.JSON);
 }
 

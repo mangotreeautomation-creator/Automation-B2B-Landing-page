@@ -1,5 +1,5 @@
 // =========================================================================================
-// 📸 MENTOR PHOTO SWITCHER (ROHIT SINGH) - 3 OPTIONS
+// 📸 MENTOR PHOTO SWITCHER (SANDEEP SINGH) - OPTIONS
 // =========================================================================================
 // File Path: src/data/settings.js
 //
@@ -14,12 +14,25 @@
 // const MENTOR_PHOTO = "/images/mentor-opt1-suit-mentor.webp";
 
 // 👉 OPTION 2: Black Polo T-Shirt with Glasses (Smart Tech Look)
-const HERO_PHOTO = "/images/mentor-opt2-polo-hero.webp";
-const MENTOR_PHOTO = "/images/mentor-opt2-polo-mentor.webp";
+// const HERO_PHOTO = "/images/mentor-opt2-polo-hero.webp";
+// const MENTOR_PHOTO = "/images/mentor-opt2-polo-mentor.webp";
 
 // 👉 OPTION 3: Black Designer Kurta with Print & Glasses (Traditional Executive Look)
 // const HERO_PHOTO = "/images/mentor-opt3-kurta-hero.webp";
 // const MENTOR_PHOTO = "/images/mentor-opt3-kurta-mentor.webp";
+
+// 👉 OPTION 4: Grey Blazer Studio Executive Portrait
+// const HERO_PHOTO = "/images/mentor-opt4-studio-hero.webp";
+
+// 👉 OPTION 5: Stage Award Winning Executive Portrait (v1)
+// const HERO_PHOTO = "/images/mentor-opt5-award-hero.webp";
+
+// 👉 OPTION 6: Stage Award Winning Executive Portrait
+// const MENTOR_PHOTO = "/images/mentor-opt6-award-hero.webp";
+
+// 👉 OPTION 7: Keynote Stage Podium Portrait (Active in Hero & Mentor Section)
+const HERO_PHOTO = "/images/mentor-opt7-keynote-hero.webp";
+const MENTOR_PHOTO = "/images/mentor-opt7-keynote-hero.webp";
 
 // =========================================================================================
 
@@ -76,9 +89,10 @@ export const DEFAULT_SETTINGS = {
   aibb_award_6: "/images/awards/award_6.webp",
   aibb_footer_logo: "/images/autopilot-logo.svg",
   aibb_aibb_logo: "/images/autopilot-emblem.svg",
-  brand_name: "Auto Pilot Business AI",
-  domain_name: "autopilotbusinessai.com",
-  support_email: "support@autopilotbusinessai.com",
+  brand_name: "Agiloai",
+  domain_name: "Agiloai.com",
+  website_url: "http://Agiloai.com",
+  support_email: "support@agiloai.com",
   webhook_url: "https://script.google.com/macros/s/AKfycbxZmB5hTrt02Rr5Lecc0b8bsIhRj0LS3z2YMzrHV9DqxsoymWhzcaHOE476ffY218Ng/exec"
 };
 

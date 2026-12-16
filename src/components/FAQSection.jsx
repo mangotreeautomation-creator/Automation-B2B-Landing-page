@@ -23,7 +23,7 @@ export default function FAQSection() {
               </span>
             </h2>
             <p className="text-[#4E5652] text-sm sm:text-base mt-4 max-w-md mx-auto lg:mx-0 leading-relaxed">
-              Everything you need to know about the Auto Pilot Business AI Masterclass before securing your seat.
+              Everything you need to know about the Agiloai Live Workshop before securing your seat.
             </p>
 
             {/* Support mini card */}
@@ -35,11 +35,11 @@ export default function FAQSection() {
                 Reach out to our founder support desk directly and we&apos;ll respond promptly.
               </p>
               <a
-                href="mailto:support@autopilotbusinessai.com"
+                href="mailto:support@agiloai.com"
                 className="inline-flex items-center gap-2 mt-3 text-xs font-bold text-[#1E3A2F] hover:text-[#C98D14] transition"
               >
                 <Mail className="w-3.5 h-3.5 text-[#E9AD29]" />
-                <span>support@autopilotbusinessai.com</span>
+                <span>support@agiloai.com</span>
               </a>
             </div>
           </div>

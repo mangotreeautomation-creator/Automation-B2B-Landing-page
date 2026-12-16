@@ -10,10 +10,10 @@ export default function ToolkitShowcaseSection() {
         <div className="text-center mb-12">
           <div className="inline-flex items-center gap-1.5 bg-[#1E3A2F] border border-[#2D5645] text-[#E9AD29] text-[11px] font-bold uppercase tracking-[0.18em] px-4 py-1.5 rounded-full mb-3 shadow-sm">
             <PackageCheck className="w-3.5 h-3.5 text-[#E9AD29]" />
-            <span>Included With Your ₹{EVENT_DATA.price} Pass</span>
+            <span>Included With Your FREE Pass</span>
           </div>
           <h2 className="font-display text-3xl md:text-5xl font-black text-[#1E3A2F] leading-tight">
-            The AutoPilot <span className="text-[#D49312] sm:text-[#E9AD29]">Implementation Toolkit</span>
+            The Agiloai <span className="text-[#D49312] sm:text-[#E9AD29]">Implementation Toolkit</span>
           </h2>
           <p className="text-[#4E5652] mt-3 text-sm sm:text-base max-w-2xl mx-auto">
             Walk away with plug-and-play templates, scripts, and SOP sheets tested across real partner teams.
@@ -52,7 +52,7 @@ export default function ToolkitShowcaseSection() {
             <div className="relative rounded-3xl overflow-hidden border-2 border-[#E9AD29] shadow-2xl bg-[#152720]">
               <img
                 src="/images/generated/toolkit_bundle.jpg"
-                alt="Auto Pilot Business AI Implementation Toolkit"
+                alt="Agiloai Implementation Toolkit"
                 loading="lazy"
                 decoding="async"
                 className="w-full h-72 sm:h-80 object-cover"

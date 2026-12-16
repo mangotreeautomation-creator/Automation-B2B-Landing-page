@@ -80,7 +80,7 @@ export default function ProblemSolutionSection({ onOpenRegister }) {
                 <div className="pt-4 sm:pt-5 border-t border-[#244537]">
                   <p className="text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider text-[#E9AD29] flex items-center gap-1.5 mb-1.5">
                     <Sparkles className="w-3.5 h-3.5" />
-                    <span>AutoPilot AI Solution</span>
+                    <span>Agiloai Solution</span>
                   </p>
                   <h4 className="font-display text-white font-semibold text-sm sm:text-base mb-1.5">
                     {item.solutionTitle}

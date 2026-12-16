@@ -30,7 +30,7 @@ export default function WorkshopRoadmapSection({ priceOverride, onOpenRegister }
             <div className="relative rounded-3xl overflow-hidden border border-[#2D5645] shadow-2xl bg-[#0E1A15] mb-6">
               <img
                 src="/images/generated/workshop_blueprint.jpg"
-                alt="Auto Pilot Business AI Live Workflow Dashboard"
+                alt="Agiloai Live Workflow Dashboard"
                 loading="lazy"
                 decoding="async"
                 className="w-full h-60 sm:h-64 object-cover"

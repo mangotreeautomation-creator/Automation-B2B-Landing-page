@@ -1,12 +1,12 @@
 import { DEFAULT_SETTINGS } from "./settings";
 
 export const EVENT_DATA = {
-  brandName: "Auto Pilot Business AI",
-  brandShort: "AutoPilot AI",
-  domain: "autopilotbusinessai.com",
-  supportEmail: "support@autopilotbusinessai.com",
+  brandName: "Agiloai",
+  brandShort: "Agiloai",
+  domain: "Agiloai.com",
+  supportEmail: "support@agiloai.com",
 
-  title: "Live AI Workshop · Auto Pilot Business AI",
+  title: "Live AI Workshop · Agiloai",
   headline: "Still Handling Your ₹1Cr+ Business All By Yourself?",
   subheadline: "Automate Daily Operations With Simple AI — Zero Tech Team Needed",
   tagline: "Turn messy WhatsApp follow-ups and manual trackers into calm, self-running systems.",
@@ -24,9 +24,9 @@ export const EVENT_DATA = {
   seatsBooked: 186,
 
   heroStats: [
-    { value: "3+", label: "Partner Businesses Automated" },
+    { value: "2x Founder", label: "8+ Yrs Tech Business Building" },
+    { value: "$1M+ Rev", label: "Scaled SaaS & Gen AI Ventures" },
     { value: "18+ Hrs", label: "Weekly Founder Time Saved" },
-    { value: "4.9 / 5", label: "Live Cohort Rating" },
   ],
 
   capabilitiesTicker: [
@@ -91,7 +91,7 @@ export const EVENT_DATA = {
       afterImage: "/images/problems/p06_after.webp",
       problemTitle: "Zero Personal Time For Founders",
       problemDesc: "You built your company for freedom, yet end up working 12-hour shifts sorting out routine staff queries.",
-      solutionTitle: "Predictable AutoPilot Systems",
+      solutionTitle: "Predictable Agiloai Systems",
       solutionDesc: "Reclaim 15–18 hours weekly with repeatable, no-code workflows already proven across our 3 partner companies.",
     },
   ],
@@ -144,28 +144,28 @@ export const EVENT_DATA = {
       prefix: "Manual Excel tracking and ",
     },
     {
-      bold: "practical AutoPilot AI",
+      bold: "practical Agiloai workflows",
       text: " templates built for Indian MSMEs with zero coding",
       prefix: "You want ",
     },
   ],
 
   mentor: {
-    name: "Rohit Singh",
-    role: "Founder & AI Systems Architect — Auto Pilot Business AI",
+    name: "Sandeep Singh",
+    role: "2x Founder · SaaS Business Leader & Gen AI Evangelist",
     photo: DEFAULT_SETTINGS.aibb_mentor_photo,
     highlights: [
-      { label: "Field Experience", value: "Designed & implemented AutoPilot AI workflows across 3 active Indian partner businesses" },
-      { label: "Time Reclaimed", value: "Helped partner founders cut 15–18 hours/week of manual WhatsApp chasing & Excel reporting" },
-      { label: "Zero Jargon", value: "No coding or complex enterprise software — taught step-by-step in simple Hinglish & English" },
-      { label: "Ready Templates", value: "Includes cloneable AI prompts, 3-min SOP sheets, and live customer & cashflow scripts" },
+      { label: "2x Founder · 8+ Yrs", value: "Over 8+ years of tech business building, scaling ventures to a $1M+ revenue company" },
+      { label: "SaaS Business Leader", value: "Hands-on expertise leading high-growth B2B SaaS operations and repeatable revenue systems" },
+      { label: "Gen AI Evangelist", value: "Pioneering practical AI-first product strategy so lean teams execute like 5x bigger orgs" },
+      { label: "Market Growth", value: "Gives founders battle-tested AI playbooks, 3-min SOP workflows, and daily growth engines" },
     ],
-    whyStartedTitle: "Why I Started Auto Pilot Business AI",
+    whyStartedTitle: "Why Sandeep Built Agiloai",
     whyStartedDesc:
-      "After seeing capable founders trapped inside 300+ daily WhatsApp threads and manual trackers, I partnered closely with 3 growing companies to replace repetitive coordination with lean, no-code AI workflows.",
-    promiseTitle: "What Makes This Workshop Different",
+      "After 8+ years as a 2x founder building a $1M+ tech & SaaS company, Sandeep saw capable business leaders trapped inside daily WhatsApp firefighting. He built Agiloai systems to replace founder dependency with scalable freedom.",
+    promiseTitle: "AI-First Product Strategy & Growth",
     promiseDesc:
-      "No exaggerated ₹10,000Cr claims or dry theory. In 2.5 focused hours, we build working workflows live on screen so your team can start using them the very next morning.",
+      "No exaggerated hype or dry theory. In 2.5 focused hours, Sandeep demonstrates working Gen AI workflows live on screen so your team starts seeing clarity the very next morning.",
   },
 
   faqs: [
@@ -179,7 +179,7 @@ export const EVENT_DATA = {
     },
     {
       q: "Will I see real workflows or just theory slides?",
-      a: "This is a practical implementation workshop, not a motivational seminar. Rohit Singh shares the exact live workflows deployed across our 3 partner businesses — including prompt sheets, SOP builders, and automated WhatsApp follow-up flows.",
+      a: "This is a practical implementation workshop, not a motivational seminar. Sandeep Singh shares the exact AI-first strategies and workflows built across 8+ years of scaling a $1M+ tech company — including prompt sheets, SOP builders, and automated WhatsApp follow-up flows.",
     },
     {
       q: "Is my business too small (or too traditional) for AI automation?",
@@ -187,11 +187,11 @@ export const EVENT_DATA = {
     },
     {
       q: "What if I miss part of the 2.5-hour session?",
-      a: "We recommend attending live this Sunday at 10:00 AM so you can ask questions directly during our interactive Q&A. If an urgent conflict comes up, write to support@autopilotbusinessai.com for a transfer to the next Sunday batch.",
+      a: "We recommend attending live this Sunday at 10:00 AM so you can ask questions directly during our interactive Q&A. If an urgent conflict comes up, write to support@agiloai.com for a transfer to the next Sunday batch.",
     },
     {
       q: "What do I get immediately after registering?",
-      a: "Right after submitting the form, you get instant confirmation with your private Zoom joining link, calendar details, VIP WhatsApp community invite, and access to the AutoPilot Implementation Templates demonstrated live.",
+      a: "Right after submitting the form, you get instant confirmation with your private Zoom joining link, calendar details, VIP WhatsApp community invite, and access to the Agiloai Implementation Templates demonstrated live.",
     },
   ],
 };

@@ -25,16 +25,18 @@ export default function Footer({ onOpenPolicy }) {
             <div className="flex items-center gap-3">
               <img
                 src="/images/autopilot-logo.svg"
-                alt="Auto Pilot Business AI"
+                alt="Agiloai"
                 className="h-12 w-auto"
               />
             </div>
             <p className="text-xs text-[#8FA197] leading-relaxed max-w-sm">
-              Auto Pilot Business AI helps growing Indian businesses and MSME founders implement practical AI workflows, reduce daily follow-up dependency, and build calm, scalable operations.
+              Agiloai helps growing Indian businesses and MSME founders implement practical AI workflows, reduce daily follow-up dependency, and build calm, scalable operations.
             </p>
             <p className="text-xs text-[#E9AD29] font-bold flex items-center gap-1.5">
               <Globe className="w-3.5 h-3.5" />
-              <span>autopilotbusinessai.com</span>
+              <a href="http://Agiloai.com" target="_blank" rel="noopener noreferrer" className="hover:underline">
+                Agiloai.com
+              </a>
             </p>
           </div>
 
@@ -91,8 +93,8 @@ export default function Footer({ onOpenPolicy }) {
             <ul className="space-y-2.5 text-xs text-[#8FA197]">
               <li className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-[#E9AD29] shrink-0" />
-                <a href="mailto:support@autopilotbusinessai.com" className="text-white hover:text-[#E9AD29] transition">
-                  support@autopilotbusinessai.com
+                <a href="mailto:support@agiloai.com" className="text-white hover:text-[#E9AD29] transition">
+                  support@agiloai.com
                 </a>
               </li>
               <li className="flex items-center gap-2">
@@ -118,7 +120,7 @@ export default function Footer({ onOpenPolicy }) {
         {/* Copyright Bar */}
         <div className="pt-6 border-t border-[#1E3A2F] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#8FA197]">
           <p>
-            &copy; {currentYear} Auto Pilot Business AI (autopilotbusinessai.com). All Rights Reserved.
+            &copy; {currentYear} Agiloai (Agiloai.com). All Rights Reserved.
           </p>
           <div className="flex items-center gap-4 text-[#8FA197]">
             <span className="flex items-center gap-1.5 text-[#E9AD29] font-medium">

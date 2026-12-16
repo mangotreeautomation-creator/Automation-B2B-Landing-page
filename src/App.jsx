@@ -122,7 +122,7 @@ export default function App() {
           {/* 7. Is This Built For You */}
           <WhoIsItForSection onOpenRegister={handleOpen} />
 
-          {/* 8. Meet Your Architect (Rohit Singh) */}
+          {/* 8. Meet Your Architect (Sandeep Singh) */}
           <MentorSection onOpenRegister={handleOpen} />
 
           {/* 9. Our Clients Marquee */}

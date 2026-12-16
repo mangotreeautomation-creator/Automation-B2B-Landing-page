@@ -3,7 +3,7 @@ import { Calendar, Clock, Timer, Monitor, ArrowRight, Zap, ShieldCheck } from 'l
 import { DEFAULT_SETTINGS } from '../data/settings';
 import { EVENT_DATA } from '../data/eventData';
 
-const MENTOR_HERO_IMAGE = "/images/rohit-singh-hero.webp";
+const MENTOR_HERO_IMAGE = "/images/mentor-opt7-keynote-hero.webp";
 
 export default function HeroSection({
   soldOut = false,
@@ -46,49 +46,49 @@ export default function HeroSection({
         {/* Wide 12-column Hero Showcase */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 xl:gap-14 items-center">
           
-          {/* Left Column: Rohit Singh Portrait */}
+          {/* Left Column: Sandeep Singh Portrait */}
           <div className="lg:col-span-5 flex flex-col items-center">
-            <div className="relative group w-full max-w-[290px] sm:max-w-[320px]">
+            <div className="relative group w-full max-w-[340px] sm:max-w-[420px]">
               <div className="absolute -inset-2 bg-gradient-to-tr from-[#E9AD29]/25 via-[#244537]/10 to-[#E9AD29]/20 rounded-[28px] blur-xl opacity-60 group-hover:opacity-85 transition duration-500" />
               <div className="relative rounded-3xl overflow-hidden border-2 border-[#E9AD29] shadow-2xl bg-[#1E3A2F]">
                 <img
                   src={settings.aibb_hero_photo || MENTOR_HERO_IMAGE}
-                  alt="Rohit Singh"
-                  width="320"
-                  height="325"
+                  alt="Sandeep Singh"
+                  width="420"
+                  height="400"
                   fetchPriority="high"
                   loading="eager"
                   decoding="async"
-                  className="w-full h-[280px] sm:h-[325px] object-cover object-top transition-transform duration-500 group-hover:scale-[1.02]"
+                  className="w-full h-[325px] sm:h-[400px] object-cover object-top transition-transform duration-500 group-hover:scale-[1.02]"
                 />
                 <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#0E1A15]/90 via-[#0E1A15]/40 to-transparent" />
                 <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between gap-2 bg-[#152720]/90 backdrop-blur-md border border-[#E9AD29]/40 rounded-2xl px-3 py-2 text-white shadow-lg">
                   <div className="min-w-0">
                     <p className="text-[9px] sm:text-[10px] uppercase tracking-wider text-[#E9AD29] font-semibold">
-                      AI Systems Architect
+                      2x Founder · Gen AI Evangelist
                     </p>
                     <p className="text-[11px] sm:text-xs font-semibold text-white leading-tight truncate">
-                      Practical MSME Automation
+                      SaaS Leader · AI-First Strategy
                     </p>
                   </div>
                   <span className="font-mono text-[10px] sm:text-[11px] font-semibold bg-[#E9AD29] text-[#152720] px-2 sm:px-2.5 py-1 rounded-lg tabular-nums shrink-0">
-                    3+ Co&apos;s
+                    $1M+ Rev
                   </span>
                 </div>
               </div>
             </div>
 
-            <div className="text-center mt-4 sm:mt-5">
-              <h2 className="font-display text-[#1E3A2F] text-2xl sm:text-3xl font-bold tracking-tight leading-none">
-                Rohit Singh
+            <div className="text-center mt-5">
+              <h2 className="font-display text-[#152720] text-2xl sm:text-[30px] font-extrabold tracking-tight leading-none">
+                Sandeep Singh
               </h2>
-              <p className="text-[#C98D14] text-[11px] sm:text-xs font-semibold uppercase tracking-[0.12em] mt-2">
-                Founder — Auto Pilot Business AI
+              <p className="inline-block bg-[#152720] text-[#E9AD29] text-[11px] sm:text-xs font-semibold tracking-wide px-3.5 py-1 rounded-full mt-2.5 shadow-sm">
+                2x Founder · $1M+ Revenue · SaaS &amp; Gen AI Leader
               </p>
-              <p className="text-[#4E5652] text-xs sm:text-sm mt-2 max-w-sm mx-auto leading-relaxed">
-                Helping growing Indian businesses replace{" "}
-                <span className="text-[#1E3A2F] font-semibold">manual follow-ups</span>{" "}
-                with calm, practical AI workflows
+              <p className="text-[#1F2623] text-[13px] sm:text-[15px] font-medium mt-2.5 max-w-[380px] mx-auto leading-relaxed">
+                8+ years building tech businesses with{" "}
+                <strong className="text-[#152720] font-bold">AI-first product strategy</strong>{" "}
+                &amp; scalable market growth
               </p>
             </div>
           </div>
