@@ -1,7 +1,7 @@
 {
-  "rewrites": [
+  "routes": [
     {
-      "source": "/((?!assets/|images/|og-image\\.jpg|favicon\\.svg|api/).*)",
+      "src": "^/(?:privacy-policy|terms-of-service|cancellation-refund|earnings-disclaimer)?$",
       "has": [
         {
           "type": "header",
@@ -9,8 +9,9 @@
           "value": ".*(facebookexternalhit|Facebot|meta-externalagent|WhatsApp|Twitterbot|LinkedInBot).*"
         }
       ],
-      "destination": "/api/meta"
+      "dest": "/api/meta"
     },
-    { "source": "/(.*)", "destination": "/index.html" }
+    { "handle": "filesystem" },
+    { "src": "/(.*)", "dest": "/index.html" }
   ]
 }
