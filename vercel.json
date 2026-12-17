@@ -1,5 +1,16 @@
 {
   "rewrites": [
+    {
+      "source": "/((?!assets/|images/|og-image\\.jpg|favicon\\.svg|api/).*)",
+      "has": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*(facebookexternalhit|Facebot|meta-externalagent|WhatsApp|Twitterbot|LinkedInBot).*"
+        }
+      ],
+      "destination": "/api/meta"
+    },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
