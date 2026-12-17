@@ -6,7 +6,7 @@ import RegisteredBar from './components/RegisteredBar';
 import FeaturedInSection from './components/FeaturedInSection';
 import ProblemSolutionSection from './components/ProblemSolutionSection';
 import NotTechPersonSection from './components/NotTechPersonSection';
-import AchievementsSection from './components/AchievementsSection';
+import AutomationSuiteSection from './components/AutomationSuiteSection';
 import WhoIsItForSection from './components/WhoIsItForSection';
 import MentorSection from './components/MentorSection';
 import ClientShowcase from './components/ClientShowcase';
@@ -116,8 +116,8 @@ export default function App() {
           {/* 5. 1995-2026 Adoption Timeline */}
           <NotTechPersonSection />
 
-          {/* 6. Proven Track Record Of Industry Excellence (Awards) */}
-          <AchievementsSection />
+          {/* 6. One Connected AI Business System (PPT Product & Automation Showcase) */}
+          <AutomationSuiteSection onOpenRegister={handleOpen} />
 
           {/* 7. Is This Built For You */}
           <WhoIsItForSection onOpenRegister={handleOpen} />
