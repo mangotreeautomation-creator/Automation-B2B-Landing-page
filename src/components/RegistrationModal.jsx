@@ -4,18 +4,32 @@ import { DEFAULT_SETTINGS } from '../data/settings';
 import { EVENT_DATA } from '../data/eventData';
 import { getStoredUtms, trackCompleteRegistration } from '../utils/tracking';
 
+function getSavedRegistration() {
+  try {
+    const raw = localStorage.getItem('apba_last_registration');
+    if (!raw) return null;
+    const parsed = JSON.parse(raw);
+    if (parsed && parsed.name && parsed.phone && parsed.email) return parsed;
+  } catch {
+    // Ignore storage read errors
+  }
+  return null;
+}
+
 export default function RegistrationModal({ onClose }) {
   const settings = DEFAULT_SETTINGS;
+  const savedLead = getSavedRegistration();
 
-  const [step, setStep] = useState(1);
+  const [step, setStep] = useState(savedLead ? 2 : 1);
+  const [alreadySubmitted, setAlreadySubmitted] = useState(Boolean(savedLead));
   const [utms, setUtms] = useState({});
   const [formData, setFormData] = useState({
-    name: "",
-    organization: "",
-    phone: "",
-    email: "",
-    employees: "",
-    turnover: "",
+    name: savedLead?.name || "",
+    organization: savedLead?.organization || "",
+    phone: savedLead?.phone || "",
+    email: savedLead?.email || "",
+    employees: savedLead?.employees || "",
+    turnover: savedLead?.turnover || "",
   });
   const [errors, setErrors] = useState({});
   const [loading, setLoading] = useState(false);
@@ -109,11 +123,11 @@ export default function RegistrationModal({ onClose }) {
           </button>
 
           <div className="inline-block bg-[#E9AD29] text-[#152720] text-[10px] font-bold px-3 py-0.5 rounded-full uppercase tracking-wider mb-1.5">
-            FREE LIVE WORKSHOP PASS
+            {alreadySubmitted ? "ALREADY REGISTERED · PASS ACTIVE" : "FREE LIVE WORKSHOP PASS"}
           </div>
 
           <h3 className="font-display text-lg sm:text-2xl font-bold text-white leading-tight pr-8">
-            Reserve Your Free Seat
+            {alreadySubmitted ? "Your Form Is Already Submitted" : "Reserve Your Free Seat"}
           </h3>
           <p className="text-xs text-[#A2B3AA] mt-0.5">
             {settings.aibb_event_date} · {settings.aibb_event_time} (Live on Zoom)
@@ -278,10 +292,18 @@ export default function RegistrationModal({ onClose }) {
                 <CheckCircle2 className="w-10 h-10" />
               </div>
               <h3 className="font-display text-2xl font-bold text-white">
-                Free Seat Confirmed!
+                {alreadySubmitted ? "Your Form Is Already Submitted!" : "Free Seat Confirmed!"}
               </h3>
-              <p className="text-sm text-[#A2B3AA] max-w-sm mx-auto">
-                Welcome aboard, <strong className="text-white">{formData.name}</strong>! Your Zoom joining link and templates have been reserved for:
+              <p className="text-sm text-[#A2B3AA] max-w-sm mx-auto leading-relaxed">
+                {alreadySubmitted ? (
+                  <>
+                    Hi <strong className="text-white">{formData.name}</strong>, your form has already been submitted and your free Zoom workshop seat is reserved:
+                  </>
+                ) : (
+                  <>
+                    Welcome aboard, <strong className="text-white">{formData.name}</strong>! Your Zoom joining link and templates have been reserved for:
+                  </>
+                )}
               </p>
               <div className="bg-[#152720] border border-[#2D5645] rounded-2xl p-4 max-w-sm mx-auto text-xs text-left space-y-1.5">
                 <p><strong className="text-white">Email:</strong> {formData.email}</p>
@@ -289,12 +311,39 @@ export default function RegistrationModal({ onClose }) {
                 <p><strong className="text-white">Team Size:</strong> {formData.employees}</p>
                 <p><strong className="text-white">Schedule:</strong> {settings.aibb_event_date} · {settings.aibb_event_time}</p>
               </div>
-              <button
-                onClick={onClose}
-                className="bg-[#E9AD29] hover:bg-[#F2B835] text-[#152720] font-bold text-sm py-3 px-8 rounded-full transition shadow-lg mt-4 cursor-pointer"
-              >
-                Close &amp; Return To Page
-              </button>
+              <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
+                <a
+                  href={settings.aibb_whatsapp_link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="bg-[#25D366] hover:bg-[#20bd5a] text-[#0E1A15] font-bold text-sm py-3 px-6 rounded-full transition shadow-lg inline-flex items-center gap-1.5"
+                >
+                  <span>Join VIP WhatsApp Group</span>
+                  <ArrowUpRight className="w-4 h-4" />
+                </a>
+                <button
+                  onClick={onClose}
+                  className="bg-[#E9AD29] hover:bg-[#F2B835] text-[#152720] font-bold text-sm py-3 px-7 rounded-full transition shadow-lg cursor-pointer"
+                >
+                  Close &amp; Return To Page
+                </button>
+              </div>
+              {alreadySubmitted && (
+                <p className="pt-2">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      try { localStorage.removeItem('apba_last_registration'); } catch {}
+                      setAlreadySubmitted(false);
+                      setFormData({ name: "", organization: "", phone: "", email: "", employees: "", turnover: "" });
+                      setStep(1);
+                    }}
+                    className="text-[11px] text-[#8FA197] hover:text-[#E9AD29] underline transition cursor-pointer"
+                  >
+                    Register a different team member?
+                  </button>
+                </p>
+              )}
             </div>
           )}
         </div>
