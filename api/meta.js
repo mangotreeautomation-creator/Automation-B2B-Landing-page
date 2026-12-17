@@ -17,7 +17,7 @@ export default function handler(req, res) {
     <link rel="canonical" href="${origin}/" />
 
     <!-- Meta / Open Graph Tags -->
-    <meta property="fb:app_id" content="1760576662028188" />
+    <meta property="fb:app_id" content="2628213627692290" />
     <meta property="og:url" content="${origin}/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Agiloai" />
@@ -36,8 +36,8 @@ export default function handler(req, res) {
 
     <!-- Twitter Card Tags -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Free Live AI Workshop: Automate Daily Business Operations | Agiloai" />
-    <meta name="twitter:description" content="Replace manual follow-ups and staff bottlenecks with practical AI workflows. Join Free this Sunday at 10:00 AM." />
+    <meta name="twitter:title" content="Free Live AI Workshop: Automate Daily Business Operations — Agiloai" />
+    <meta name="twitter:description" content="Running a ₹1Cr+ business and handling everything manually? Join 2x Founder Sandeep Singh ($1M+ Revenue · SaaS &amp; Gen AI Leader) this Sunday (10:00 AM IST) for a Free 2.5-Hour Live Workshop." />
     <meta name="twitter:image" content="${ogImage}" />
     <meta name="twitter:image:alt" content="Agiloai — Live Implementation Workshop by Sandeep Singh" />
   </head>
